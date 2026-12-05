@@ -2,8 +2,7 @@ name: daily update
 
 on:
   schedule:
-    # 13:30 UTC — after the daily dive resets (midnight US Eastern) and the
-    # public answer sheet becomes available
+    # Collect the current official daily results after the US Eastern reset.
     - cron: "30 13 * * *"
   workflow_dispatch:
 

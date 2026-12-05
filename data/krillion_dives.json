@@ -1,5 +1,509 @@
 [
  {
+  "n": 142,
+  "date": "2026-12-04",
+  "prompts": [
+   {
+    "q": "Name a country with the letter L in its name",
+    "accepted": 69,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tuvalu"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10,
+      "picks": [
+       "Central African Republic",
+       "Equatorial Guinea",
+       "Malawi",
+       "Marshall Islands",
+       "Palau",
+       "Republic of the Congo",
+       "Saint Lucia",
+       "Sierra Leone",
+       "Solomon Islands",
+       "Timor-Leste"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 31,
+      "picks": [
+       "Albania",
+       "Algeria",
+       "Angola",
+       "Belarus",
+       "Belize",
+       "Bolivia",
+       "Bulgaria",
+       "Czech Republic",
+       "Democratic Republic of the Congo",
+       "Dominican Republic"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 22,
+      "picks": [
+       "Bangladesh",
+       "Belgium",
+       "Chile",
+       "Colombia",
+       "England",
+       "Finland",
+       "Iceland",
+       "Israel",
+       "Laos",
+       "Latvia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Australia",
+       "Brazil",
+       "Ireland",
+       "Italy",
+       "Poland"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a bank where you can open a personal account",
+    "accepted": 21468,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hachijuni Nagano Bank"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 21228,
+      "picks": [
+       "1166 Federal Credit Union",
+       "167th TFR Federal Credit Union",
+       "1822direkt",
+       "1897 Federal Credit Union",
+       "1NB Bank",
+       "1st Advantage Bank",
+       "1st Advantage Federal Credit Union",
+       "1st Alliance (Ayrshire) Credit Union",
+       "1st Bank in Hominy",
+       "1st Bank of Sea Isle City"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 207,
+      "picks": [
+       "ABN AMRO",
+       "Absa",
+       "AIB",
+       "Al Rajhi Bank",
+       "Alliant Credit Union",
+       "Allied Bank",
+       "America First Credit Union",
+       "Ameris Bank",
+       "ANZ",
+       "Apple Bank"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 29,
+      "picks": [
+       "Ally Bank",
+       "American Express",
+       "Bank of Montreal",
+       "Barclays",
+       "BNP Paribas",
+       "Capital One",
+       "Charles Schwab Bank",
+       "CIBC",
+       "Citibank",
+       "Citizens Bank"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Bank of America",
+       "Chase",
+       "Wells Fargo"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a cookie, biscuit, or cracker brand",
+    "accepted": 5347,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Crown Pilot"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5093,
+      "picks": [
+       "+Nutri Co",
+       "123 Nourish Me",
+       "2 Crack",
+       "20-20",
+       "2001",
+       "247",
+       "3-Pauly",
+       "34 Degrees",
+       "4x4",
+       "7-Eleven"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 233,
+      "picks": [
+       "365 by Whole Foods Market",
+       "50-50",
+       "Annie's",
+       "Archway",
+       "Arnott's",
+       "Asda",
+       "Austin",
+       "Bahlsen",
+       "Bakers",
+       "Barnum's Animals"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 17,
+      "picks": [
+       "Biscoff",
+       "Cheez-It",
+       "Club",
+       "Crumbl",
+       "Famous Amos",
+       "Fig Newtons",
+       "Girl Scout Cookies",
+       "Goldfish",
+       "Keebler",
+       "Nabisco"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Chips Ahoy!",
+       "Oreo",
+       "Ritz"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a one-word sport that ends in -ball",
+    "accepted": 231,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Bladderball"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 179,
+      "picks": [
+       "360Ball",
+       "Aeroball",
+       "Allball",
+       "Angleball",
+       "Autoball",
+       "Backball",
+       "Bagball",
+       "Bandyball",
+       "Beeball",
+       "Beepball"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 40,
+      "picks": [
+       "Bananaball",
+       "BASEketball",
+       "Benchball",
+       "Blackball",
+       "Blitzball",
+       "Bocceball",
+       "Broomball",
+       "Bubbleball",
+       "Captainball",
+       "Downball"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 7,
+      "picks": [
+       "Dodgeball",
+       "Handball",
+       "Kickball",
+       "Netball",
+       "Paintball",
+       "Pickleball",
+       "Softball"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Baseball",
+       "Basketball",
+       "Football",
+       "Volleyball"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+    "accepted": 2779,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Wally Amos"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2593,
+      "picks": [
+       "\"Big\" John McCarthy",
+       "A.J. Kennedy",
+       "Aaron Hill",
+       "Aaron Matthews",
+       "Aaron Muñoz",
+       "Aaron Shure",
+       "Aaron Wright",
+       "Abby Glover",
+       "Abigail Cowen",
+       "Abigail R. Townsend"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 154,
+      "picks": [
+       "Aaron Rodgers",
+       "Adam Goldberg",
+       "Aidan Gillen",
+       "Aisha Tyler",
+       "Alec Baldwin",
+       "Alfie Allen",
+       "Amy Adams",
+       "Amy Ryan",
+       "Amybeth McNulty",
+       "Andrew Santino"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 28,
+      "picks": [
+       "Aaron Paul",
+       "Bob Odenkirk",
+       "Bryan Cranston",
+       "Courteney Cox",
+       "Creed Bratton",
+       "David Harbour",
+       "David Schwimmer",
+       "Emilia Clarke",
+       "Finn Wolfhard",
+       "Gaten Matarazzo"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Jennifer Aniston",
+       "Millie Bobby Brown",
+       "Steve Carell"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+    "accepted": 18633,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Benjamin Spock"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 18261,
+      "picks": [
+       "'Malichaba Lekhoaba",
+       "A. A. Van Petten",
+       "A. Amirthalingam",
+       "A. B. Bardhan",
+       "A. B. Patterson",
+       "A. C. Cuza",
+       "A. F. Makhlai",
+       "A. H. M. Alavi",
+       "A. J. Albritton",
+       "A. J. Ranasinghe"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 322,
+      "picks": [
+       "A. P. J. Abdul Kalam",
+       "Aaron Burr",
+       "Abdel Fattah el-Sisi",
+       "Ada Colau",
+       "Adlai Stevenson",
+       "Afroman",
+       "Alberto Fujimori",
+       "Alexander Lukashenko",
+       "Alexei Navalny",
+       "Alexis Tsipras"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 40,
+      "picks": [
+       "Adolf Hitler",
+       "Al Gore",
+       "Andrew Jackson",
+       "Angela Merkel",
+       "Benjamin Netanyahu",
+       "Bernie Sanders",
+       "Boris Johnson",
+       "Dwight D. Eisenhower",
+       "Elizabeth Warren",
+       "Emmanuel Macron"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Abraham Lincoln",
+       "Barack Obama",
+       "Bill Clinton",
+       "Donald Trump",
+       "George W. Bush",
+       "George Washington",
+       "Hillary Clinton",
+       "Joe Biden",
+       "Kamala Harris"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+    "accepted": 22684,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Zuul"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 22450,
+      "picks": [
+       "Aafrita",
+       "Aaleniella",
+       "Aardonyx",
+       "Abaddonella",
+       "Abalakemys",
+       "Abavornis",
+       "Abbasites",
+       "Abbasitoides",
+       "Abdarainurus",
+       "Abditosaurus"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 205,
+      "picks": [
+       "Acrocanthosaurus",
+       "Alamosaurus",
+       "Albertosaurus",
+       "Amargasaurus",
+       "Ammonite",
+       "Apatosaurus",
+       "Aphid",
+       "Archelon",
+       "Argentinosaurus",
+       "Atrociraptor"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Alligator",
+       "Allosaurus",
+       "Ankylosaurus",
+       "Ant",
+       "Archaeopteryx",
+       "Brachiosaurus",
+       "Brontosaurus",
+       "Cockroach",
+       "Crocodile",
+       "Diplodocus"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Pterodactyl",
+       "Stegosaurus",
+       "Triceratops",
+       "Tyrannosaurus rex",
+       "Velociraptor"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 138,
   "date": "2026-11-30",
   "prompts": [

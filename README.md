@@ -81,14 +81,39 @@ PY
 
 ## Daily updates
 
-A scheduled GitHub Action runs `scripts/update.py` once a day, appends any new
-dives, and commits the refreshed JSON + CSV — so this repository grows one dive
-per day, automatically. Run it locally with:
+The scheduled GitHub Action runs `scripts/update.py` daily. By default it fetches
+prompts from the official site at <https://krillion.io/api/today> and answer sheets
+from the same read-only server action used when you expand a prompt on the daily
+results screen. No archive purchase, account, or simulated game submission is required
+by the current daily answer action.
 
 ```bash
-python3 scripts/update.py          # incremental
-python3 scripts/update.py --force  # full refetch
+python scripts/update.py                       # today's official prompts and answers
+python scripts/update.py --prompts-only        # public prompt history only
+python scripts/update.py --source mirror       # historical mirror, incremental
+python scripts/update.py --source mirror --force # repair cached mirror records
+python -m unittest discover -s tests -v
 ```
+
+Official runs fetch all seven prompts and answer sheets, validate the scores and
+counts, then replace today's record and regenerate the CSV. Other dates are
+retained. The full lists determine exact totals; each tier still stores at most
+10 sample answers. A failed fetch or a daily reset during collection aborts before
+either answer data file is written.
+
+The daily action identifier is discovered from the current public client scripts,
+so it is not tied to one deployment. This is an undocumented interface and may
+change. If the site changes its response format or restricts access, the update
+fails instead of silently writing empty records. `--prompts-only` saves an accumulating
+history to `data/krillion_prompts.json`, separate from the answer dataset.
+
+The official mode collects today's dive only. It does not backfill past days from
+the paid archive. The optional mirror uses <https://krilliongame.com/krillion-answers/>;
+its coverage depends on which dates that site publishes. As of December 4, its
+archive stops at November 30, so December 1?3 remain missing in this clone.
+
+Review local changes with `git diff --stat` and `git diff -- data/krillion_dives.json`
+before committing.
 
 ## Coverage & scope
 
@@ -100,11 +125,11 @@ python3 scripts/update.py --force  # full refetch
 
 ## Source & methodology
 
-Answer sheets are published publicly after each daily dive ends. This dataset is
-collected from a public mirror of those sheets, parsed with a validated extractor
-(7 prompts per dive enforced, per-tier counts cross-checked against sheet totals),
-and refreshed daily. HTML entities are unescaped; prompts keep their in-game
-qualifiers (e.g. "accessories don't count").
+New daily records come directly from the official daily results answer sheets.
+Earlier records were collected from a public mirror. Both sources preserve prompt
+qualifiers and official tier placement. The official importer validates all seven
+prompt lists and answer scores and computes totals from the full answer lists.
+Historical mirror records may require a forced refetch to repair older parser errors.
 
 ## License & citation
 
