@@ -5,7 +5,7 @@
   "prompts": [
    {
     "q": "Name a type of coffee or tea",
-    "accepted": 4977,
+    "accepted": 5380,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -16,7 +16,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 4550,
+      "count": 4850,
       "picks": [
        "1837 Black Tea",
        "1837 Green Tea",
@@ -32,23 +32,23 @@
      },
      {
       "name": "Rare",
-      "count": 380,
+      "count": 478,
       "picks": [
        "3-in-1 coffee",
+       "Aerocano",
        "AeroPress",
        "Affogato",
+       "African black tea",
+       "African coffee",
+       "African green tea",
        "American coffee",
-       "Anise tea",
-       "Antigua",
-       "Apple cinnamon tea",
-       "Apple Crisp Oatmilk Macchiato",
-       "Apple tea",
-       "Arabic coffee"
+       "American-grown tea",
+       "Americano Misto"
       ]
      },
      {
       "name": "Schooler",
-      "count": 36,
+      "count": 41,
       "picks": [
        "Arabica",
        "Black coffee",
@@ -57,9 +57,9 @@
        "Caramel latte",
        "Chai latte",
        "Chamomile",
+       "Chinese tea",
        "Cold brew",
-       "Cortado",
-       "Dark roast"
+       "Cortado"
       ]
      },
      {
@@ -82,7 +82,7 @@
    },
    {
     "q": "Name a city or town that starts with the letter M",
-    "accepted": 16856,
+    "accepted": 19184,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -93,7 +93,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 16601,
+      "count": 18873,
       "picks": [
        "M. Antiporda",
        "M. Chavez",
@@ -109,7 +109,7 @@
      },
      {
       "name": "Rare",
-      "count": 230,
+      "count": 288,
       "picks": [
        "Maastricht",
        "Macau",
@@ -125,7 +125,7 @@
      },
      {
       "name": "Schooler",
-      "count": 18,
+      "count": 16,
       "picks": [
        "Madison",
        "Malibu",
@@ -155,7 +155,7 @@
    },
    {
     "q": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
-    "accepted": 1625,
+    "accepted": 1713,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -166,23 +166,23 @@
      },
      {
       "name": "Deep cut",
-      "count": 1340,
+      "count": 1421,
       "picks": [
        "Abis Mal",
        "Abis Mal's thugs",
        "Abominable Snowman",
        "Abraham Van Helsing",
-       "Ace",
+       "Ace (Minion)",
        "Acer",
+       "Acolyte (The Road to El Dorado)",
        "Aconcagua",
-       "Admiral Collingwood",
-       "Adonis",
-       "Adrian"
+       "Adele (Teacher’s Pet)",
+       "Admiral Collingwood"
       ]
      },
      {
       "name": "Rare",
-      "count": 256,
+      "count": 264,
       "picks": [
        "Abby Saja",
        "Al McWhiggin",
@@ -198,7 +198,7 @@
      },
      {
       "name": "Schooler",
-      "count": 23,
+      "count": 22,
       "picks": [
        "Anxiety",
        "Bowser",
@@ -227,7 +227,7 @@
    },
    {
     "q": "Name a musical instrument you have to blow into to play",
-    "accepted": 1472,
+    "accepted": 1747,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -238,9 +238,10 @@
      },
      {
       "name": "Deep cut",
-      "count": 1374,
+      "count": 1648,
       "picks": [
        "'Au taka'iori",
+       "2.4 shakuhachi",
        "Aben",
        "Abeng",
        "Abu",
@@ -248,13 +249,12 @@
        "Accordica",
        "Accordina",
        "Accordolin",
-       "Acharpyn",
-       "Acorn whistle"
+       "Acharpyn"
       ]
      },
      {
       "name": "Rare",
-      "count": 80,
+      "count": 81,
       "picks": [
        "Alphorn",
        "Alto clarinet",
@@ -301,7 +301,7 @@
    },
    {
     "q": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
-    "accepted": 28369,
+    "accepted": 32513,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -312,8 +312,9 @@
      },
      {
       "name": "Deep cut",
-      "count": 27850,
+      "count": 31960,
       "picks": [
+       "-60°",
        "¡Adiós Calavera!",
        "¡Alto Ahí!",
        "¡Caninos!",
@@ -322,13 +323,12 @@
        "¡MÍA! (2018)",
        "¡Punchline! (2024)",
        "¡Ruiz!",
-       "...And then we died.",
-       "...And then, we held hands."
+       "¿Cómo Son?"
       ]
      },
      {
       "name": "Rare",
-      "count": 487,
+      "count": 521,
       "picks": [
        "20 Questions",
        "3D chess",
@@ -442,7 +442,7 @@
    },
    {
     "q": "Name an ice cream or frozen yogurt brand",
-    "accepted": 5379,
+    "accepted": 9139,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -453,7 +453,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 5154,
+      "count": 8833,
       "picks": [
        "-301°F",
        "-8°C Ice Cream",
@@ -464,28 +464,28 @@
        "1001 Delights",
        "10Below Ice Cream",
        "16 Handles",
-       "183 Grados"
+       "1770 Gelato Co."
       ]
      },
      {
       "name": "Rare",
-      "count": 207,
+      "count": 289,
       "picks": [
        "365 by Whole Foods Market",
+       "Activia",
        "Airheads",
        "Algida",
        "Amorino",
        "Ample Hills Creamery",
        "Amul",
        "Anderson's Frozen Custard",
-       "Andy's Frozen Custard",
-       "Arun Icecreams",
-       "Astronaut Foods"
+       "Andes",
+       "Andy's Frozen Custard"
       ]
      },
      {
       "name": "Schooler",
-      "count": 14,
+      "count": 13,
       "picks": [
        "Blue Bell",
        "Blue Bunny",
@@ -494,9 +494,9 @@
        "Dairy Queen",
        "Edy's",
        "Halo Top",
-       "Klondike",
        "Magnum",
-       "Menchie's"
+       "Menchie's",
+       "Nestlé"
       ]
      },
      {
