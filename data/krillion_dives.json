@@ -1,5 +1,518 @@
 [
  {
+  "n": 143,
+  "date": "2026-12-05",
+  "prompts": [
+   {
+    "q": "Name a type of coffee or tea",
+    "accepted": 4977,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Black Ivory coffee"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4550,
+      "picks": [
+       "1837 Black Tea",
+       "1837 Green Tea",
+       "1837 White Tea",
+       "2-in-1 coffee",
+       "73-11",
+       "73-8",
+       "74110",
+       "74112",
+       "74114",
+       "74140"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 380,
+      "picks": [
+       "3-in-1 coffee",
+       "AeroPress",
+       "Affogato",
+       "American coffee",
+       "Anise tea",
+       "Antigua",
+       "Apple cinnamon tea",
+       "Apple Crisp Oatmilk Macchiato",
+       "Apple tea",
+       "Arabic coffee"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 36,
+      "picks": [
+       "Arabica",
+       "Black coffee",
+       "Breakfast tea",
+       "Bubble tea",
+       "Caramel latte",
+       "Chai latte",
+       "Chamomile",
+       "Cold brew",
+       "Cortado",
+       "Dark roast"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "Americano",
+       "Black tea",
+       "Cappuccino",
+       "Chai",
+       "Espresso",
+       "Green tea",
+       "Iced coffee",
+       "Iced tea",
+       "Latte",
+       "Mocha"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city or town that starts with the letter M",
+    "accepted": 16856,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Much Wenlock"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 16601,
+      "picks": [
+       "M. Antiporda",
+       "M. Chavez",
+       "M. H. del Pilar",
+       "M. Roxas",
+       "M. S. Garcia",
+       "M. Soriano",
+       "M. Veloso",
+       "M'Bahiakro",
+       "M'banza-Kongo",
+       "M'basso agni"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 230,
+      "picks": [
+       "Maastricht",
+       "Macau",
+       "Macedonia",
+       "Machu Picchu",
+       "Mackay",
+       "Mackinac Island",
+       "Mackinaw City",
+       "Macon",
+       "Madeira",
+       "Madina"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Madison",
+       "Malibu",
+       "Manchester",
+       "Manhattan",
+       "Manila",
+       "Marrakesh",
+       "Marseille",
+       "Mecca",
+       "Melbourne",
+       "Memphis"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Madrid",
+       "Mexico City",
+       "Miami",
+       "Milan",
+       "Montreal",
+       "Moscow"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+    "accepted": 1625,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Queen Victoria"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1340,
+      "picks": [
+       "Abis Mal",
+       "Abis Mal's thugs",
+       "Abominable Snowman",
+       "Abraham Van Helsing",
+       "Ace",
+       "Acer",
+       "Aconcagua",
+       "Admiral Collingwood",
+       "Adonis",
+       "Adrian"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 256,
+      "picks": [
+       "Abby Saja",
+       "Al McWhiggin",
+       "Aloysius O'Hare",
+       "Alpha",
+       "Amos Slade",
+       "Anastasia Tremaine",
+       "Anglerfish",
+       "Anton Ego",
+       "Azrael",
+       "Balthazar Bratt"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Anxiety",
+       "Bowser",
+       "Captain Hook",
+       "Death",
+       "Fairy Godmother",
+       "Gargamel",
+       "Gaston",
+       "Gru",
+       "Hades",
+       "Iago"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Cruella de Vil",
+       "Jafar",
+       "Maleficent",
+       "Scar",
+       "Ursula"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a musical instrument you have to blow into to play",
+    "accepted": 1472,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Bazooka"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1374,
+      "picks": [
+       "'Au taka'iori",
+       "Aben",
+       "Abeng",
+       "Abu",
+       "Abyk",
+       "Accordica",
+       "Accordina",
+       "Accordolin",
+       "Acharpyn",
+       "Acorn whistle"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 80,
+      "picks": [
+       "Alphorn",
+       "Alto clarinet",
+       "Alto flute",
+       "Alto saxophone",
+       "Bansuri",
+       "Baritone horn",
+       "Baritone saxophone",
+       "Bass clarinet",
+       "Bass flute",
+       "Bass oboe"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Bagpipes",
+       "Didgeridoo",
+       "Flugelhorn",
+       "French horn",
+       "Horn",
+       "Kazoo",
+       "Oboe",
+       "Recorder",
+       "Slide whistle",
+       "Tenor saxophone"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Clarinet",
+       "Flute",
+       "Harmonica",
+       "Saxophone",
+       "Trombone",
+       "Trumpet",
+       "Tuba"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+    "accepted": 28369,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Mindflex"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 27850,
+      "picks": [
+       "¡Adiós Calavera!",
+       "¡Alto Ahí!",
+       "¡Caninos!",
+       "¡Desplumados!",
+       "¡Extinción!",
+       "¡MÍA! (2018)",
+       "¡Punchline! (2024)",
+       "¡Ruiz!",
+       "...And then we died.",
+       "...And then, we held hands."
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 487,
+      "picks": [
+       "20 Questions",
+       "3D chess",
+       "3D tic-tac-toe",
+       "5 Second Rule",
+       "5 Towers",
+       "5-Minute Dungeon",
+       "51st State",
+       "6 nimmt!",
+       "7 Wonders",
+       "7 Wonders Duel"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Battleship",
+       "Bingo",
+       "Candy Land",
+       "Cards Against Humanity",
+       "Chinese checkers",
+       "Chutes and Ladders",
+       "Codenames",
+       "Dominoes",
+       "Exploding Kittens",
+       "Go"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Checkers",
+       "Chess",
+       "Connect Four",
+       "Jenga",
+       "Scrabble",
+       "Uno"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an official currency of a country in Europe or Asia",
+    "accepted": 66,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Bosnian convertible mark"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 24,
+      "picks": [
+       "Afghan afghani",
+       "Albanian lek",
+       "Armenian dram",
+       "Azerbaijani manat",
+       "Bahraini dinar",
+       "Bangladeshi taka",
+       "Bhutanese ngultrum",
+       "Burmese kyat",
+       "Georgian lari",
+       "Jordanian dinar"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 30,
+      "picks": [
+       "Belarusian ruble",
+       "Brunei dollar",
+       "Cambodian riel",
+       "Czech koruna",
+       "Danish krone",
+       "Hungarian forint",
+       "Icelandic króna",
+       "Indonesian rupiah",
+       "Iranian rial",
+       "Iraqi dinar"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 7,
+      "picks": [
+       "Chinese yuan",
+       "Russian ruble",
+       "South Korean won",
+       "Swiss franc",
+       "Thai baht",
+       "Turkish lira",
+       "Vietnamese dong"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Euro",
+       "Indian rupee",
+       "Japanese yen",
+       "Pound sterling"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an ice cream or frozen yogurt brand",
+    "accepted": 5379,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Frusen Glädjé"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5154,
+      "picks": [
+       "-301°F",
+       "-8°C Ice Cream",
+       "'55 Exchange",
+       "'Ndulge",
+       "10 for Two",
+       "100 Grand",
+       "1001 Delights",
+       "10Below Ice Cream",
+       "16 Handles",
+       "183 Grados"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 207,
+      "picks": [
+       "365 by Whole Foods Market",
+       "Airheads",
+       "Algida",
+       "Amorino",
+       "Ample Hills Creamery",
+       "Amul",
+       "Anderson's Frozen Custard",
+       "Andy's Frozen Custard",
+       "Arun Icecreams",
+       "Astronaut Foods"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Blue Bell",
+       "Blue Bunny",
+       "Breyers",
+       "Cold Stone Creamery",
+       "Dairy Queen",
+       "Edy's",
+       "Halo Top",
+       "Klondike",
+       "Magnum",
+       "Menchie's"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Baskin-Robbins",
+       "Ben & Jerry's",
+       "Häagen-Dazs"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 142,
   "date": "2026-12-04",
   "prompts": [
