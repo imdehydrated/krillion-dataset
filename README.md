@@ -109,8 +109,18 @@ history to `data/krillion_prompts.json`, separate from the answer dataset.
 
 The official mode collects today's dive only. It does not backfill past days from
 the paid archive. The optional mirror uses <https://krilliongame.com/krillion-answers/>;
-its coverage depends on which dates that site publishes. As of December 4, its
-archive stops at November 30, so December 1?3 remain missing in this clone.
+its coverage depends on which dates that site publishes. December 1?3 were
+backfilled from the public rosters at <https://krilliongame.net/archive/> with
+exact prompt text from the original mirror. The dated source URLs and roster
+counts are recorded in `data/krillion_backfill_sources.json`. To reproduce:
+
+```bash
+python scripts/backfill.py 2026-12-01 2026-12-02 2026-12-03
+```
+
+The backfill validates all seven rosters, answer scores, total counts and tier
+counts before writing. Historical snapshots can differ from other captures if
+the official list changed during a dive.
 
 Review local changes with `git diff --stat` and `git diff -- data/krillion_dives.json`
 before committing.

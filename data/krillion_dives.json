@@ -504,6 +504,1521 @@
   ]
  },
  {
+  "n": 141,
+  "date": "2026-12-03",
+  "prompts": [
+   {
+    "q": "Name a supermarket chain",
+    "accepted": 13022,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Clarence Saunders Sole Owner of My Name Stores"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 12821,
+      "picks": [
+       "@Palette!",
+       "1-India Family Mart",
+       "1+1",
+       "10 Ballov",
+       "100% Mart",
+       "1001 Supermarkt",
+       "1004 Gourmet",
+       "1004 Mart",
+       "10Box Cost Plus",
+       "11-11"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 187,
+      "picks": [
+       "99 Cents Only Stores",
+       "99 Ranch Market",
+       "A&P",
+       "Acme Markets",
+       "Aeon",
+       "Albert Heijn",
+       "Albertsons",
+       "Amazon Fresh",
+       "Auchan",
+       "Bashas'"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Aldi",
+       "Asda",
+       "Kroger",
+       "Publix",
+       "Safeway",
+       "Sam's Club",
+       "Tesco",
+       "Wegmans",
+       "Whole Foods"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Costco",
+       "Target",
+       "Trader Joe's",
+       "Walmart"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV show that first aired between 2000 and 2009 (1,000+ IMDb votes)",
+    "accepted": 1907,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "David Lynch's Weather Report"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1236,
+      "picks": [
+       ".hack//SIGN",
+       "1 Kadin 1 Erkek",
+       "1 Litre of Tears",
+       "1-800-Missing",
+       "10 Items or Less (2006)",
+       "10.5",
+       "10.5: Apocalypse",
+       "10' kirygma",
+       "1001 Nights",
+       "10th Commandment"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 585,
+      "picks": [
+       "¡Mucha Lucha!",
+       "'Til Death",
+       "10 Things I Hate About You",
+       "1000 Ways to Die",
+       "16 & Pregnant",
+       "17 Kids and Counting",
+       "30 for 30",
+       "6Teen",
+       "8 Out of 10 Cats",
+       "8 Simple Rules"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 80,
+      "picks": [
+       "24",
+       "30 Rock",
+       "American Dad!",
+       "Archer",
+       "Arrested Development",
+       "Avatar: The Last Airbender",
+       "Band of Brothers",
+       "Ben 10",
+       "Big Brother",
+       "Bones"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Breaking Bad",
+       "Grey's Anatomy",
+       "How I Met Your Mother",
+       "The Big Bang Theory",
+       "The Office"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a living animal native to a desert (polar deserts don't count)",
+    "accepted": 19831,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Flic-flac spider"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19184,
+      "picks": [
+       "!Nara cricket",
+       "11-spot ladybird",
+       "13-spot ladybird",
+       "14-spotted ladybird",
+       "16-spot ladybird",
+       "2-spot ladybird",
+       "22-spot ladybird",
+       "32-spotted katydid",
+       "Aba",
+       "Abberton weevil"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 606,
+      "picks": [
+       "Aardvark",
+       "Aardwolf",
+       "Addax",
+       "Adder",
+       "African fat-tailed scorpion",
+       "African houbara",
+       "African pygmy hedgehog",
+       "African spurred tortoise",
+       "African wild ass",
+       "African wildcat"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 36,
+      "picks": [
+       "African bush elephant",
+       "Ant",
+       "Armadillo",
+       "Bearded dragon",
+       "Beetle",
+       "Cheetah",
+       "Cobra",
+       "Coyote",
+       "Crocodile",
+       "Dingo"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Dromedary",
+       "Lizard",
+       "Scorpion",
+       "Snake"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a piece of information printed on a receipt",
+    "accepted": 2065,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Cakeage"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1852,
+      "picks": [
+       "911 fee",
+       "988 fee",
+       "A/R number",
+       "ABST",
+       "Access key",
+       "Accessories left",
+       "Account settings link",
+       "Account type",
+       "Accounting code",
+       "Accounting entry"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 181,
+      "picks": [
+       "Account number",
+       "Advertisement",
+       "Amount per person",
+       "Amount received",
+       "Amount withdrawn",
+       "Approval message",
+       "ATM fee",
+       "Authorization code",
+       "Auto-gratuity",
+       "Available balance"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Address",
+       "Amount",
+       "Amount due",
+       "Amount paid",
+       "Barcode",
+       "Card type",
+       "Cashback",
+       "Cashier",
+       "Change",
+       "Coupon"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Date",
+       "Items",
+       "Price",
+       "Store name",
+       "Tax",
+       "Total"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an artist featured on a song by Drake, Taylor Swift, Justin Bieber, or Bad Bunny",
+    "accepted": 449,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Paula Fernandes"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 254,
+      "picks": [
+       "5th Ward Weebie",
+       "ABRA",
+       "Action Bronson",
+       "Adam Port",
+       "Adonis",
+       "Aldae",
+       "Alex Sensation",
+       "Alexio",
+       "Alexis & Fido",
+       "Alison Krauss"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 160,
+      "picks": [
+       "2 Chainz",
+       "Alicia Keys",
+       "André 3000",
+       "Anuel AA",
+       "Arcángel",
+       "Aventura",
+       "Becky G",
+       "benny blanco",
+       "Beyoncé",
+       "Big Freedia"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 29,
+      "picks": [
+       "21 Savage",
+       "Ariana Grande",
+       "Bad Bunny",
+       "Bon Iver",
+       "Cardi B",
+       "Chris Brown",
+       "Drake",
+       "Ed Sheeran",
+       "Eminem",
+       "Future"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Kendrick Lamar",
+       "Lil Wayne",
+       "Nicki Minaj",
+       "Rihanna",
+       "The Weeknd"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city that isn't on an island and has a beach (towns count too)",
+    "accepted": 19999,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Neum"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19536,
+      "picks": [
+       "'En Boqeq",
+       "'En Gev",
+       "'s-Gravenzande",
+       "'s-Hertogenbosch",
+       "'t Loo Oldebroek",
+       "108 Mile Ranch",
+       "2 Mai",
+       "23 August",
+       "25 de Agosto",
+       "A Cañiza"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 436,
+      "picks": [
+       "A Coruña",
+       "Aarhus",
+       "Aberdeen",
+       "Abu Dhabi",
+       "Acapulco",
+       "Accra",
+       "Adelaide",
+       "Agadir",
+       "Airlie Beach",
+       "Akumal"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Barcelona",
+       "Cabo San Lucas",
+       "Cancún",
+       "Daytona Beach",
+       "Destin",
+       "Fort Lauderdale",
+       "Huntington Beach",
+       "Jacksonville",
+       "Laguna Beach",
+       "Long Beach"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Los Angeles",
+       "Miami",
+       "San Diego"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a device with a one-word name ending in -meter or -scope",
+    "accepted": 2094,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Cyanometer"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1924,
+      "picks": [
+       "Abdominoscope",
+       "Aberrometer",
+       "Aberroscope",
+       "Abrasiometer",
+       "Absorptiometer",
+       "Accommodometer",
+       "Acetimeter",
+       "Acetonometer",
+       "Acetonurometer",
+       "Acidimeter"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 154,
+      "picks": [
+       "Accelerometer",
+       "Alcoholometer",
+       "Altimeter",
+       "Altometer",
+       "Ammeter",
+       "Anemometer",
+       "Anoscope",
+       "Arthroscope",
+       "Audiometer",
+       "Auriscope"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 11,
+      "picks": [
+       "Barometer",
+       "Endoscope",
+       "Gyroscope",
+       "Kaleidoscope",
+       "Micrometer",
+       "Multimeter",
+       "Odometer",
+       "Pedometer",
+       "Periscope",
+       "Stethoscope"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Microscope",
+       "Speedometer",
+       "Telescope",
+       "Thermometer"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 140,
+  "date": "2026-12-02",
+  "prompts": [
+   {
+    "q": "Name a shoe brand",
+    "accepted": 17053,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Karhu"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 16017,
+      "picks": [
+       "¡Ay Güey!",
+       "...Lost",
+       "&me (BIG W)",
+       "#FR2",
+       "+8000",
+       "0-105",
+       "01 Shoes",
+       "1 To 3",
+       "1.2.3 Paris",
+       "10 Crosby Derek Lam"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1009,
+      "picks": [
+       "& Other Stories",
+       "3.1 Phillip Lim",
+       "361 Degrees",
+       "361°",
+       "4F",
+       "5.11 Tactical",
+       "66°North",
+       "7 For All Mankind",
+       "A New Day",
+       "A-COLD-WALL*"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 22,
+      "picks": [
+       "ASICS",
+       "Balenciaga",
+       "Birkenstock",
+       "Brooks",
+       "Clarks",
+       "Converse",
+       "Crocs",
+       "Dr. Martens",
+       "Fila",
+       "Foot Locker"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Adidas",
+       "Jordan",
+       "Nike",
+       "Puma"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country that shares a land border with exactly one or two other countries",
+    "accepted": 50,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Equatorial Guinea"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8,
+      "picks": [
+       "Brunei",
+       "Cyprus",
+       "Eswatini",
+       "Gambia",
+       "Guinea-Bissau",
+       "Moldova",
+       "Sierra Leone",
+       "Timor-Leste"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 29,
+      "picks": [
+       "Andorra",
+       "Bangladesh",
+       "Belize",
+       "Bhutan",
+       "Costa Rica",
+       "Dominican Republic",
+       "Ecuador",
+       "El Salvador",
+       "Estonia",
+       "Haiti"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "Denmark",
+       "England",
+       "Ireland",
+       "Monaco",
+       "Mongolia",
+       "Scotland",
+       "Sweden",
+       "United Kingdom"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Canada",
+       "Portugal",
+       "South Korea",
+       "United States"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a website or app where you can list something for sale",
+    "accepted": 11077,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "BeatStars"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10769,
+      "picks": [
+       "@properties",
+       "& Other Stories Pre-Loved",
+       "1-800-Flowers",
+       "1000 Markets",
+       "1000PS",
+       "100acress",
+       "10x10",
+       "11 Main",
+       "11Street",
+       "123 Reg"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 297,
+      "picks": [
+       "1stDibs",
+       "5miles",
+       "AbeBooks",
+       "Adobe Stock",
+       "Adopt Me!",
+       "Alibaba",
+       "AliExpress",
+       "Allegro",
+       "Animal Jam",
+       "App Store"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 7,
+      "picks": [
+       "Amazon",
+       "Depop",
+       "Etsy",
+       "OfferUp",
+       "Poshmark",
+       "TikTok Shop",
+       "Vinted"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Craigslist",
+       "eBay",
+       "Facebook Marketplace"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a military term for a group of soldiers (like army)",
+    "accepted": 1136,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Forlorn hope"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 879,
+      "picks": [
+       "Ablecti",
+       "Abmarsch",
+       "Abteilung",
+       "Active service unit",
+       "Administrative troops",
+       "Adonten",
+       "Afterguard",
+       "Agema",
+       "Agmen quadratum",
+       "Ahdath"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 231,
+      "picks": [
+       "Advance party",
+       "Air assault",
+       "Air cavalry",
+       "Air commando",
+       "Air corps",
+       "Air defence",
+       "Air defense force",
+       "Air fleet",
+       "Airborne",
+       "Ambush party"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Air force",
+       "Armed forces",
+       "Battalion",
+       "Brigade",
+       "Company",
+       "Corps",
+       "Division",
+       "Force",
+       "Group",
+       "Guard"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Army",
+       "Squad"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sports team whose logo contains blue (NBA, MLB, NHL, IPL, AFL, Premier League, La Liga, Bundesliga, UEFA Champions League, or NFL/WFA Pro). Women’s equivalents count.",
+    "accepted": 164,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "SC Paderborn"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 42,
+      "picks": [
+       "Adelaide Crows",
+       "Atlanta Dream",
+       "Benfica",
+       "Boston Fleet",
+       "Brisbane Lions",
+       "Chicago Blackhawks",
+       "Cincinnati Cougars",
+       "Como",
+       "Connecticut Sun",
+       "Deportivo Alavés"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 87,
+      "picks": [
+       "Arizona Diamondbacks",
+       "Arsenal",
+       "Aston Villa",
+       "Athletic Club",
+       "Atlanta Braves",
+       "Atlético Madrid",
+       "Bayern Munich",
+       "Birmingham City",
+       "Brighton & Hove Albion",
+       "Buffalo Sabres"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 30,
+      "picks": [
+       "Barcelona",
+       "Buffalo Bills",
+       "Carolina Panthers",
+       "Chelsea",
+       "Chicago Cubs",
+       "Dallas Mavericks",
+       "Denver Broncos",
+       "Denver Nuggets",
+       "Detroit Lions",
+       "Edmonton Oilers"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Dallas Cowboys",
+       "Golden State Warriors",
+       "Los Angeles Dodgers",
+       "Toronto Blue Jays"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a superhero with no superpowers (enhanced strength, stamina, reflexes, and senses are OK)",
+    "accepted": 3597,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Superbarrio Gómez"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3351,
+      "picks": [
+       "'Mazing Man",
+       "2-T-Fru-T",
+       "711",
+       "8 Man",
+       "8 Man (Hazama Itsuru)",
+       "8-Ball",
+       "Aarya (Team Muhafiz)",
+       "AbareBlack",
+       "AbareBlue",
+       "AbaRed"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 231,
+      "picks": [
+       "Adam Strange",
+       "Alita",
+       "All Might",
+       "Ana",
+       "Arsenal",
+       "Artemis",
+       "Arthur",
+       "Astro Boy",
+       "Azrael",
+       "Bartman"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Ant-Man",
+       "Black Panther",
+       "Catwoman",
+       "Daredevil",
+       "Falcon",
+       "Green Arrow",
+       "Punisher",
+       "Robin",
+       "Winter Soldier"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Batman",
+       "Black Widow",
+       "Captain America",
+       "Hawkeye",
+       "Iron Man"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an animal without legs (no fish)",
+    "accepted": 27857,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ocean quahog"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 27416,
+      "picks": [
+       "A ngolan Coffee Root-knot Nematode",
+       "Aacocrinus",
+       "Aaglacrinus",
+       "Aaom snail",
+       "Abaco Islands Boa",
+       "Abaco tivela",
+       "Abalone barleysnail",
+       "Abalone jingle",
+       "Abalone piddock",
+       "Abbas cone"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 404,
+      "picks": [
+       "Abalone",
+       "African rock python",
+       "Amazon river dolphin",
+       "Ammonite",
+       "Annelid",
+       "Apple maggot",
+       "Apple snail",
+       "Asp viper",
+       "Assassin snail",
+       "Australian box jellyfish"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 31,
+      "picks": [
+       "Anaconda",
+       "Black mamba",
+       "Blue whale",
+       "Boa",
+       "Boa constrictor",
+       "Clam",
+       "Cobra",
+       "Dolphin",
+       "Garter snake",
+       "Jellyfish"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Earthworm",
+       "Slug",
+       "Snail",
+       "Snake",
+       "Worm"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 139,
+  "date": "2026-12-01",
+  "prompts": [
+   {
+    "q": "Name a move or pose in gymnastics, ballet, or yoga",
+    "accepted": 3838,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Gargouillade"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3345,
+      "picks": [
+       "À la quatrième derrière",
+       "À la quatrième devant",
+       "À la taille",
+       "Abdominal Stretch Pose",
+       "Abhaya Hridaya mudra",
+       "Abhaya mudra",
+       "Abu Al Saoud",
+       "Accomplished pose",
+       "Active Gyan mudra",
+       "Adalsteinsdottir"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 456,
+      "picks": [
+       "Amanar",
+       "Arabian",
+       "Ashtanga Primary Series",
+       "Ashva Sanchalanasana",
+       "Assemblé",
+       "Attitude",
+       "Baby Crow",
+       "Back drop",
+       "Back handspring back tuck",
+       "Back handspring step-out"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 29,
+      "picks": [
+       "Aerial",
+       "Arabesque",
+       "Arch",
+       "Back handspring",
+       "Backflip",
+       "Bound angle pose",
+       "Bridge",
+       "Cat-cow",
+       "Child's pose",
+       "Cobra pose"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Cartwheel",
+       "Downward dog",
+       "Handstand",
+       "Pirouette",
+       "Somersault",
+       "Spin",
+       "Splits"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a way to say thank you in any language (phrases over 2 words don't count)",
+    "accepted": 3722,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Kirimvose"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3567,
+      "picks": [
+       "'Adhabnak ma'na",
+       "'Alšip-mak",
+       "'Anjad shukran",
+       "'Isht",
+       "À ringraziavvi",
+       "A useni",
+       "A yettaama",
+       "Aabhar",
+       "Aabhari",
+       "Aabhari aahe"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 136,
+      "picks": [
+       "A dank",
+       "Ačiū",
+       "Ahéhee'",
+       "Aitäh",
+       "Ankthay ouyay",
+       "Appreciate that",
+       "Appreciate you",
+       "Appreciated",
+       "Arigathanks gozaimuch",
+       "Arigato gozaimashita"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 11,
+      "picks": [
+       "Appreciate it",
+       "Arigato gozaimasu",
+       "Cheers",
+       "Danke schön",
+       "Dōmo arigatō",
+       "Merci beaucoup",
+       "Muchas gracias",
+       "Obrigado",
+       "Shukran",
+       "Spasibo"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Arigato",
+       "Danke",
+       "Gracias",
+       "Grazie",
+       "Merci",
+       "Thank you",
+       "Thanks"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a movie where the main character is a teenager",
+    "accepted": 14215,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Gran Turismo"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 13617,
+      "picks": [
+       "¡¡¡A tope!!!",
+       "¡¡Cachún cachún ra-ra!!",
+       "¡Sufre, mamón!",
+       "...ing",
+       "...schwierig, sich zu verloben",
+       "...verdammt, ich bin erwachsen",
+       ".Dog (2021)",
+       ".hack//G.U. Trilogy",
+       ".hack//The Movie",
+       "'n Saak van Geloof"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 510,
+      "picks": [
+       "16 Wishes",
+       "20th Century Girl",
+       "21 Jump Street",
+       "3 Idiots",
+       "5 Centimeters per Second",
+       "A Bronx Tale",
+       "A Clockwork Orange",
+       "A Goofy Movie",
+       "A Minecraft Movie",
+       "A Nightmare on Elm Street"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 78,
+      "picks": [
+       "10 Things I Hate About You",
+       "13 Going on 30",
+       "17 Again",
+       "A Cinderella Story",
+       "American Pie",
+       "Back to the Future Part II",
+       "Big Hero 6",
+       "Carrie",
+       "Clueless",
+       "Dead Poets Society"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Back to the Future",
+       "Ferris Bueller's Day Off",
+       "Harry Potter and the Prisoner of Azkaban",
+       "High School Musical",
+       "Mean Girls",
+       "Superbad",
+       "The Hunger Games",
+       "The Karate Kid",
+       "Twilight"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city or town with more people than its country’s capital",
+    "accepted": 321,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hempstead"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 235,
+      "picks": [
+       "Aba",
+       "Abaamang",
+       "Abeokuta",
+       "Abomey-Calavi",
+       "Aconibe",
+       "Acurenam",
+       "Ado-Ekiti",
+       "Airai",
+       "Aiwo",
+       "Akure"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 66,
+      "picks": [
+       "Abidjan",
+       "Adelaide",
+       "Aleppo",
+       "Almaty",
+       "Atlanta",
+       "Auckland",
+       "Austin",
+       "Basel",
+       "Belize City",
+       "Belo Horizonte"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Chicago",
+       "Dallas",
+       "Dubai",
+       "Houston",
+       "Istanbul",
+       "Miami",
+       "Montreal",
+       "Mumbai",
+       "Rio de Janeiro",
+       "San Francisco"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Los Angeles",
+       "Melbourne",
+       "New York",
+       "Sydney",
+       "Toronto"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a way to preserve food",
+    "accepted": 414,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Frog in milk"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 343,
+      "picks": [
+       "1-Methylcyclopropene",
+       "4-Hexylresorcinol",
+       "4-Hydroxymethyl-2,6-di-tert-butylphenol",
+       "Acetaldehyde fumigation",
+       "Acetic acid",
+       "Acrylonitrile fumigation",
+       "Allyl isothiocyanate",
+       "Alstonia bark",
+       "Alum salting",
+       "Anoxomer"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 52,
+      "picks": [
+       "Acidification",
+       "Active packaging",
+       "Ageing cheese",
+       "Alcohol",
+       "Aspic",
+       "Blanching",
+       "Blast chilling",
+       "Burying",
+       "Candying",
+       "Cave storage"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 15,
+      "picks": [
+       "Airtight container",
+       "Brining",
+       "Canning",
+       "Chemical preservatives",
+       "Covering in oil",
+       "Curing",
+       "Drying",
+       "Fermenting",
+       "Freeze-drying",
+       "Making jam"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Freezing",
+       "Pickling",
+       "Refrigeration"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a title for the head of a city, region, or country (like president)",
+    "accepted": 2265,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Fishing admiral"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2137,
+      "picks": [
+       "'Akariki",
+       "Aankáawu",
+       "Aare Ona Kakanfo",
+       "Abba Gadaa",
+       "Abba Koro",
+       "Abbess",
+       "Abbo Shaykh Daali",
+       "Adansihene",
+       "Addatuang",
+       "Adelantado"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 109,
+      "picks": [
+       "Administrator",
+       "Alderman",
+       "Archduchess",
+       "Archduke",
+       "Autocrat",
+       "Baron",
+       "Baroness",
+       "Borough president",
+       "Caesar",
+       "Caliph"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Chancellor",
+       "Chief",
+       "Duke",
+       "Emperor",
+       "Empress",
+       "Lady",
+       "Lord",
+       "Mayor",
+       "Pharaoh",
+       "Pope"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Governor",
+       "King",
+       "President",
+       "Prime minister",
+       "Queen"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a holiday that falls on a different date depending on the year",
+    "accepted": 7450,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Programmers' Day"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 7203,
+      "picks": [
+       "'Obby 'Oss Festival",
+       "1 Kislev (Chabad)",
+       "13 Nisan",
+       "14 Kislev",
+       "15 Elul (Chabad)",
+       "15 Khordad Uprising",
+       "2 Iyar (Chabad)",
+       "22q Awareness Week",
+       "24 Hours for the Lord",
+       "28 Sivan"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 228,
+      "picks": [
+       "100th Day of School",
+       "Administrative Professionals Day",
+       "Advent",
+       "Advent Sunday",
+       "AFL Grand Final Friday",
+       "All Saints' Day",
+       "All Souls' Day",
+       "Amazon Prime Day",
+       "Annunciation",
+       "Arbor Day"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Columbus Day",
+       "Cyber Monday",
+       "Diwali",
+       "Easter",
+       "Eid al-Fitr",
+       "Good Friday",
+       "Hanukkah",
+       "Labor Day",
+       "Lunar New Year",
+       "Martin Luther King Jr. Day"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Black Friday",
+       "Father's Day",
+       "Mother's Day",
+       "Ramadan",
+       "Thanksgiving"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 138,
   "date": "2026-11-30",
   "prompts": [
