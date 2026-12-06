@@ -1,5 +1,512 @@
 [
  {
+  "n": 144,
+  "date": "2026-12-06",
+  "prompts": [
+   {
+    "q": "Name a type of bread or flatbread",
+    "accepted": 5418,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Salt-rising bread"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5072,
+      "picks": [
+       "1. August-Weggen",
+       "Aab tschot",
+       "Abadir de Imilchil",
+       "Abekku toast",
+       "Ablandao",
+       "Ablo",
+       "Abogao",
+       "Aboriginesweckerl",
+       "Abrazo de crema",
+       "Acambarita"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 321,
+      "picks": [
+       "Afghan bread",
+       "Aish baladi",
+       "Almond croissant",
+       "Almond flour bread",
+       "Aloo paratha",
+       "Anpan",
+       "Apple bread",
+       "Arepa",
+       "Asiago bread",
+       "Asiago ciabatta"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Bagel",
+       "Baguette",
+       "Banana bread",
+       "Brioche",
+       "Challah",
+       "Ciabatta",
+       "Cornbread",
+       "Croissant",
+       "Focaccia",
+       "Garlic bread"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Naan",
+       "Pita",
+       "Rye bread",
+       "Sourdough",
+       "White bread",
+       "Whole wheat bread"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country whose name is two words long",
+    "accepted": 29,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Solomon Islands"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5,
+      "picks": [
+       "Burkina Faso",
+       "Guinea-Bissau",
+       "Marshall Islands",
+       "Sierra Leone",
+       "The Gambia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 11,
+      "picks": [
+       "Cape Verde",
+       "East Timor",
+       "El Salvador",
+       "Equatorial Guinea",
+       "Ivory Coast",
+       "North Macedonia",
+       "Northern Ireland",
+       "Saint Lucia",
+       "San Marino",
+       "The Bahamas"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 6,
+      "picks": [
+       "Costa Rica",
+       "Czech Republic",
+       "Dominican Republic",
+       "Saudi Arabia",
+       "South Sudan",
+       "Sri Lanka"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "New Zealand",
+       "North Korea",
+       "South Africa",
+       "South Korea",
+       "United Kingdom",
+       "United States"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fictional prince or princess",
+    "accepted": 17371,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Captain Nemo"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 16972,
+      "picks": [
+       "A-Drei",
+       "A-Li",
+       "A-rang",
+       "A-yeon Ryu",
+       "A'di (Marvel Comics)",
+       "A'Tor",
+       "A'Zhu",
+       "A'Zi",
+       "Aanya",
+       "Aaqil"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 357,
+      "picks": [
+       "Achilles",
+       "Aelin Galathynius",
+       "Aemond Targaryen",
+       "Agatha (The School for Good and Evil)",
+       "Aisha",
+       "Alagan Dhiren",
+       "Alice (Kingdom Hearts)",
+       "Amalia Sheran Sharm",
+       "Amarendra Baahubali",
+       "Andromeda"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 33,
+      "picks": [
+       "Aladdin",
+       "Anastasia",
+       "Anna",
+       "Aurora",
+       "Beast",
+       "Belle",
+       "Buttercup",
+       "Elena of Avalor",
+       "Flynn Rider",
+       "Hans"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Ariel",
+       "Cinderella",
+       "Elsa",
+       "Jasmine",
+       "Moana",
+       "Prince Charming",
+       "Rapunzel",
+       "Snow White"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of glue or tape",
+    "accepted": 1918,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Birch tar"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1707,
+      "picks": [
+       "1-inch Type A videotape",
+       "1-inch Type B videotape",
+       "1-inch Type C videotape",
+       "15-minute epoxy",
+       "3D Gloop!",
+       "3D print glue",
+       "3M 5200",
+       "3M Scotch cartridge",
+       "4-META resin cement",
+       "4-track cartridge"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 192,
+      "picks": [
+       "8-track tape",
+       "Adhesive magnetic tape",
+       "Adhesive nail tabs",
+       "Adhesive putty",
+       "Adhesive tape",
+       "All-purpose glue",
+       "Amazing Goop",
+       "Animal glue",
+       "Anti-slip tape",
+       "Athletic tape"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Clear tape",
+       "Double-sided tape",
+       "Electrical tape",
+       "Epoxy",
+       "Flex Tape",
+       "Glitter glue",
+       "Gorilla Glue",
+       "Hot glue",
+       "Masking tape",
+       "Medical tape"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Duct tape",
+       "Glue stick",
+       "Super glue",
+       "White glue"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+    "accepted": 923,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Odobenocetops"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 838,
+      "picks": [
+       "Acrodelphis",
+       "Acrophoca",
+       "Acrophyseter",
+       "Adicetus",
+       "Aegicetus",
+       "Aegyptocetus",
+       "Aetiocetus",
+       "African dusky dolphin",
+       "Africanacetus",
+       "Afro-Iberian harbor porpoise"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 70,
+      "picks": [
+       "Adélie penguin",
+       "Amazon river dolphin",
+       "Antarctic blue whale",
+       "Antarctic seal",
+       "Baiji",
+       "Baikal seal",
+       "Baleen whale",
+       "Basilosaurus",
+       "Beaked whale",
+       "Bearded seal"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "African penguin",
+       "Beluga",
+       "Dolphin",
+       "Elephant seal",
+       "Humpback whale",
+       "King penguin",
+       "Leopard seal",
+       "Narwhal",
+       "Walrus"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Blue whale",
+       "Emperor penguin",
+       "Orca",
+       "Sea lion",
+       "Sperm whale"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an empire or ruling dynasty from history",
+    "accepted": 4081,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "House of Reuss"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3898,
+      "picks": [
+       "'Abd al-'Aziz dynasty",
+       "'Umarid dynasty",
+       "Aarberg-Valangin",
+       "Abashitsetse dynasty",
+       "Abbadid dynasty",
+       "Abbasi dynasty of Bahawalpur",
+       "Abdali dynasty",
+       "Abdallab",
+       "Abe clan",
+       "Abel dynasty"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 167,
+      "picks": [
+       "Abbasid Caliphate",
+       "Akkadian Empire",
+       "Arab Caliphate",
+       "Armenian Empire",
+       "Asante Empire",
+       "Assad family",
+       "Athenian Empire",
+       "Austria-Hungary",
+       "Austrian Empire",
+       "Ayutthaya Kingdom"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 11,
+      "picks": [
+       "Aztec Empire",
+       "Byzantine Empire",
+       "Chinese Empire",
+       "Han dynasty",
+       "Inca Empire",
+       "Ming dynasty",
+       "Mughal Empire",
+       "Persian Empire",
+       "Qin dynasty",
+       "Qing dynasty"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "British Empire",
+       "Mongol Empire",
+       "Ottoman Empire",
+       "Roman Empire"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a video game published by Nintendo",
+    "accepted": 1441,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Uniracers"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1043,
+      "picks": [
+       "10-Yard Fight",
+       "1080° Avalanche",
+       "3D Tetris",
+       "4 Nin Uchi Mahjong",
+       "A Boy and His Blob: Trouble on Blobolonia",
+       "A Kappa's Trail",
+       "Active Health with Carol Vorderman",
+       "Advance Wars 1+2: Re-Boot Camp",
+       "Advance Wars: Days of Ruin",
+       "Advance Wars: Dual Strike"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 361,
+      "picks": [
+       "1-2-Switch",
+       "1080° Snowboarding",
+       "Advance Wars",
+       "Advance Wars 2: Black Hole Rising",
+       "Animal Crossing: City Folk",
+       "Animal Crossing: New Leaf",
+       "Animal Crossing: Pocket Camp",
+       "Animal Crossing: Wild World",
+       "Arms",
+       "Astral Chain"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 27,
+      "picks": [
+       "Animal Crossing: New Horizons",
+       "Dr. Mario",
+       "Kirby's Dream Land",
+       "Luigi's Mansion",
+       "Mario Bros.",
+       "Mario Kart 7",
+       "Mario Kart 8",
+       "Mario Kart Wii",
+       "Mario Party",
+       "Mario Tennis"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Animal Crossing",
+       "Donkey Kong",
+       "Pokémon Red and Blue",
+       "Super Mario Bros.",
+       "Super Mario Kart",
+       "Super Smash Bros.",
+       "The Legend of Zelda",
+       "The Legend of Zelda: Breath of the Wild",
+       "Wii Sports"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 143,
   "date": "2026-12-05",
   "prompts": [
