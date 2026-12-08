@@ -1,5 +1,520 @@
 [
  {
+  "n": 145,
+  "date": "2026-12-07",
+  "prompts": [
+   {
+    "q": "Name something that comes in pairs",
+    "accepted": 5733,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ruth-Aaron pairs"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4954,
+      "picks": [
+       "2A yo-yos",
+       "3A yo-yos",
+       "Ab straps",
+       "Abarcas",
+       "Abducens nerves",
+       "Abducens nuclei",
+       "Abductor digiti minimi",
+       "Abductor hallucis",
+       "Abductor pollicis brevis",
+       "Abductor pollicis longus"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 703,
+      "picks": [
+       "3D glasses",
+       "Achilles tendons",
+       "ACLs",
+       "Action-reaction pairs",
+       "Adductors",
+       "Adrenal glands",
+       "Albatrosses",
+       "Alka-Seltzer",
+       "Alleles",
+       "Almond Joy"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 63,
+      "picks": [
+       "Ankles",
+       "Armpits",
+       "Arms",
+       "Biceps",
+       "Binoculars",
+       "Boots",
+       "Buttocks",
+       "Calves",
+       "Cheeks",
+       "Chopsticks"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 12,
+      "picks": [
+       "Breasts",
+       "Earrings",
+       "Ears",
+       "Eyes",
+       "Feet",
+       "Glasses",
+       "Gloves",
+       "Hands",
+       "Pants",
+       "Shoes"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV show that has a movie based on it",
+    "accepted": 2755,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "The Quatermass Experiment"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2305,
+      "picks": [
+       "¡Mucha Lucha!",
+       "#lovemilla",
+       "1 Kakak 7 Ponakan",
+       "100% Lucha",
+       "101st Marriage Proposal",
+       "13 Demon Street",
+       "21 Emon",
+       "2gether: The Series",
+       "3000 Leagues in Search of Mother",
+       "31 Minutos"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 385,
+      "picks": [
+       "24",
+       "Absolutely Fabulous",
+       "Æon Flux",
+       "Afro Samurai",
+       "Aladdin",
+       "ALF",
+       "All That",
+       "Altered Carbon",
+       "Animaniacs",
+       "Anne of Green Gables"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 60,
+      "picks": [
+       "21 Jump Street",
+       "Alvin and the Chipmunks",
+       "Attack on Titan",
+       "Avatar: The Last Airbender",
+       "Batman",
+       "Baywatch",
+       "Beavis and Butt-Head",
+       "Bewitched",
+       "Bob's Burgers",
+       "Breaking Bad"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Scooby-Doo, Where Are You!",
+       "SpongeBob SquarePants",
+       "Star Trek",
+       "The Simpsons"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city in China or Russia (towns count too)",
+    "accepted": 38408,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Dubna"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 38231,
+      "picks": [
+       "1-go otdeleniya sovkhoza «Krasnopolsky»",
+       "1-go otdeleniya sovkhoza «Maslovsky»",
+       "1-go otdeleniya sovkhoza «Novousmansky»",
+       "1-go uchastka instituta imeni Dokuchayeva",
+       "1-y",
+       "1st Itkulovo",
+       "1st Turkmenevo",
+       "2-go otdeleniya sovkhoza «Pobeda»",
+       "20-y km",
+       "2nd Itkulovo"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 164,
+      "picks": [
+       "Amur",
+       "Anyang",
+       "Arkhangelsk",
+       "Astrakhan",
+       "Baikal",
+       "Baotou",
+       "Belgorod",
+       "Beslan",
+       "Birobidzhan",
+       "Bryansk"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "Chengdu",
+       "Chongqing",
+       "Guangzhou",
+       "Macau",
+       "Saint Petersburg",
+       "Shenzhen",
+       "Sochi",
+       "Wuhan"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Beijing",
+       "Hong Kong",
+       "Moscow",
+       "Shanghai"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a procedure you can get at the dentist",
+    "accepted": 1318,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Waterloo teeth"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1154,
+      "picks": [
+       "3-on-6 implants",
+       "3D facial photograph",
+       "3D facial scan",
+       "3D-printed crown",
+       "3D-printed dental implant",
+       "3D-printed retainer",
+       "3D-printed veneers",
+       "Abbe-Estlander operation",
+       "Abutment placement",
+       "Accelerated orthodontics"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 145,
+      "picks": [
+       "Abscess drainage",
+       "Abscess treatment",
+       "Air polishing",
+       "Amalgam filling",
+       "Amalgam removal",
+       "Bad breath treatment",
+       "Biopsy",
+       "Bite adjustment",
+       "Bitewing X-ray",
+       "Blood draw"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Bridge",
+       "Clear aligners",
+       "Crown",
+       "Dental exam",
+       "Dental implant",
+       "Dentures",
+       "Fluoride treatment",
+       "Retainer",
+       "Teeth straightening",
+       "Teeth whitening"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Braces",
+       "Cleaning",
+       "Filling",
+       "Root canal",
+       "Tooth extraction",
+       "Wisdom teeth removal"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a brand of headphones or earbuds",
+    "accepted": 4535,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Baldwin"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4361,
+      "picks": [
+       "&COLOR",
+       "100Ampere",
+       "1byone",
+       "1Custom",
+       "1Hora",
+       "1Mii",
+       "1STPLAYER",
+       "24/7 Life by 7-Eleven",
+       "2B",
+       "2BOOM"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 159,
+      "picks": [
+       "1MORE",
+       "3M",
+       "64 Audio",
+       "7Hz",
+       "Acer",
+       "adidas",
+       "AIAIAI",
+       "Aiwa",
+       "AKG",
+       "Alienware"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Audio-Technica",
+       "Google",
+       "JBL",
+       "Logitech",
+       "Raycon",
+       "Razer",
+       "Samsung",
+       "Sennheiser",
+       "Skullcandy",
+       "Turtle Beach"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Apple",
+       "Beats",
+       "Bose",
+       "Sony"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an area of law a lawyer can specialize in",
+    "accepted": 2472,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Heart balm torts"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2161,
+      "picks": [
+       "1031 exchanges",
+       "340B drug pricing",
+       "3D printing law",
+       "9/11 Victim Compensation Fund",
+       "Aarhus Convention claims",
+       "Aboriginal customary law",
+       "Aboriginal heritage law",
+       "Abuse claims",
+       "Abuse of dominance",
+       "Abuse of process"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 279,
+      "picks": [
+       "Abortion law",
+       "Administrative law",
+       "Admiralty and maritime law",
+       "Adoption",
+       "Adverse possession",
+       "Advertising law",
+       "Age discrimination",
+       "Agricultural law",
+       "Alimony",
+       "Alternative dispute resolution"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 27,
+      "picks": [
+       "Bankruptcy",
+       "Business law",
+       "Car accidents",
+       "Child custody",
+       "Civil law",
+       "Civil rights",
+       "Constitutional law",
+       "Contract law",
+       "Copyright law",
+       "Corporate law"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Criminal law",
+       "Family law",
+       "Immigration law",
+       "Personal injury"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+    "accepted": 5495,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Wooden Fish"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4751,
+      "picks": [
+       "#Bible",
+       "#Compass",
+       "1 2 3 4 Player Games",
+       "1-800 Contacts",
+       "1.1.1.1",
+       "1&1 Control-Center",
+       "100 Mystery Buttons",
+       "100 Years",
+       "101 Okey Plus",
+       "1112 Delivery"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 659,
+      "picks": [
+       "4 Pics 1 Word",
+       "7-Eleven",
+       "8 Ball Pool",
+       "ABCmouse",
+       "Abercrombie & Fitch",
+       "AccuWeather",
+       "Acorns",
+       "adidas",
+       "Adobe Acrobat Reader",
+       "Adobe Express"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 74,
+      "picks": [
+       "Airbnb",
+       "Among Us",
+       "Angry Birds 2",
+       "Apple Music",
+       "Apple TV",
+       "Brawl Stars",
+       "Bumble",
+       "Calculator",
+       "Calendar",
+       "Call of Duty: Mobile"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "Amazon",
+       "Facebook",
+       "Instagram",
+       "Netflix",
+       "Snapchat",
+       "Spotify",
+       "TikTok",
+       "Uber",
+       "X",
+       "YouTube"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 144,
   "date": "2026-12-06",
   "prompts": [
