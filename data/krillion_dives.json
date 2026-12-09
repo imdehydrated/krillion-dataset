@@ -1,5 +1,502 @@
 [
  {
+  "n": 146,
+  "date": "2026-12-08",
+  "prompts": [
+   {
+    "q": "Name a type of pepper",
+    "accepted": 5681,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Española Improved"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5577,
+      "picks": [
+       "007 Pot",
+       "273 chilli",
+       "334 chilli",
+       "7 Molhos",
+       "7 Pot Apocalypse",
+       "7 Pot Barrackpore",
+       "7 Pot Bhutlah Bubblegum",
+       "7 Pot Brain Strain",
+       "7 Pot Brain Strain Yellow",
+       "7 Pot Brown"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 85,
+      "picks": [
+       "7 Pot",
+       "Ají amarillo",
+       "Ají dulce",
+       "Ají panca",
+       "Aleppo pepper",
+       "Alligator pepper",
+       "Allspice",
+       "Anaheim pepper",
+       "Ancho",
+       "Ashanti pepper"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Banana pepper",
+       "Carolina Reaper",
+       "Cayenne",
+       "Chipotle",
+       "Crushed red pepper",
+       "Habanero",
+       "Hot pepper",
+       "Paprika",
+       "Peppercorn",
+       "Serrano"
+      ]
+     },
+     {
+      "name": "Too Clever",
+      "count": 1,
+      "picks": [
+       "Dr Pepper"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Bell pepper",
+       "Black pepper",
+       "Chili pepper",
+       "Ghost pepper",
+       "Jalapeño"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a pro sports team that has won its league championship since 2000",
+    "accepted": 9623,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Brawn GP"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 9369,
+      "picks": [
+       "08 Stockholm Human Rights",
+       "1. FC Heidenheim",
+       "1. FC Kaiserslautern",
+       "1. FC Köln",
+       "1. FC Lübars",
+       "1. FC Magdeburg",
+       "1. FC Nürnberg",
+       "1. FC Saarbrücken",
+       "1. FC Schweinfurt 05",
+       "1. FC Slovácko"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 212,
+      "picks": [
+       "Ajax",
+       "Al Ahly",
+       "Al-Hilal",
+       "Al-Ittihad (Saudi Arabia)",
+       "Al-Nassr",
+       "Anaheim Ducks",
+       "Anderlecht",
+       "Arizona Diamondbacks",
+       "AS Monaco",
+       "AS Roma"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 34,
+      "picks": [
+       "AC Milan",
+       "Arsenal",
+       "Baltimore Ravens",
+       "Bayern Munich",
+       "Boston Red Sox",
+       "Chelsea",
+       "Chicago Blackhawks",
+       "Chicago Cubs",
+       "Cleveland Cavaliers",
+       "Denver Broncos"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Boston Celtics",
+       "Golden State Warriors",
+       "Kansas City Chiefs",
+       "Los Angeles Dodgers",
+       "Los Angeles Lakers",
+       "New England Patriots",
+       "New York Yankees"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV channel for kids",
+    "accepted": 1064,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "La Chaîne du Père Noël"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1012,
+      "picks": [
+       "¡Haz Clic!",
+       "¡Sorpresa!",
+       "10 Shake",
+       "100% Kidz",
+       "123TV",
+       "13 Kids",
+       "18 Channel",
+       "21 Junior",
+       "33 Kids Channel",
+       "360 Doraemon"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 43,
+      "picks": [
+       "4Kids",
+       "ABC Kids",
+       "Algerian 4kids",
+       "Baby Einstein",
+       "BabyFirst",
+       "BabyTV",
+       "BBC Kids",
+       "Boing",
+       "Brat TV",
+       "Cartoonito"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 5,
+      "picks": [
+       "Boomerang",
+       "Disney Junior",
+       "Disney XD",
+       "Nick Jr.",
+       "PBS Kids"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Cartoon Network",
+       "Disney Channel",
+       "Nickelodeon"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a chemical element whose name ends in N, R, or E",
+    "accepted": 25,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tennessine"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3,
+      "picks": [
+       "Astatine",
+       "Manganese",
+       "Oganesson"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 8,
+      "picks": [
+       "Bromine",
+       "Fluorine",
+       "Krypton",
+       "Radon",
+       "Silicon",
+       "Tin",
+       "Tungsten",
+       "Xenon"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "Argon",
+       "Boron",
+       "Chlorine",
+       "Copper",
+       "Iodine",
+       "Neon",
+       "Silver",
+       "Sulfur"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Carbon",
+       "Hydrogen",
+       "Iron",
+       "Nitrogen",
+       "Oxygen"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a game you can play with a standard deck of cards",
+    "accepted": 5809,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Eleusis"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5680,
+      "picks": [
+       "¡Dualista!",
+       ".357 Magnum",
+       "1 Zodiac",
+       "10 Bridge",
+       "10 Phases",
+       "100 Years War",
+       "1000",
+       "1001",
+       "101",
+       "1111-9999"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 116,
+      "picks": [
+       "500",
+       "500 Rum",
+       "All Fours",
+       "Andar Bahar",
+       "Around the World",
+       "Baccarat",
+       "Baloot",
+       "Beggar My Neighbour",
+       "Belote",
+       "Bid Whist"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "52 Pickup",
+       "Bridge",
+       "Cribbage",
+       "Hearts",
+       "Rummy",
+       "Spades",
+       "Texas hold 'em",
+       "War"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Blackjack",
+       "Go Fish",
+       "Poker",
+       "Solitaire"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a programming language or a fictional language",
+    "accepted": 22136,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ptydepe"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 21984,
+      "picks": [
+       "--C-=C-C--",
+       "--yay",
+       "-1 bytes :/",
+       "-2147483648 bytes .-.",
+       "-9223372036854775808 bytes @ @",
+       "-Data Storage",
+       "-hacker",
+       "-hw",
+       "-Output",
+       "-string"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 134,
+      "picks": [
+       "Abyssal",
+       "ActionScript",
+       "Ada",
+       "Alienese",
+       "Ancient Language",
+       "Animalese",
+       "App Inventor",
+       "AppleScript",
+       "Arduino programming language",
+       "Assembly language"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Binary",
+       "C",
+       "C#",
+       "C++",
+       "CSS",
+       "Dothraki",
+       "Elvish",
+       "High Valyrian",
+       "Pig Latin",
+       "Rust"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "HTML",
+       "Java",
+       "JavaScript",
+       "Klingon",
+       "Python"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+    "accepted": 46,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Netherlands"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 12,
+      "picks": [
+       "Antigua and Barbuda",
+       "Belize",
+       "Grenada",
+       "Lebanon",
+       "Montenegro",
+       "Nicaragua",
+       "Palestine",
+       "Saint Kitts and Nevis",
+       "Saint Vincent and the Grenadines",
+       "Slovenia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 19,
+      "picks": [
+       "Albania",
+       "Algeria",
+       "Bosnia and Herzegovina",
+       "Colombia",
+       "Costa Rica",
+       "Cyprus",
+       "Dominica",
+       "Guatemala",
+       "Honduras",
+       "Israel"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Barbados",
+       "Croatia",
+       "Dominican Republic",
+       "Egypt",
+       "France",
+       "Haiti",
+       "Mexico",
+       "Turkey",
+       "United States"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Cuba",
+       "Greece",
+       "Italy",
+       "Jamaica",
+       "Spain"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 145,
   "date": "2026-12-07",
   "prompts": [
