@@ -1,5 +1,510 @@
 [
  {
+  "n": 147,
+  "date": "2026-12-09",
+  "prompts": [
+   {
+    "q": "Name a watch brand",
+    "accepted": 5189,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tikker"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5011,
+      "picks": [
+       "1:Face",
+       "10:10 by Nendo",
+       "121Time",
+       "1776 Atelier",
+       "2(X)IST",
+       "219",
+       "22 Design Studio",
+       "22Studio",
+       "2CAN",
+       "2E"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 157,
+      "picks": [
+       "A. Lange & Söhne",
+       "Accurist",
+       "Adidas",
+       "Alba",
+       "Alpina",
+       "Amazfit",
+       "Anko",
+       "Anne Klein",
+       "Armani",
+       "Armani Exchange"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 17,
+      "picks": [
+       "Apple",
+       "Audemars Piguet",
+       "Cartier",
+       "Citizen",
+       "Fitbit",
+       "Fossil",
+       "G-Shock",
+       "Garmin",
+       "Gucci",
+       "Omega"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Casio",
+       "Rolex",
+       "Seiko"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name two countries that share a land border (like USA, Mexico)",
+    "accepted": 321,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Botswana and Zambia"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 114,
+      "picks": [
+       "Afghanistan and Tajikistan",
+       "Afghanistan and Turkmenistan",
+       "Afghanistan and Uzbekistan",
+       "Albania and Montenegro",
+       "Albania and North Macedonia",
+       "Algeria and Mali",
+       "Algeria and Mauritania",
+       "Algeria and Niger",
+       "Angola and Namibia",
+       "Angola and Republic of the Congo"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 174,
+      "picks": [
+       "Afghanistan and China",
+       "Afghanistan and Iran",
+       "Albania and Greece",
+       "Albania and Kosovo",
+       "Algeria and Libya",
+       "Algeria and Morocco",
+       "Algeria and Tunisia",
+       "Andorra and France",
+       "Andorra and Spain",
+       "Angola and Democratic Republic of the Congo"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Afghanistan and Pakistan",
+       "Argentina and Brazil",
+       "Argentina and Chile",
+       "Austria and Germany",
+       "Bangladesh and India",
+       "China and India",
+       "China and Mongolia",
+       "China and Nepal",
+       "China and North Korea",
+       "China and Russia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Canada and United States",
+       "India and Pakistan",
+       "Mexico and United States",
+       "North Korea and South Korea",
+       "Portugal and Spain",
+       "Russia and Ukraine"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+    "accepted": 3947,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Jason David Frank"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3753,
+      "picks": [
+       "Aadhav Krishna",
+       "Aadhi Keshava",
+       "Aadi Saikumar",
+       "Aafiya Sayed",
+       "Aafiya Syed",
+       "Aakarsh Adithya",
+       "Aakash",
+       "Aamani",
+       "Aanchal Shah",
+       "Aari Arujunan"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 180,
+      "picks": [
+       "Aaron Taylor-Johnson",
+       "Adam Driver",
+       "Adam Scott",
+       "Ajay Devgn",
+       "Akshay Kumar",
+       "Alan Ritchson",
+       "Alexander Skarsgård",
+       "Alfie Williams",
+       "Ali Wong",
+       "Alia Bhatt"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Amanda Seyfried",
+       "Brad Pitt",
+       "Chris Hemsworth",
+       "Chris Pratt",
+       "Dwayne Johnson",
+       "Inde Navarrette",
+       "Robert Pattinson",
+       "Tom Cruise",
+       "Tom Hanks",
+       "Zendaya"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Matt Damon",
+       "Ryan Gosling",
+       "Tom Holland"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a car model (like Honda Civic)",
+    "accepted": 12542,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Amphicar 770"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10963,
+      "picks": [
+       "1961 DeSoto",
+       "212 T01",
+       "212 X03",
+       "9ff GT9",
+       "A & O Patton",
+       "A & O Scout",
+       "A.D. Tramontana",
+       "A1GP Powered by Ferrari",
+       "AAS GT Malan",
+       "Abarth 1000 GT Coupé"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1486,
+      "picks": [
+       "AC Cobra",
+       "Acura ILX",
+       "Acura MDX",
+       "Acura RDX",
+       "Acura RSX",
+       "Acura TL",
+       "Acura TLX",
+       "Acura TSX",
+       "AITO M7",
+       "Alfa Romeo 147"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 87,
+      "picks": [
+       "Audi R8",
+       "BMW 3 Series",
+       "BMW M3",
+       "BMW X5",
+       "Cadillac Escalade",
+       "Chevrolet Camaro",
+       "Chevrolet Corvette",
+       "Chevrolet Equinox",
+       "Chevrolet Impala",
+       "Chevrolet Silverado"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Honda Civic",
+       "Toyota Camry",
+       "Toyota Corolla",
+       "Toyota Prius",
+       "Volkswagen Beetle"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+    "accepted": 20517,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Jason Everman"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19288,
+      "picks": [
+       "&ME",
+       "A-na",
+       "A-Plus",
+       "A. J. Jackson",
+       "A. J. Mazzetti",
+       "A. J. Pero",
+       "A. Jay Popoff",
+       "A.B. Rock",
+       "A'Salfo",
+       "A$AP Ant"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1180,
+      "picks": [
+       "$crim",
+       "3D",
+       "50 Cent",
+       "A-Trak",
+       "A.B. Quintanilla",
+       "A$AP Ferg",
+       "A$AP Rocky",
+       "Aaron Dessner",
+       "Aaron Lewis",
+       "Ace Frehley"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 44,
+      "picks": [
+       "Adam Levine",
+       "Alex Turner",
+       "Beyoncé",
+       "Bob Marley",
+       "Bono",
+       "Brendon Urie",
+       "Bruno Mars",
+       "Camila Cabello",
+       "Chester Bennington",
+       "Chris Martin"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Freddie Mercury",
+       "Harry Styles",
+       "John Lennon",
+       "Zayn Malik"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+    "accepted": 1204,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Jackie Howe"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 818,
+      "picks": [
+       "'90s jeans",
+       "3-inch inseam",
+       "5-inch inseam",
+       "7-inch inseam",
+       "7/8 length",
+       "9-inch inseam",
+       "Abadá",
+       "Abadan",
+       "ABC pants",
+       "Acid wash tee"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 311,
+      "picks": [
+       "2-in-1 shorts",
+       "A-line top",
+       "Acid-wash jeans",
+       "Anarkali kurta",
+       "Anarkali salwar kameez",
+       "Ankara shirt",
+       "Ankle-length",
+       "Áo dài",
+       "Asymmetrical top",
+       "Athletic fit"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 70,
+      "picks": [
+       "Baggy jeans",
+       "Basketball jersey",
+       "Basketball shorts",
+       "Bell-bottoms",
+       "Bermuda shorts",
+       "Bike shorts",
+       "Blouse",
+       "Board shorts",
+       "Bootcut",
+       "Boxer shorts"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Jeans",
+       "Sweatpants",
+       "T-shirt",
+       "Tank top"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+    "accepted": 9262,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Héctor Castro"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8675,
+      "picks": [
+       "Aaron Hickey",
+       "Aaron Lawrence",
+       "Aaron Mokoena",
+       "Aarón Padilla",
+       "Abbie Larkin",
+       "Abbie McManus",
+       "Abbosbek Fayzullaev",
+       "Abby Dahlkemper",
+       "Abby Erceg",
+       "Abdallah El Said"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 536,
+      "picks": [
+       "Aaron Lennon",
+       "Aaron Mooy",
+       "Aaron Ramsey",
+       "Aaron Wan-Bissaka",
+       "Abdukodir Khusanov",
+       "Achraf Hakimi",
+       "Ada Hegerberg",
+       "Adriano",
+       "Adrien Rabiot",
+       "Ahmed Musa"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 45,
+      "picks": [
+       "Abby Wambach",
+       "Alex Morgan",
+       "Andrés Iniesta",
+       "Ángel Di María",
+       "Antoine Griezmann",
+       "Carli Lloyd",
+       "Christian Pulisic",
+       "David Beckham",
+       "Didier Drogba",
+       "Diego Maradona"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Cristiano Ronaldo",
+       "Kylian Mbappé",
+       "Lionel Messi",
+       "Neymar",
+       "Pelé"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 146,
   "date": "2026-12-08",
   "prompts": [
