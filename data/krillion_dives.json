@@ -1,5 +1,494 @@
 [
  {
+  "n": 149,
+  "date": "2026-12-11",
+  "prompts": [
+   {
+    "q": "Name a person who lived before the year 1 AD",
+    "accepted": 15027,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Arrhichion"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 14755,
+      "picks": [
+       "1 Earthquake",
+       "A-da-ri-A-shur",
+       "A-hi-a-tal",
+       "A'annepada",
+       "Aabed-El I",
+       "Aácatl",
+       "Aacheperkareseneb",
+       "Aamu",
+       "Aanecht",
+       "Aaron, son of Heth"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 245,
+      "picks": [
+       "Aaron",
+       "Abednego",
+       "Aeschylus",
+       "Aesop",
+       "Akhenaten",
+       "Alcibiades",
+       "Amenhotep III",
+       "Amesbury Archer",
+       "Amleth",
+       "Amos"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Abel",
+       "Abraham",
+       "Adam",
+       "Alexander the Great",
+       "Aristotle",
+       "Augustus",
+       "Buddha",
+       "Cain",
+       "Confucius",
+       "Eve"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Cleopatra",
+       "Jesus",
+       "Julius Caesar"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country with a J, Q, X, or Z in its name",
+    "accepted": 26,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tajikistan"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3,
+      "picks": [
+       "Belize",
+       "Bosnia and Herzegovina",
+       "Equatorial Guinea"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 11,
+      "picks": [
+       "Azerbaijan",
+       "Czechia",
+       "Djibouti",
+       "Fiji",
+       "Kazakhstan",
+       "Kyrgyzstan",
+       "Mozambique",
+       "Switzerland",
+       "Tanzania",
+       "Uzbekistan"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Brazil",
+       "Iraq",
+       "Jamaica",
+       "Jordan",
+       "Luxembourg",
+       "New Zealand",
+       "Qatar",
+       "Zambia",
+       "Zimbabwe"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Japan",
+       "Mexico"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something with a built-in drain",
+    "accepted": 1895,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Piscina"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1648,
+      "picks": [
+       "3D printer",
+       "Ab anbar",
+       "Abalone boat",
+       "Aberystwyth beach boat",
+       "Ablution area",
+       "Abra",
+       "Absorption refrigerator",
+       "Accessible basin",
+       "Accessible toilet",
+       "Accommodation barge"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 230,
+      "picks": [
+       "Above-ground pool",
+       "Air compressor",
+       "Air conditioner",
+       "Aircraft carrier",
+       "Airplane",
+       "Airplane toilet",
+       "Airplane wing",
+       "Baby bath",
+       "Balcony",
+       "Baptismal font"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Bathroom sink",
+       "Bidet",
+       "Boat",
+       "Cooler",
+       "Dishwasher",
+       "Drinking fountain",
+       "Hot tub",
+       "Kitchen sink",
+       "Street",
+       "Swimming pool"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Bathtub",
+       "Shower",
+       "Sink",
+       "Toilet"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an animal with at least 8 arms, legs, or tentacles in total",
+    "accepted": 12678,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Pink Floyd pistol shrimp"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 12456,
+      "picks": [
+       "15-spotted money spider",
+       "Aalbu's cave pseudoscorpion",
+       "Abalone visored shrimp",
+       "Abandoned-web orb-weaver",
+       "Abbot purseweb spider",
+       "Aberdare Heliocapensis sunny jumping spider",
+       "Abernathy spring isopod",
+       "Abrupt leather-coral",
+       "Abyssal crangon",
+       "Abyssal sumo crab"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 206,
+      "picks": [
+       "Amano shrimp",
+       "Amazonian giant centipede",
+       "American dog tick",
+       "American lobster",
+       "Antarctic krill",
+       "Arachnid",
+       "Argentine red shrimp",
+       "Arizona bark scorpion",
+       "Asian forest scorpion",
+       "Atlantic horseshoe crab"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Crab",
+       "Daddy longlegs",
+       "Giant squid",
+       "Jellyfish",
+       "Jumping spider",
+       "Lobster",
+       "Scorpion",
+       "Shrimp",
+       "Tarantula",
+       "Widow spider"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Centipede",
+       "Millipede",
+       "Octopus",
+       "Spider",
+       "Squid"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of paint (colors don’t count)",
+    "accepted": 565,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Queen marking paint"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 389,
+      "picks": [
+       "1K primer",
+       "2K primer",
+       "Ablative antifouling paint",
+       "Abrasion-resistant paint",
+       "Acid-resistant paint",
+       "Acoustic paint",
+       "Acrylated rubber paint",
+       "Acrylic distemper",
+       "Acrylic gouache",
+       "Acrylic lacquer"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 162,
+      "picks": [
+       "Acrylic enamel",
+       "Airbrush paint",
+       "Alkyd paint",
+       "Anti-mould paint",
+       "Anti-rust paint",
+       "Antifouling paint",
+       "Antimicrobial paint",
+       "Appliance paint",
+       "Artist paint",
+       "Automotive primer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Acrylic paint",
+       "Automotive paint",
+       "Face paint",
+       "Finger paint",
+       "Gloss paint",
+       "House paint",
+       "Latex paint",
+       "Matte paint",
+       "Primer",
+       "Tempera"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Oil paint",
+       "Spray paint",
+       "Watercolor"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a man-made structure over 150 metres (about 492 feet) tall",
+    "accepted": 11167,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Kijong-dong Flagpole"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 11011,
+      "picks": [
+       "1 Battery Park Plaza",
+       "1 Dag Hammarskjold Plaza",
+       "1 Denison Street",
+       "1 Elizabeth",
+       "1 Financial Town T2",
+       "1 Jackson Park",
+       "1 King West",
+       "1 Leadenhall Street",
+       "1 Macquarie Place",
+       "1 New York Plaza"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 146,
+      "picks": [
+       "10 Columbus Circle",
+       "111 West 57th Street",
+       "1915 Çanakkale Bridge",
+       "2 World Trade Center",
+       "20 Fenchurch Street",
+       "270 Park Avenue",
+       "30 Hudson Yards",
+       "30 Rockefeller Plaza",
+       "432 Park Avenue",
+       "7 World Trade Center"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 5,
+      "picks": [
+       "CN Tower",
+       "Space Needle",
+       "Taipei 101",
+       "Washington Monument",
+       "Willis Tower"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Burj Khalifa",
+       "Eiffel Tower",
+       "Empire State Building",
+       "World Trade Center"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a flower that naturally blooms yellow or white",
+    "accepted": 16751,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Potato"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 16352,
+      "picks": [
+       "A native aniseed",
+       "Aahi",
+       "Aandblom",
+       "Aaron's beard",
+       "Aaronsohnia",
+       "Aawa",
+       "Abajo Fleabane",
+       "Abata cola",
+       "Abbot's Bushmallow",
+       "Abelia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 380,
+      "picks": [
+       "Acacia",
+       "African sunflower",
+       "African violet",
+       "Agapanthus",
+       "Allium",
+       "Almond",
+       "Aloe vera",
+       "Alstroemeria",
+       "Alyssum",
+       "Amaryllis"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Baby's breath",
+       "Buttercup",
+       "Calla lily",
+       "Carnation",
+       "Chrysanthemum",
+       "Jasmine",
+       "Lily of the valley",
+       "Lotus",
+       "Marigold",
+       "Orchid"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Daffodil",
+       "Daisy",
+       "Dandelion",
+       "Lily",
+       "Sunflower",
+       "Tulip"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 147,
   "date": "2026-12-09",
   "prompts": [
