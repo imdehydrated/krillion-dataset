@@ -1,5 +1,522 @@
 [
  {
+  "n": 150,
+  "date": "2026-12-12",
+  "prompts": [
+   {
+    "q": "Name an app that shows your location on a map",
+    "accepted": 15763,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Falling Fruit"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 15511,
+      "picks": [
+       "¿Cuándo Llega?",
+       "@Transdev",
+       "&Charge",
+       "#VaideRota77",
+       "+Barato Combustíveis",
+       "001 Royal Cabs",
+       "001 Taxis",
+       "02 Taksi",
+       "07000 Taxi",
+       "1 North Adventure Trails"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 231,
+      "picks": [
+       "18Birdies",
+       "AccuWeather",
+       "adidas Running",
+       "Airbnb",
+       "Amap",
+       "Apartments.com",
+       "Apple Weather",
+       "Arby's",
+       "Baidu Maps",
+       "BAND"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 17,
+      "picks": [
+       "AllTrails",
+       "DoorDash",
+       "Facebook",
+       "Find My Device",
+       "Google Earth",
+       "Instagram",
+       "Life360",
+       "Lyft",
+       "MapQuest",
+       "Messages"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Apple Maps",
+       "Find My",
+       "Google Maps"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something a waiter brings to your table other than food or drinks",
+    "accepted": 1452,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Saddle"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 997,
+      "picks": [
+       "3D glasses",
+       "Absinthe fountain",
+       "Absinthe glass",
+       "Ah-So",
+       "Allergy pick",
+       "Alsace glass",
+       "Amuse-bouche spoon",
+       "Anti",
+       "Aperitif trolley",
+       "Appetizer tower"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 425,
+      "picks": [
+       "Activity pack",
+       "Afternoon tea menu",
+       "Allergen menu",
+       "Aluminum foil",
+       "Anniversary card",
+       "Appetizer menu",
+       "Appetizer plate",
+       "Apron",
+       "Ashtray",
+       "Asian soup spoon"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 21,
+      "picks": [
+       "Bowl",
+       "Butter knife",
+       "Card machine",
+       "Chopsticks",
+       "Coffee cup",
+       "Dessert menu",
+       "Drinks menu",
+       "Glass",
+       "Kids' menu",
+       "Paper towels"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Check",
+       "Fork",
+       "Knife",
+       "Menu",
+       "Napkin",
+       "Plate",
+       "Silverware",
+       "Spoon"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something designed to be swung by hand",
+    "accepted": 1883,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Slapstick"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1627,
+      "picks": [
+       "0-iron",
+       "1-hybrid",
+       "10-iron",
+       "10-wood",
+       "11-iron",
+       "11-wood",
+       "12-iron",
+       "12-wood",
+       "13-wood",
+       "2-hybrid"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 218,
+      "picks": [
+       "1-iron",
+       "2-iron",
+       "3-hybrid",
+       "3-iron",
+       "3-wood",
+       "4-hybrid",
+       "4-iron",
+       "5-iron",
+       "5-wood",
+       "6-iron"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 30,
+      "picks": [
+       "Badminton racket",
+       "Bullwhip",
+       "Club",
+       "Cricket bat",
+       "Driver",
+       "Fly swatter",
+       "Hatchet",
+       "Hockey stick",
+       "Iron",
+       "Jump rope"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Axe",
+       "Baseball bat",
+       "Bat",
+       "Golf club",
+       "Hammer",
+       "Sword",
+       "Tennis racket"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country entirely south of the equator",
+    "accepted": 34,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Burundi"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8,
+      "picks": [
+       "Comoros",
+       "Mauritius",
+       "Nauru",
+       "Seychelles",
+       "Solomon Islands",
+       "Timor-Leste",
+       "Tuvalu",
+       "Vanuatu"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 15,
+      "picks": [
+       "Angola",
+       "Bolivia",
+       "Botswana",
+       "Eswatini",
+       "Fiji",
+       "Lesotho",
+       "Malawi",
+       "Mozambique",
+       "Namibia",
+       "Papua New Guinea"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 7,
+      "picks": [
+       "Chile",
+       "Madagascar",
+       "New Zealand",
+       "Paraguay",
+       "Peru",
+       "Uruguay",
+       "Zimbabwe"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Argentina",
+       "Australia",
+       "South Africa"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a kind of suit you can wear",
+    "accepted": 1023,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Jade burial suit"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 795,
+      "picks": [
+       "3D-printed suit",
+       "A-line suit",
+       "A/P22S-2 pressure suit",
+       "Abacost",
+       "Abaya style suit",
+       "Achkan",
+       "Acrylic suit",
+       "Adeli suit",
+       "ADS 2000",
+       "Advanced Bomb Suit"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 204,
+      "picks": [
+       "Anarkali suit",
+       "Animal print suit",
+       "Bar mitzvah suit",
+       "Baseball uniform",
+       "Beekeeping suit",
+       "Bespoke suit",
+       "Bicycle suit",
+       "Board shorts",
+       "Bobsleigh suit",
+       "Bodystocking"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 17,
+      "picks": [
+       "Bikini",
+       "Bodysuit",
+       "Costume suit",
+       "Diving suit",
+       "Double-breasted suit",
+       "Hazmat suit",
+       "Jumpsuit",
+       "One-piece swimsuit",
+       "Pantsuit",
+       "Pinstripe suit"
+      ]
+     },
+     {
+      "name": "Too Clever",
+      "count": 1,
+      "picks": [
+       "Birthday suit"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Business suit",
+       "Spacesuit",
+       "Swimsuit",
+       "Tuxedo",
+       "Wetsuit"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+    "accepted": 48948,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Pequi"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 48753,
+      "picks": [
+       "7 Pot Barrackpore",
+       "7 Pot Bhutlah Bubblegum",
+       "7 Pot Brain Strain",
+       "7 Pot Brain Strain Yellow",
+       "7 Pot Bubblegum",
+       "7 Pot Chaguanas Red",
+       "7 Pot Chocolate Brain Strain",
+       "7 Pot Douglah",
+       "7 Pot Infinity",
+       "7 Pot Jonah"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 171,
+      "picks": [
+       "Açaí",
+       "Ackee",
+       "Acorn squash",
+       "Ajwa date",
+       "Alphonso mango",
+       "Ambrosia apple",
+       "American persimmon",
+       "Anaheim pepper",
+       "Asian pear",
+       "Ataulfo mango"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 19,
+      "picks": [
+       "Apricot",
+       "Avocado",
+       "Cantaloupe",
+       "Fuji apple",
+       "Granny Smith",
+       "Grape",
+       "Honeycrisp",
+       "Lemon",
+       "Lychee",
+       "Melon"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Apple",
+       "Mango",
+       "Peach",
+       "Sweet cherry"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an action movie (1,000+ IMDb votes)",
+    "accepted": 11545,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Who Killed Captain Alex?"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10495,
+      "picks": [
+       "'71",
+       "'Gator Bait",
+       "'Neath the Arizona Skies",
+       "'Sheba, Baby'",
+       "[REC] 3: Genesis",
+       "[REC] 4: Apocalypse",
+       "[Rec]²",
+       "#Alive",
+       "$50K and a Call Girl: A Love Story",
+       "1: Life on the Limit"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 940,
+      "picks": [
+       "10,000 BC",
+       "12 Rounds",
+       "12 Strong",
+       "13 Assassins",
+       "13 Hours: The Secret Soldiers of Benghazi",
+       "2 Fast 2 Furious",
+       "2 Guns",
+       "20,000 Leagues Under the Sea",
+       "2012",
+       "21 Bridges"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 97,
+      "picks": [
+       "300",
+       "Aliens",
+       "Ant-Man",
+       "Aquaman",
+       "Armageddon",
+       "Avatar",
+       "Avengers: Endgame",
+       "Avengers: Infinity War",
+       "Baby Driver",
+       "Bad Boys"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 12,
+      "picks": [
+       "Die Hard",
+       "Fast & Furious",
+       "John Wick",
+       "Kill Bill: Vol. 1",
+       "Mission: Impossible",
+       "Taken",
+       "Terminator 2: Judgment Day",
+       "The Avengers",
+       "The Dark Knight",
+       "The Matrix"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 149,
   "date": "2026-12-11",
   "prompts": [
