@@ -1,5 +1,500 @@
 [
  {
+  "n": 151,
+  "date": "2026-12-13",
+  "prompts": [
+   {
+    "q": "Name a body part in the human digestive system",
+    "accepted": 2110,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tubarial salivary gland"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1931,
+      "picks": [
+       "Abdominal part of peritoneal cavity",
+       "Accessional teeth",
+       "Accessory canal",
+       "Accessory cusp of tooth",
+       "Accessory hepatic duct",
+       "Accessory liver lobe",
+       "Accessory pancreas",
+       "Accessory pancreatic duct",
+       "Accessory parotid gland",
+       "Accessory root"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 161,
+      "picks": [
+       "Abdominal esophagus",
+       "Ampulla of Vater",
+       "Anal canal",
+       "Anal sphincter",
+       "Anterior teeth",
+       "Anterior wall of stomach",
+       "Ascending colon",
+       "Beta cell",
+       "Biliary tree",
+       "Body of gallbladder"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Anus",
+       "Appendix",
+       "Colon",
+       "Esophagus",
+       "Gallbladder",
+       "Gastrointestinal tract",
+       "Liver",
+       "Mouth",
+       "Pancreas",
+       "Pharynx"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Intestine",
+       "Large intestine",
+       "Small intestine",
+       "Stomach"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+    "accepted": 85,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Arowana"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 28,
+      "picks": [
+       "Albatross",
+       "Badger",
+       "Bat-eared fox",
+       "Bushbaby",
+       "Butterflyfish",
+       "Cape buffalo",
+       "Clam",
+       "Damselfish",
+       "Elephant shrew",
+       "Grouper"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 40,
+      "picks": [
+       "Antelope",
+       "Bear",
+       "Blue tang",
+       "Boar",
+       "Chameleon",
+       "Chicken",
+       "Cleaner shrimp",
+       "Crab",
+       "Crane",
+       "Crocodile"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Beluga",
+       "Great white shark",
+       "Green sea turtle",
+       "Hyena",
+       "Mandrill",
+       "Mantis",
+       "Meerkat",
+       "Monkey",
+       "Octopus",
+       "Seagull"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Clownfish",
+       "Giant panda",
+       "Lion"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a brown or black sauce, dip, or condiment",
+    "accepted": 758,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Monkey gland sauce"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 619,
+      "picks": [
+       "Aamli achar",
+       "Abalone sauce",
+       "Abura miso",
+       "Acorn butter",
+       "Africaine sauce",
+       "Air asam",
+       "Akadashi miso",
+       "Akhuni",
+       "Algarrobina",
+       "Allam pachadi"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 121,
+      "picks": [
+       "Almond butter",
+       "Apple butter",
+       "Arby's sauce",
+       "Au jus",
+       "Baba ghanoush",
+       "Bacon jam",
+       "Balsamic glaze",
+       "Balsamic vinaigrette",
+       "Black bean dip",
+       "Black bean sauce"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Balsamic vinegar",
+       "Bean dip",
+       "Brown gravy",
+       "Brown sauce",
+       "Caramel sauce",
+       "Chocolate sauce",
+       "Hot fudge",
+       "Maple syrup",
+       "Pancake syrup",
+       "Peanut butter"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "BBQ sauce",
+       "Gravy",
+       "Soy sauce"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country that starts and ends with a consonant (Y counts)",
+    "accepted": 68,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Turkmenistan"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 18,
+      "picks": [
+       "Bahrain",
+       "Benin",
+       "Central African Republic",
+       "Comoros",
+       "Gabon",
+       "Liechtenstein",
+       "Maldives",
+       "Marshall Islands",
+       "Mauritius",
+       "Myanmar"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 28,
+      "picks": [
+       "Bahamas",
+       "Bangladesh",
+       "Barbados",
+       "Belarus",
+       "Bhutan",
+       "Cameroon",
+       "Cyprus",
+       "Czech Republic",
+       "Dominican Republic",
+       "Honduras"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Belgium",
+       "Chad",
+       "Denmark",
+       "Finland",
+       "Germany",
+       "Netherlands",
+       "New Zealand",
+       "Norway",
+       "Pakistan",
+       "Poland"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Brazil",
+       "Japan",
+       "Spain"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an object with a hinge",
+    "accepted": 4241,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Misericord"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3981,
+      "picks": [
+       "270-degree awning",
+       "3D printer",
+       "8-track case",
+       "8-track player",
+       "A-frame camper",
+       "A-frame sign",
+       "Ab rocker",
+       "Abney level",
+       "Aboiteau",
+       "Abseil rack"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 239,
+      "picks": [
+       "Advent calendar",
+       "Aircraft door",
+       "AirPods case",
+       "Attic ladder",
+       "Baby gate",
+       "Barbecue grill",
+       "Barbecue lid",
+       "Barn door",
+       "Beach chair",
+       "Bear trap"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Box",
+       "Car door",
+       "Car trunk",
+       "Chest",
+       "Dishwasher",
+       "Flip phone",
+       "Fridge",
+       "Gate",
+       "Glasses",
+       "Laptop"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Cabinet",
+       "Door"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+    "accepted": 1178,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tejo"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1089,
+      "picks": [
+       "10 Hours of Messina",
+       "10 m air rifle prone",
+       "10 m crossbow",
+       "10 m running target",
+       "100 m running deer",
+       "1000-yard benchrest",
+       "12 Hours at the Point",
+       "12 Hours of Brno",
+       "12 Hours of Hungary",
+       "12 Hours of Kuwait"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 76,
+      "picks": [
+       "10 m air pistol",
+       "10 m air rifle",
+       "24 Hours of Le Mans",
+       "501",
+       "Axe throwing",
+       "Baseball throw",
+       "BB gun shooting",
+       "Bocce",
+       "Boccia",
+       "Boomerang accuracy"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "Cornhole",
+       "Curling",
+       "Discus throw",
+       "Javelin throw",
+       "Pole vault",
+       "Shooting",
+       "Shot put",
+       "Triple jump"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Archery",
+       "Darts",
+       "High jump",
+       "Long jump"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something a chat app lets you do to a message before or after it’s sent",
+    "accepted": 375,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Write in Morse code"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 254,
+      "picks": [
+       "Acknowledge",
+       "Add a callback number",
+       "Add a checklist",
+       "Add a fact check",
+       "Add a hashtag",
+       "Add a heading",
+       "Add a horizontal line",
+       "Add a Keep note",
+       "Add a meeting link",
+       "Add a Memoji"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 94,
+      "picks": [
+       "Add a caption",
+       "Add a line break",
+       "Add a link",
+       "Add a sticker",
+       "Add a text effect",
+       "Add punctuation",
+       "Add recipient",
+       "Ask AI about it",
+       "Attach a video",
+       "Autocorrect"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Add an emoji",
+       "Attach a file",
+       "Attach a photo",
+       "Copy",
+       "Dislike",
+       "Emphasize",
+       "Forward",
+       "Heart",
+       "Laugh",
+       "Like"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Delete",
+       "Edit",
+       "Unsend"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 150,
   "date": "2026-12-12",
   "prompts": [
