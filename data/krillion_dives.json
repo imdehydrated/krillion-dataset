@@ -5,7 +5,7 @@
   "prompts": [
    {
     "q": "Name a body part in the human digestive system",
-    "accepted": 2110,
+    "accepted": 2115,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -16,7 +16,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 1931,
+      "count": 1966,
       "picks": [
        "Abdominal part of peritoneal cavity",
        "Accessional teeth",
@@ -32,34 +32,34 @@
      },
      {
       "name": "Rare",
-      "count": 161,
+      "count": 132,
       "picks": [
        "Abdominal esophagus",
        "Ampulla of Vater",
        "Anal canal",
        "Anal sphincter",
        "Anterior teeth",
-       "Anterior wall of stomach",
        "Ascending colon",
        "Beta cell",
        "Biliary tree",
-       "Body of gallbladder"
+       "Body of the stomach",
+       "Buccal mucosa"
       ]
      },
      {
       "name": "Schooler",
-      "count": 13,
+      "count": 12,
       "picks": [
        "Anus",
        "Appendix",
        "Colon",
        "Esophagus",
        "Gallbladder",
-       "Gastrointestinal tract",
        "Liver",
        "Mouth",
        "Pancreas",
-       "Pharynx"
+       "Pharynx",
+       "Rectum"
       ]
      },
      {
@@ -76,7 +76,7 @@
    },
    {
     "q": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
-    "accepted": 85,
+    "accepted": 88,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -87,7 +87,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 28,
+      "count": 33,
       "picks": [
        "Albatross",
        "Badger",
@@ -97,40 +97,40 @@
        "Cape buffalo",
        "Clam",
        "Damselfish",
-       "Elephant shrew",
-       "Grouper"
+       "Dolphin",
+       "Elephant shrew"
       ]
      },
      {
       "name": "Rare",
-      "count": 40,
+      "count": 41,
       "picks": [
        "Antelope",
        "Bear",
+       "Beluga",
        "Blue tang",
        "Boar",
+       "Cat",
        "Chameleon",
        "Chicken",
        "Cleaner shrimp",
-       "Crab",
-       "Crane",
-       "Crocodile"
+       "Crab"
       ]
      },
      {
       "name": "Schooler",
-      "count": 13,
+      "count": 10,
       "picks": [
-       "Beluga",
        "Great white shark",
        "Green sea turtle",
        "Hyena",
-       "Mandrill",
        "Mantis",
        "Meerkat",
        "Monkey",
-       "Octopus",
-       "Seagull"
+       "Seagull",
+       "Tiger",
+       "Viper",
+       "Warthog"
       ]
      },
      {
@@ -146,7 +146,7 @@
    },
    {
     "q": "Name a brown or black sauce, dip, or condiment",
-    "accepted": 758,
+    "accepted": 839,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -157,25 +157,26 @@
      },
      {
       "name": "Deep cut",
-      "count": 619,
+      "count": 701,
       "picks": [
        "Aamli achar",
        "Abalone sauce",
        "Abura miso",
        "Acorn butter",
        "Africaine sauce",
+       "Agoyin sauce",
        "Air asam",
        "Akadashi miso",
        "Akhuni",
-       "Algarrobina",
-       "Allam pachadi"
+       "Algarrobina"
       ]
      },
      {
       "name": "Rare",
-      "count": 121,
+      "count": 128,
       "picks": [
        "Almond butter",
+       "Ant Sauce",
        "Apple butter",
        "Arby's sauce",
        "Au jus",
@@ -183,32 +184,27 @@
        "Bacon jam",
        "Balsamic glaze",
        "Balsamic vinaigrette",
-       "Black bean dip",
-       "Black bean sauce"
+       "Bean dip"
       ]
      },
      {
       "name": "Schooler",
-      "count": 14,
+      "count": 7,
       "picks": [
        "Balsamic vinegar",
-       "Bean dip",
-       "Brown gravy",
        "Brown sauce",
-       "Caramel sauce",
        "Chocolate sauce",
-       "Hot fudge",
-       "Maple syrup",
-       "Pancake syrup",
-       "Peanut butter"
+       "Gravy",
+       "Steak sauce",
+       "Teriyaki sauce",
+       "Worcestershire sauce"
       ]
      },
      {
       "name": "Plankton",
-      "count": 3,
+      "count": 2,
       "picks": [
        "BBQ sauce",
-       "Gravy",
        "Soy sauce"
       ]
      }
@@ -227,30 +223,30 @@
      },
      {
       "name": "Deep cut",
-      "count": 18,
+      "count": 20,
       "picks": [
+       "Bahamas",
        "Bahrain",
        "Benin",
        "Central African Republic",
        "Comoros",
        "Gabon",
+       "Kuwait",
        "Liechtenstein",
        "Maldives",
-       "Marshall Islands",
-       "Mauritius",
-       "Myanmar"
+       "Marshall Islands"
       ]
      },
      {
       "name": "Rare",
       "count": 28,
       "picks": [
-       "Bahamas",
        "Bangladesh",
        "Barbados",
        "Belarus",
        "Bhutan",
        "Cameroon",
+       "Chad",
        "Cyprus",
        "Czech Republic",
        "Dominican Republic",
@@ -259,10 +255,9 @@
      },
      {
       "name": "Schooler",
-      "count": 18,
+      "count": 16,
       "picks": [
        "Belgium",
-       "Chad",
        "Denmark",
        "Finland",
        "Germany",
@@ -270,7 +265,8 @@
        "New Zealand",
        "Norway",
        "Pakistan",
-       "Poland"
+       "Poland",
+       "Portugal"
       ]
      },
      {
@@ -286,7 +282,7 @@
    },
    {
     "q": "Name an object with a hinge",
-    "accepted": 4241,
+    "accepted": 4439,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -297,23 +293,23 @@
      },
      {
       "name": "Deep cut",
-      "count": 3981,
+      "count": 4194,
       "picks": [
        "270-degree awning",
        "3D printer",
+       "3D printer enclosure",
        "8-track case",
        "8-track player",
        "A-frame camper",
        "A-frame sign",
        "Ab rocker",
-       "Abney level",
-       "Aboiteau",
-       "Abseil rack"
+       "Abdominal crunch machine",
+       "Abney level"
       ]
      },
      {
       "name": "Rare",
-      "count": 239,
+      "count": 224,
       "picks": [
        "Advent calendar",
        "Aircraft door",
@@ -321,10 +317,10 @@
        "Attic ladder",
        "Baby gate",
        "Barbecue grill",
-       "Barbecue lid",
        "Barn door",
-       "Beach chair",
-       "Bear trap"
+       "Bear trap",
+       "Bifold door",
+       "Binder clip"
       ]
      },
      {
@@ -355,7 +351,7 @@
    },
    {
     "q": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
-    "accepted": 1178,
+    "accepted": 1281,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -366,23 +362,23 @@
      },
      {
       "name": "Deep cut",
-      "count": 1089,
+      "count": 1201,
       "picks": [
        "10 Hours of Messina",
        "10 m air rifle prone",
        "10 m crossbow",
        "10 m running target",
+       "10-hour run",
+       "10-hour walk",
+       "10-minute run",
        "100 m running deer",
-       "1000-yard benchrest",
-       "12 Hours at the Point",
-       "12 Hours of Brno",
-       "12 Hours of Hungary",
-       "12 Hours of Kuwait"
+       "100-hour run",
+       "1000-yard benchrest"
       ]
      },
      {
       "name": "Rare",
-      "count": 76,
+      "count": 69,
       "picks": [
        "10 m air pistol",
        "10 m air rifle",
@@ -398,16 +394,14 @@
      },
      {
       "name": "Schooler",
-      "count": 8,
+      "count": 6,
       "picks": [
-       "Cornhole",
        "Curling",
        "Discus throw",
        "Javelin throw",
        "Pole vault",
        "Shooting",
-       "Shot put",
-       "Triple jump"
+       "Shot put"
       ]
      },
      {
@@ -424,7 +418,7 @@
    },
    {
     "q": "Name something a chat app lets you do to a message before or after it’s sent",
-    "accepted": 375,
+    "accepted": 400,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -435,7 +429,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 254,
+      "count": 284,
       "picks": [
        "Acknowledge",
        "Add a callback number",
@@ -445,32 +439,31 @@
        "Add a heading",
        "Add a horizontal line",
        "Add a Keep note",
-       "Add a meeting link",
-       "Add a Memoji"
+       "Add a line break",
+       "Add a meeting link"
       ]
      },
      {
       "name": "Rare",
-      "count": 94,
+      "count": 91,
       "picks": [
        "Add a caption",
-       "Add a line break",
        "Add a link",
        "Add a sticker",
        "Add a text effect",
+       "Add a voice filter",
        "Add punctuation",
        "Add recipient",
        "Ask AI about it",
-       "Attach a video",
-       "Autocorrect"
+       "Attach a file",
+       "Attach a video"
       ]
      },
      {
       "name": "Schooler",
-      "count": 23,
+      "count": 21,
       "picks": [
        "Add an emoji",
-       "Attach a file",
        "Attach a photo",
        "Copy",
        "Dislike",
@@ -478,7 +471,8 @@
        "Forward",
        "Heart",
        "Laugh",
-       "Like"
+       "Like",
+       "Paste"
       ]
      },
      {
