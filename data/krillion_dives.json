@@ -1,5 +1,516 @@
 [
  {
+  "n": 153,
+  "date": "2026-12-15",
+  "prompts": [
+   {
+    "q": "Name something designed to spray water",
+    "accepted": 621,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hydraulophone"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 481,
+      "picks": [
+       "AAMA spray nozzle",
+       "Adiabatic cooler",
+       "Aerial ladder truck",
+       "Aeroponic system",
+       "Air atomizing nozzle",
+       "Air polisher",
+       "Air shooter",
+       "Air washer",
+       "Aircraft washer",
+       "Airport fire truck"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 122,
+      "picks": [
+       "4D cinema seat sprayer",
+       "Aircraft deicing truck",
+       "Archerfish",
+       "Atomizer",
+       "Bidet sprayer",
+       "Bidet toilet",
+       "Body jets",
+       "Bottle washer",
+       "California sea cucumber",
+       "Camp shower"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Bidet",
+       "Car wash",
+       "Drinking fountain",
+       "Elephant trunk",
+       "Fire extinguisher",
+       "Fire hose",
+       "Fire hydrant",
+       "Fire truck",
+       "Fountain",
+       "Mister"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Garden hose",
+       "Shower",
+       "Spray bottle",
+       "Sprinkler",
+       "Water gun"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a movie where the main character is female (1,000+ IMDb votes)",
+    "accepted": 16642,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ninotchka"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 15322,
+      "picks": [
+       "¡Ay, Carmela!",
+       "...First Do No Harm",
+       "...ing",
+       "...Yahaan",
+       ".45",
+       ".com for Murder",
+       "'Gator Bait",
+       "'night, Mother",
+       "'R Xmas",
+       "'Til There Was You"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1200,
+      "picks": [
+       "10 Cloverfield Lane",
+       "100% Love",
+       "102 Dalmatians",
+       "12 Dates of Christmas",
+       "16 Wishes",
+       "20th Century Girl",
+       "20th Century Women",
+       "27 Dresses",
+       "28 Weeks Later",
+       "365 Days"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 110,
+      "picks": [
+       "10 Things I Hate About You",
+       "13 Going on 30",
+       "Alice in Wonderland",
+       "Alien",
+       "Aliens",
+       "Amélie",
+       "Anastasia",
+       "Annie",
+       "Arrival",
+       "Beauty and the Beast"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Barbie",
+       "Cinderella",
+       "Frozen",
+       "Mean Girls",
+       "Moana",
+       "Mulan",
+       "Snow White",
+       "The Hunger Games",
+       "Wonder Woman"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a way to move on foot",
+    "accepted": 982,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Mog"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 772,
+      "picks": [
+       "360 vault",
+       "Advance step",
+       "Afghan walking",
+       "Aid climbing",
+       "Ankle-to-hip walk",
+       "Ankling",
+       "Arabic step",
+       "Arctic triple jump",
+       "Ataxic gait",
+       "Back Curving Three Step"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 188,
+      "picks": [
+       "Advance",
+       "Aerial cartwheel",
+       "Amble",
+       "Backpacking",
+       "Backward running",
+       "Balance beam walking",
+       "Bear crawl",
+       "Bolt",
+       "Bop",
+       "Bouldering"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 15,
+      "picks": [
+       "Climb",
+       "Dance",
+       "Gallop",
+       "Hike",
+       "Hop",
+       "Leap",
+       "March",
+       "Power walking",
+       "Shuffle",
+       "Sneak"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Jog",
+       "Jump",
+       "Run",
+       "Skip",
+       "Sprint",
+       "Walk"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+    "accepted": 8461,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Guugu Yimithirr"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8278,
+      "picks": [
+       "'Are'are",
+       "'Auhelawa",
+       "'Ole",
+       "A-Hmao",
+       "A'ingae",
+       "A'ou",
+       "A'Tong",
+       "Aari",
+       "Aarufi",
+       "Abadi"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 164,
+      "picks": [
+       "Ainu",
+       "Algonquin",
+       "Amharic",
+       "Ancient Greek",
+       "Anglo-Saxon",
+       "Aramaic",
+       "Aymara",
+       "Azerbaijani",
+       "Bahasa Indonesia",
+       "Basque"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 15,
+      "picks": [
+       "Afrikaans",
+       "Bengali",
+       "Czech",
+       "Dutch",
+       "Farsi",
+       "Greek",
+       "Hebrew",
+       "Hindi",
+       "Latin",
+       "Scottish Gaelic"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Arabic",
+       "French",
+       "Mandarin"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an animal with spots or stripes",
+    "accepted": 38645,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Batman hoverfly"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 37811,
+      "picks": [
+       "10-spot ladybird",
+       "10-spot leafhopper",
+       "10-spotted rhododendron moth",
+       "12-spot ladybird",
+       "12-spot strider",
+       "12-spotted diving beetle",
+       "15-spotted money spider",
+       "16-spot ladybird",
+       "18-spot ladybird",
+       "20-spotted ladybird beetle"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 804,
+      "picks": [
+       "Aardwolf",
+       "Adder",
+       "Afghan hound",
+       "African blind snake",
+       "African gecko",
+       "African golden wolf",
+       "African penguin",
+       "African striped weasel",
+       "African wild dog",
+       "Albatross"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 20,
+      "picks": [
+       "Bee",
+       "Bengal tiger",
+       "Bumblebee",
+       "Butterfly",
+       "Cat",
+       "Clownfish",
+       "Deer",
+       "Dog",
+       "Frog",
+       "Hyena"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Cheetah",
+       "Cow",
+       "Dalmatian",
+       "Giraffe",
+       "Jaguar",
+       "Ladybug",
+       "Leopard",
+       "Tiger",
+       "Zebra"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fictional restaurant, café, or bar",
+    "accepted": 11440,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "The Moon Under Water"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10825,
+      "picks": [
+       "'Gurt Barn",
+       "’t Schaep met de 5 Pooten",
+       "10 Donuts",
+       "10 Forward Avenue",
+       "100 Rads Bar",
+       "111 Club",
+       "1126",
+       "12 Tavern",
+       "1337 Connect",
+       "158 Meep Blvd. Café"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 593,
+      "picks": [
+       ":re",
+       "Abyss Bar",
+       "Admiral Benbow Inn",
+       "Adrian's",
+       "Afterlife",
+       "Al's Diner",
+       "Al's Pancake World",
+       "Alfredo's Pizza Cafe",
+       "Alibi Bar",
+       "Angel Grove Youth Center Gym and Juice Bar"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 16,
+      "picks": [
+       "Cheers",
+       "Chum Bucket",
+       "Good Burger",
+       "Gusteau's",
+       "Luke's Diner",
+       "MacLaren's Pub",
+       "Monk's Café",
+       "Mos Eisley Cantina",
+       "Paddy's Pub",
+       "Pizza Planet"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Bob's Burgers",
+       "Central Perk",
+       "Krusty Krab",
+       "Los Pollos Hermanos",
+       "Moe's Tavern"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that physically retracts",
+    "accepted": 1222,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Goblin shark jaws"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 880,
+      "picks": [
+       "Aardvark tongue",
+       "Abalone",
+       "Abdominal muscles",
+       "AC compressor clutch plate",
+       "Accordion door",
+       "Accordion file",
+       "Achilles tendon",
+       "Active front air dam",
+       "Adjustable measuring cup",
+       "Adjustable steel prop"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 332,
+      "picks": [
+       "3D printer filament",
+       "Accordion",
+       "Actin filament",
+       "Ambulance stretcher",
+       "Anchor",
+       "Anteater tongue",
+       "Antenna",
+       "Anterior cruciate ligament",
+       "Anus",
+       "Archery bow"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 7,
+      "picks": [
+       "Cat claws",
+       "Retractable cord",
+       "Retractable door",
+       "Retractable leash",
+       "Seat belt",
+       "Tongue",
+       "Turtle"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Retractable pen",
+       "Tape measure"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 151,
   "date": "2026-12-13",
   "prompts": [
