@@ -1,5 +1,492 @@
 [
  {
+  "n": 154,
+  "date": "2026-12-16",
+  "prompts": [
+   {
+    "q": "Name something you wear on your head",
+    "accepted": 2684,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Egyptian head cone"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2308,
+      "picks": [
+       "2D glasses",
+       "360 lace wig",
+       "A grappolo earrings",
+       "Aad Chand",
+       "Aakokhre",
+       "Aawento",
+       "Abakuá diablito",
+       "Academic beret",
+       "Academic biretta",
+       "Academic toque"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 330,
+      "picks": [
+       "3D glasses",
+       "African mask",
+       "Airsoft mask",
+       "Alligator clip",
+       "Altitude training mask",
+       "Amish bonnet",
+       "Amish hat",
+       "Animal ears headband",
+       "Animal hat",
+       "Animal mask"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 38,
+      "picks": [
+       "Bandana",
+       "Beret",
+       "Bike helmet",
+       "Bobby pin",
+       "Bonnet",
+       "Bowler hat",
+       "Bucket hat",
+       "Cowboy hat",
+       "Crown",
+       "Durag"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Baseball cap",
+       "Beanie",
+       "Cap",
+       "Hat",
+       "Headband",
+       "Headphones",
+       "Helmet"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country that starts and ends with a vowel (Y doesn't count)",
+    "accepted": 19,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Antigua and Barbuda"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3,
+      "picks": [
+       "Equatorial Guinea",
+       "Eritrea",
+       "Eswatini"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 7,
+      "picks": [
+       "Algeria",
+       "Andorra",
+       "Angola",
+       "Armenia",
+       "Estonia",
+       "Uganda",
+       "Ukraine"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 5,
+      "picks": [
+       "Albania",
+       "Argentina",
+       "Austria",
+       "Ethiopia",
+       "Indonesia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Australia",
+       "India",
+       "United States of America"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something round with a hole through the middle",
+    "accepted": 2825,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Rai stone"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2522,
+      "picks": [
+       "3D printer nozzle",
+       "7Days Bake Rolls",
+       "Abacus bead",
+       "Abrasive tape",
+       "ABS reluctor ring",
+       "Absorbent roll",
+       "AC compressor clutch",
+       "Accordion bellows tape",
+       "Accretion disk",
+       "Ace ring"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 266,
+      "picks": [
+       "Ab wheel",
+       "Abrasive disc",
+       "Anelli",
+       "Angel food cake",
+       "Anklet",
+       "Annular eclipse",
+       "Annulus",
+       "Apple Jacks",
+       "Apple ring",
+       "Apple slicer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 32,
+      "picks": [
+       "Basketball hoop",
+       "Bracelet",
+       "CD",
+       "Cheerios",
+       "Disc",
+       "Duct tape",
+       "DVD",
+       "Earring",
+       "Froot Loops",
+       "Hair tie"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Bagel",
+       "Donut",
+       "Ring",
+       "Tire"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an illness you can catch from another person",
+    "accepted": 195,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Trench fever"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 117,
+      "picks": [
+       "Acinetobacter",
+       "Aeromonas infection",
+       "Amoebic dysentery",
+       "Andes virus",
+       "Arcanobacterium haemolyticum pharyngitis",
+       "Astrovirus infection",
+       "Babesiosis",
+       "Bacillary angiomatosis",
+       "Balantidiasis",
+       "Bejel"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 53,
+      "picks": [
+       "Adenovirus",
+       "Athlete's foot",
+       "Bacterial vaginosis",
+       "Bronchitis",
+       "C. diff",
+       "Cholera",
+       "Cold sores",
+       "Croup",
+       "Dengue",
+       "Diphtheria"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 21,
+      "picks": [
+       "Chickenpox",
+       "Chlamydia",
+       "Ebola",
+       "Gonorrhea",
+       "Hepatitis",
+       "Herpes",
+       "HIV/AIDS",
+       "HPV",
+       "Measles",
+       "Mono"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Common cold",
+       "COVID-19",
+       "Flu"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a video game where you can fish",
+    "accepted": 5384,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Final Fantasy VI"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5049,
+      "picks": [
+       "-ing Angler",
+       "!Ω Factorial Omega: My Dystopian Robot Girlfriend",
+       "(Astro)Fishing",
+       "*swoosh* bubble-fishing!",
+       "#1 Extreme Shark Fishing",
+       "#1 Shark Fishing Games and Sea Animals for Kids",
+       "+1 Cast Fishing",
+       "+1 Deep Sea Dive",
+       "+1 Drain Water Per Click",
+       "+1 Fish Catching"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 319,
+      "picks": [
+       "100 Days at Sea",
+       "3D Fishing",
+       "99 Nights in the Forest",
+       "A Short Hike",
+       "A Way Out",
+       "Abyss",
+       "Ace Fishing: Wild Catch",
+       "Adopt Me!",
+       "Age of Empires",
+       "Albion Online"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Fortnite",
+       "Grand Theft Auto VI",
+       "Pokémon Red and Blue",
+       "Red Dead Redemption 2",
+       "Roblox",
+       "RuneScape",
+       "Sea of Thieves",
+       "Terraria",
+       "The Elder Scrolls V: Skyrim",
+       "The Legend of Zelda: Breath of the Wild"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Animal Crossing: New Horizons",
+       "Minecraft",
+       "Stardew Valley"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
+    "accepted": 705,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tetrahedral kite"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 576,
+      "picks": [
+       "3D printing drone",
+       "A/1 glider",
+       "Acrobatic balloon",
+       "Advertising kite",
+       "Aerial photography kite",
+       "Aerial shell",
+       "Aerial-aquatic drone",
+       "Air force ensign",
+       "Air-launched ballistic missile",
+       "Air-launched cruise missile"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 110,
+      "picks": [
+       "Advertising balloon",
+       "Aerial banner",
+       "Agricultural drone",
+       "Airship",
+       "Arrow",
+       "Ballistic missile",
+       "Balsa glider",
+       "Bamboo-copter",
+       "Banner",
+       "Barrage balloon"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 16,
+      "picks": [
+       "Blimp",
+       "Boomerang",
+       "Drone",
+       "Frisbee",
+       "Glider",
+       "Hang glider",
+       "Helium balloon",
+       "Hot-air balloon",
+       "Kite",
+       "Missile"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Balloon",
+       "Parachute"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sport whose main competitive format is one-on-one",
+    "accepted": 1241,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Lightsaber duelling"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1122,
+      "picks": [
+       "10th Planet Jiu-Jitsu",
+       "12 Touch button football",
+       "2XKO",
+       "A Game of Thrones: The Card Game",
+       "Aba güreşi",
+       "Abalone",
+       "Acceleration of SUGURI 2",
+       "Adimurai",
+       "Advance Wars",
+       "Advanced Squad Leader"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 97,
+      "picks": [
+       "American handball",
+       "Armored MMA",
+       "Axe throwing",
+       "Backgammon",
+       "Bare-knuckle boxing",
+       "Beyblade",
+       "Blitz chess",
+       "Bocce",
+       "Boccia",
+       "Bökh"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 16,
+      "picks": [
+       "Air hockey",
+       "Arm wrestling",
+       "Badminton",
+       "Brazilian jiu-jitsu",
+       "Chess",
+       "Darts",
+       "Fencing",
+       "Judo",
+       "Jujutsu",
+       "Karate"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Boxing",
+       "Mixed martial arts",
+       "Table tennis",
+       "Tennis",
+       "Wrestling"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 153,
   "date": "2026-12-15",
   "prompts": [
