@@ -5,7 +5,7 @@
   "prompts": [
    {
     "q": "Name something you wear on your head",
-    "accepted": 2684,
+    "accepted": 3766,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -16,23 +16,23 @@
      },
      {
       "name": "Deep cut",
-      "count": 2308,
+      "count": 3380,
       "picks": [
        "2D glasses",
        "360 lace wig",
+       "80s lace headband",
        "A grappolo earrings",
        "Aad Chand",
        "Aakokhre",
        "Aawento",
        "Abakuá diablito",
-       "Academic beret",
-       "Academic biretta",
-       "Academic toque"
+       "Abalone earrings",
+       "Abotire"
       ]
      },
      {
       "name": "Rare",
-      "count": 330,
+      "count": 340,
       "picks": [
        "3D glasses",
        "African mask",
@@ -134,7 +134,7 @@
    },
    {
     "q": "Name something round with a hole through the middle",
-    "accepted": 2825,
+    "accepted": 3311,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -145,7 +145,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 2522,
+      "count": 3008,
       "picks": [
        "3D printer nozzle",
        "7Days Bake Rolls",
@@ -205,7 +205,7 @@
    },
    {
     "q": "Name an illness you can catch from another person",
-    "accepted": 195,
+    "accepted": 206,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -216,18 +216,18 @@
      },
      {
       "name": "Deep cut",
-      "count": 117,
+      "count": 128,
       "picks": [
        "Acinetobacter",
        "Aeromonas infection",
+       "Aichi virus",
        "Amoebic dysentery",
        "Andes virus",
        "Arcanobacterium haemolyticum pharyngitis",
        "Astrovirus infection",
        "Babesiosis",
        "Bacillary angiomatosis",
-       "Balantidiasis",
-       "Bejel"
+       "Balantidiasis"
       ]
      },
      {
@@ -275,7 +275,7 @@
    },
    {
     "q": "Name a video game where you can fish",
-    "accepted": 5384,
+    "accepted": 5866,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -286,7 +286,7 @@
      },
      {
       "name": "Deep cut",
-      "count": 5049,
+      "count": 5521,
       "picks": [
        "-ing Angler",
        "!Ω Factorial Omega: My Dystopian Robot Girlfriend",
@@ -302,7 +302,7 @@
      },
      {
       "name": "Rare",
-      "count": 319,
+      "count": 329,
       "picks": [
        "100 Days at Sea",
        "3D Fishing",
@@ -312,8 +312,8 @@
        "Abyss",
        "Ace Fishing: Wild Catch",
        "Adopt Me!",
-       "Age of Empires",
-       "Albion Online"
+       "Adventure Time: Pirates of the Enchiridion",
+       "Age of Empires"
       ]
      },
      {
@@ -345,7 +345,7 @@
    },
    {
     "q": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
-    "accepted": 705,
+    "accepted": 1003,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -356,34 +356,34 @@
      },
      {
       "name": "Deep cut",
-      "count": 576,
+      "count": 871,
       "picks": [
+       "3D kite",
        "3D printing drone",
        "A/1 glider",
+       "Aadam kite",
+       "Abu kite",
        "Acrobatic balloon",
        "Advertising kite",
+       "Aengmagi-yeon",
        "Aerial photography kite",
-       "Aerial shell",
-       "Aerial-aquatic drone",
-       "Air force ensign",
-       "Air-launched ballistic missile",
-       "Air-launched cruise missile"
+       "Aerial shell"
       ]
      },
      {
       "name": "Rare",
-      "count": 110,
+      "count": 113,
       "picks": [
        "Advertising balloon",
        "Aerial banner",
        "Agricultural drone",
        "Airship",
        "Arrow",
+       "Artificial cloud",
        "Ballistic missile",
        "Balsa glider",
        "Bamboo-copter",
-       "Banner",
-       "Barrage balloon"
+       "Banner"
       ]
      },
      {
@@ -414,7 +414,7 @@
    },
    {
     "q": "Name a sport whose main competitive format is one-on-one",
-    "accepted": 1241,
+    "accepted": 1547,
     "tiers": [
      {
       "name": "One in a Krillion",
@@ -425,23 +425,23 @@
      },
      {
       "name": "Deep cut",
-      "count": 1122,
+      "count": 1427,
       "picks": [
+       "1 y 15",
        "10th Planet Jiu-Jitsu",
        "12 Touch button football",
        "2XKO",
+       "360Ball",
+       "5D Chess with Multiverse Time Travel",
        "A Game of Thrones: The Card Game",
        "Aba güreşi",
        "Abalone",
-       "Acceleration of SUGURI 2",
-       "Adimurai",
-       "Advance Wars",
-       "Advanced Squad Leader"
+       "Acceleration of SUGURI 2"
       ]
      },
      {
       "name": "Rare",
-      "count": 97,
+      "count": 98,
       "picks": [
        "American handball",
        "Armored MMA",
