@@ -1,5 +1,509 @@
 [
  {
+  "n": 155,
+  "date": "2026-12-17",
+  "prompts": [
+   {
+    "q": "Name a movie with aliens in it (1,000+ IMDb votes)",
+    "accepted": 1343,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Monty Python's Life of Brian"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1027,
+      "picks": [
+       "12 to the Moon",
+       "20 Million Miles to Earth",
+       "2001: A Space Travesty",
+       "2036 Origin Unknown",
+       "51",
+       "5th Passenger",
+       "9 (2019)",
+       "A Cosmic Adventure on Earth",
+       "A Wind Named Amnesia",
+       "A Wrinkle in Time (2003)"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 265,
+      "picks": [
+       "*batteries not included",
+       "10 Cloverfield Lane",
+       "2001: A Space Odyssey",
+       "2010: The Year We Make Contact",
+       "65",
+       "A Quiet Place Part II",
+       "A Quiet Place: Day One",
+       "A Wrinkle in Time (2018)",
+       "After Earth",
+       "Alien Abduction"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 45,
+      "picks": [
+       "A Quiet Place",
+       "Alien 3",
+       "Alien vs. Predator",
+       "Alien: Romulus",
+       "Aliens",
+       "Arrival",
+       "Avatar: Fire and Ash",
+       "Avatar: The Way of Water",
+       "Avengers: Age of Ultron",
+       "Avengers: Endgame"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Alien",
+       "Avatar",
+       "E.T. the Extra-Terrestrial",
+       "Men in Black",
+       "Star Wars"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that’s naturally pink",
+    "accepted": 11018,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Conch pearl"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10714,
+      "picks": [
+       "Abajo fleabane",
+       "Abalone Pearl peony",
+       "Abbott's bushmallow",
+       "Abelia",
+       "Abert's buckwheat",
+       "Aboriginal prickly apple",
+       "Abrams' allium",
+       "Abrams' sandmat",
+       "Abrams's alumroot",
+       "Abutilon"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 273,
+      "picks": [
+       "Abalone shell",
+       "Agate",
+       "Albinism",
+       "Anemone",
+       "Anus",
+       "Appendix",
+       "Apple blossom",
+       "Apple snail eggs",
+       "Aster",
+       "Aurora"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Blush",
+       "Brain",
+       "Carnation",
+       "Cherry blossom",
+       "Clitoris",
+       "Dragon fruit",
+       "Earthworm",
+       "Fuchsia",
+       "Grapefruit",
+       "Gums"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Flamingo",
+       "Pig",
+       "Rose",
+       "Salmon"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city or town that starts with B",
+    "accepted": 53156,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Baarle-Hertog"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 52763,
+      "picks": [
+       "B and E Colonia",
+       "B-Say-Tah",
+       "B. Achammanahalli",
+       "B. Agraharam",
+       "B. B. D. Bagh",
+       "B. Bachahalli",
+       "B. del Mundo",
+       "B. Gowdagere",
+       "B. Hatna",
+       "B. Hosahalli"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 369,
+      "picks": [
+       "Ba",
+       "Baalbek",
+       "Baba",
+       "Baby",
+       "Babylon",
+       "Bacolod",
+       "Bacon",
+       "Bad",
+       "Badalona",
+       "Baden"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Baghdad",
+       "Baltimore",
+       "Beirut",
+       "Belfast",
+       "Bengaluru",
+       "Birmingham",
+       "Bogotá",
+       "Boise",
+       "Bombay",
+       "Brasília"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Bangkok",
+       "Barcelona",
+       "Beijing",
+       "Berlin",
+       "Boston"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that gets shorter as you use it up (no food)",
+    "accepted": 1723,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Candle clock"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1547,
+      "picks": [
+       "3D printer bed tape",
+       "Ablative heat shield",
+       "Abrasive cord",
+       "ABS filament",
+       "ABS pipe",
+       "Accessory cord",
+       "Acetate roll",
+       "Acetate tape",
+       "Acrylic roll",
+       "Acrylic thread"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 152,
+      "picks": [
+       "3D printer filament",
+       "Advent calendar",
+       "Alum stone",
+       "Aluminum foil",
+       "Athletic tape",
+       "Attention span",
+       "Bandage roll",
+       "Bar of wax",
+       "Bath bomb",
+       "Beeswax block"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 20,
+      "picks": [
+       "Battery life",
+       "Chalk",
+       "Cigar",
+       "Colored pencil",
+       "Crayon",
+       "Deodorant",
+       "Eraser",
+       "Glue stick",
+       "Incense",
+       "Life"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Candle",
+       "Cigarette",
+       "Pencil"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a one-word food or drink that ends in I",
+    "accepted": 6839,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Charqui"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 6597,
+      "picks": [
+       "A'yajaawushi",
+       "Aairouni",
+       "Aanabi",
+       "Aasali",
+       "Aasiri",
+       "Aasmi",
+       "Abacaxi",
+       "Abadi",
+       "Abai",
+       "Abali"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 202,
+      "picks": [
+       "Adzuki",
+       "Ahi",
+       "Ají",
+       "Amaretti",
+       "Antipasti",
+       "Appletini",
+       "Arancini",
+       "Asahi",
+       "Asti",
+       "Bacardi"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 34,
+      "picks": [
+       "Açaí",
+       "Aioli",
+       "Biryani",
+       "Biscotti",
+       "Calamari",
+       "Cannoli",
+       "Chai",
+       "Chili",
+       "Fettuccini",
+       "Fusilli"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Broccoli",
+       "Macaroni",
+       "Pepperoni",
+       "Spaghetti",
+       "Sushi"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of artwork",
+    "accepted": 9064,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Fore-edge painting"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8608,
+      "picks": [
+       "'85 New Wave",
+       "'Aparima",
+       "\"I want\" song",
+       "11 o'clock number",
+       "2 Tone",
+       "2-step garage",
+       "2.5D animation",
+       "2.5D musical",
+       "20th-century classical music",
+       "21st-century classical music"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 413,
+      "picks": [
+       "3D printing art",
+       "Aboriginal art",
+       "Abstract expressionism",
+       "Abstract Impressionism",
+       "Acting",
+       "Action painting",
+       "African art",
+       "African pottery",
+       "African-American art",
+       "AI art"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 39,
+      "picks": [
+       "Abstract art",
+       "Acrylic painting",
+       "Animation",
+       "Calligraphy",
+       "Cartoon",
+       "Charcoal drawing",
+       "Collage",
+       "Cubism",
+       "Dance",
+       "Digital art"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Drawing",
+       "Painting",
+       "Sculpture"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+    "accepted": 1700,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Maddux"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1294,
+      "picks": [
+       "1,000-yard seasons",
+       "10-yard split",
+       "10+ yard runs",
+       "100-yard rushing games",
+       "20-point games",
+       "20-yard dash",
+       "20-yard shuttle",
+       "20-yard split",
+       "20/40 kicks",
+       "20/50 kicks"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 351,
+      "picks": [
+       "40-yard dash",
+       "Accelerations",
+       "Aerial duels won",
+       "Air yards",
+       "All-purpose yards",
+       "Alley-oops",
+       "And-ones",
+       "Arm length",
+       "Arm strength",
+       "Assist percentage"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 50,
+      "picks": [
+       "Age",
+       "At bats",
+       "Batting average",
+       "Blocks",
+       "Catches",
+       "Completions",
+       "Earned run average",
+       "Errors",
+       "Field goal percentage",
+       "Field goals"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Assists",
+       "Goals",
+       "Points",
+       "Touchdowns"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 154,
   "date": "2026-12-16",
   "prompts": [
