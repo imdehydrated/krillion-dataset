@@ -1,5 +1,510 @@
 [
  {
+  "n": 156,
+  "date": "2026-12-18",
+  "prompts": [
+   {
+    "q": "Name a job where you perform for a live audience",
+    "accepted": 1565,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Diving horse rider"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1260,
+      "picks": [
+       "Accompanist",
+       "Ache lhamo performer",
+       "Acoso y derribo rider",
+       "Acrobatic dunker",
+       "Activities director",
+       "Aeneator",
+       "Aikidoka",
+       "Air race pilot",
+       "Akhyana performer",
+       "Akyn"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 261,
+      "picks": [
+       "A cappella singer",
+       "Accordionist",
+       "Acrobatic dancer",
+       "Acting instructor",
+       "Activist",
+       "Aerialist",
+       "Aerobatic pilot",
+       "Animal trainer",
+       "Announcer",
+       "Archer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 38,
+      "picks": [
+       "Acrobat",
+       "Athlete",
+       "Ballet dancer",
+       "Baseball player",
+       "Basketball player",
+       "Boxer",
+       "Busker",
+       "Cheerleader",
+       "Circus performer",
+       "Clown"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Actor",
+       "Comedian",
+       "Dancer",
+       "Musician",
+       "Singer"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fictional monkey, ape, or other non-human primate",
+    "accepted": 9212,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Sir Oran Haut-ton"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 9013,
+      "picks": [
+       "50 Below (Power Rangers)",
+       "A-Me 01",
+       "A-Me 02",
+       "A*P*E",
+       "Aah (Ooh, Aah & You)",
+       "Aani",
+       "Ab-tight Monkeys",
+       "Abba-Dabba",
+       "Abbie (Saving Abbie)",
+       "Abbot Remigio"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 182,
+      "picks": [
+       "AiAi",
+       "Aipom",
+       "Ambipom",
+       "Amy the gorilla",
+       "An Ape Named Ape",
+       "Andross",
+       "Annie's Boobs",
+       "Annihilape",
+       "Ape-Man Moreau",
+       "Arachnachimp"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Bigfoot",
+       "Boots",
+       "Caesar",
+       "Diddy Kong",
+       "King Julien",
+       "King Louie",
+       "Marcel",
+       "Mojo Jojo",
+       "Rafiki",
+       "Sun Wukong"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Abu",
+       "Curious George",
+       "Donkey Kong",
+       "King Kong"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+    "accepted": 915,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Kokuto"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 562,
+      "picks": [
+       "5 bean chilli",
+       "9-Grain Wheat bread",
+       "Affogato-style shot",
+       "Ají de pollo",
+       "Algarrobina",
+       "All Dressed sauce",
+       "Almond butter",
+       "Almond chocolate sauce",
+       "Almond cream cold foam",
+       "Almond syrup"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 269,
+      "picks": [
+       "2% milk",
+       "Açaí",
+       "Adobo ranch",
+       "Agave",
+       "Aioli",
+       "Almond",
+       "Apple brown sugar syrup",
+       "Apple juice",
+       "Apple pulp",
+       "Arugula"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 71,
+      "picks": [
+       "Almond milk",
+       "American cheese",
+       "Avocado",
+       "Bacon",
+       "Banana peppers",
+       "Barbacoa",
+       "Barbecue sauce",
+       "Beef",
+       "Black beans",
+       "Bread"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 12,
+      "picks": [
+       "Beans",
+       "Cheese",
+       "Chicken",
+       "Cream",
+       "Guacamole",
+       "Lettuce",
+       "Mayonnaise",
+       "Milk",
+       "Rice",
+       "Salsa"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country with exactly two A’s in its name",
+    "accepted": 52,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Burkina Faso"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 9,
+      "picks": [
+       "Grenada",
+       "Guinea-Bissau",
+       "Malawi",
+       "North Macedonia",
+       "Palau",
+       "Saint Kitts and Nevis",
+       "San Marino",
+       "São Tomé and Príncipe",
+       "Vanuatu"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 31,
+      "picks": [
+       "Andorra",
+       "Angola",
+       "Armenia",
+       "Bahrain",
+       "Bangladesh",
+       "Barbados",
+       "Botswana",
+       "Bulgaria",
+       "Cambodia",
+       "Costa Rica"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "Algeria",
+       "Austria",
+       "Ghana",
+       "Pakistan",
+       "Qatar",
+       "South Africa",
+       "Taiwan",
+       "Thailand"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "America",
+       "Argentina",
+       "Japan"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+    "accepted": 8288,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Joseff of Hollywood"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 7821,
+      "picks": [
+       "& chouette",
+       "#FR2",
+       "+Vendome",
+       "1.2.3 Paris",
+       "10 Crosby Derek Lam",
+       "1017 Alyx 9SM",
+       "1064 Studio",
+       "12 Storeez",
+       "13DE MARZO",
+       "14th Addiction"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 435,
+      "picks": [
+       "& Other Stories",
+       "3.1 Phillip Lim",
+       "A Bathing Ape",
+       "A New Day",
+       "A.P.C.",
+       "Abercrombie & Fitch",
+       "Accessorize",
+       "Acne Studios",
+       "Adidas",
+       "Aerie"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Balenciaga",
+       "Bulgari",
+       "Burberry",
+       "Calvin Klein",
+       "Cartier",
+       "Claire's",
+       "Dior",
+       "Dolce & Gabbana",
+       "Fendi",
+       "Giorgio Armani"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Chanel",
+       "Coach",
+       "Gucci",
+       "Louis Vuitton",
+       "Prada",
+       "Tiffany & Co."
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV show based on a book or comic (no manga)",
+    "accepted": 11375,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "The Flying Nun"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10604,
+      "picks": [
+       "¡García!",
+       "¿A qué estás esperando?",
+       "¿Quién?",
+       "...Then Came the Bees",
+       "'85-nen-gata Kazoku Awase",
+       "'Cause You're My Boy",
+       "$#*! My Dad Says",
+       "¥5 Million For 5 Daughters",
+       "1 Litre of Tears",
+       "1 Second"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 753,
+      "picks": [
+       "10 Things I Hate About You",
+       "101 Dalmatians: The Series",
+       "11.22.63",
+       "13 Reasons Why",
+       "20,000 Leagues Under the Sea",
+       "3 Body Problem",
+       "86 Eighty-Six",
+       "A Certain Magical Index",
+       "A Christmas Carol",
+       "A Discovery of Witches"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "A Series of Unfortunate Events",
+       "Batman",
+       "Harry Potter",
+       "Invincible",
+       "Loki",
+       "Percy Jackson and the Olympians",
+       "Riverdale",
+       "Spider-Man",
+       "Superman",
+       "The Boys"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Game of Thrones",
+       "Sherlock",
+       "The Walking Dead"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fruit with a four- or five-letter name",
+    "accepted": 3675,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Abiu"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3586,
+      "picks": [
+       "A'ata",
+       "Aarue",
+       "Abada",
+       "Abadi",
+       "Abam",
+       "Abang",
+       "Abani",
+       "Abas",
+       "Abate",
+       "Abay"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 76,
+      "picks": [
+       "Açaí",
+       "Ackee",
+       "Acorn",
+       "Amla",
+       "Anana",
+       "Anar",
+       "Anjou",
+       "Atis",
+       "Bael",
+       "Bell"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Berry",
+       "Guava",
+       "Kiwi",
+       "Lemon",
+       "Lime",
+       "Mango",
+       "Melon",
+       "Peach",
+       "Plum"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Apple",
+       "Grape",
+       "Pear"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 155,
   "date": "2026-12-17",
   "prompts": [
