@@ -1,5 +1,525 @@
 [
  {
+  "n": 157,
+  "date": "2026-12-19",
+  "prompts": [
+   {
+    "q": "Name something you squeeze to use",
+    "accepted": 2098,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Talking drum"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1806,
+      "picks": [
+       "2-stroke oil",
+       "Abell dental pliers",
+       "Abrams punch",
+       "Accordion bottle",
+       "Acerola",
+       "Achacha",
+       "Acrylic adhesive",
+       "Acrylic ink",
+       "Activator gun",
+       "Active Edge"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 252,
+      "picks": [
+       "Accordion",
+       "Acne cream",
+       "Acrylic paint",
+       "After-sun lotion",
+       "Agave syrup",
+       "All-purpose cleaner",
+       "Alligator clip",
+       "Aloe vera gel",
+       "Antibiotic ointment",
+       "Antifungal cream"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 33,
+      "picks": [
+       "BBQ sauce",
+       "Body wash",
+       "Conditioner",
+       "Cream",
+       "Dish soap",
+       "Eye dropper",
+       "Eye drops",
+       "Glue",
+       "Hair gel",
+       "Hand gripper"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Ketchup",
+       "Lemon",
+       "Sauce",
+       "Sponge",
+       "Stress ball",
+       "Toothpaste"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a button on a calculator",
+    "accepted": 1181,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Farthing key"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1011,
+      "picks": [
+       "125% ampacity",
+       "24 game",
+       "24 hour",
+       "2D/3D",
+       "3-wire measure",
+       "3×3 matrix template",
+       "360/Actual",
+       "3rd",
+       "4×4 matrix template",
+       "60°C wire"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 133,
+      "picks": [
+       "00",
+       "000",
+       "2nd",
+       "Absolute value",
+       "Alpha",
+       "Angle",
+       "Answer",
+       "Apps",
+       "Arrow keys",
+       "Back"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 20,
+      "picks": [
+       "All clear",
+       "Clear",
+       "Clear entry",
+       "Cosine",
+       "Decimal point",
+       "Delete",
+       "Enter",
+       "Exponent",
+       "Log",
+       "Memory menu"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 16,
+      "picks": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that uses ink (excluding paper and printed materials)",
+    "accepted": 1717,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Gyotaku"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1573,
+      "picks": [
+       "3D food printer",
+       "4D printer",
+       "À la poupée",
+       "Absorbent coloring tool",
+       "Accounting machine",
+       "Accounting stamp",
+       "Acorn press",
+       "Actinograph",
+       "Adams press",
+       "Addressing printer"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 129,
+      "picks": [
+       "Adding machine",
+       "Address stamp",
+       "Airbrushing",
+       "Alcohol marker",
+       "Arabic calligraphy",
+       "Barcode printer",
+       "Bingo dauber",
+       "Block printing",
+       "Brush pen",
+       "Calligraphy pen"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Ballpoint pen",
+       "Calligraphy",
+       "Fountain pen",
+       "Marker",
+       "Octopus",
+       "Photocopier",
+       "Printing",
+       "Quill pen",
+       "Rubber stamp",
+       "Typewriter"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Pen",
+       "Printer",
+       "Squid",
+       "Tattoo"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of salt or sugar used in food",
+    "accepted": 1468,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Asin tibuok"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1375,
+      "picks": [
+       "2'-Fucosyllactose",
+       "3-Fucosyllactose",
+       "3'-Sialyllactose",
+       "6'-Sialyllactose",
+       "Abalone salt",
+       "Abkhazian salt",
+       "Açaí salt",
+       "Aceh sea salt",
+       "Achill Island sea salt",
+       "Achu vellam"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 79,
+      "picks": [
+       "Agave sugar",
+       "Alaea salt",
+       "Allulose",
+       "Almond sugar",
+       "Apple sugar",
+       "Bacon salt",
+       "Baking soda",
+       "Beet sugar",
+       "Brown butter sugar",
+       "Cajun salt"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Cane sugar",
+       "Garlic salt",
+       "Glucose",
+       "Himalayan salt",
+       "Iodized salt",
+       "Kosher salt",
+       "Powdered sugar",
+       "Rock salt",
+       "Seasoned salt"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Brown sugar",
+       "Granulated sugar",
+       "Sea salt",
+       "Table salt"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country with under 20 million people that isn’t an island nation",
+    "accepted": 92,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Benin"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 23,
+      "picks": [
+       "Burundi",
+       "Central African Republic",
+       "Equatorial Guinea",
+       "Eritrea",
+       "Gabon",
+       "Gambia",
+       "Guinea",
+       "Guinea-Bissau",
+       "Guyana",
+       "Kyrgyzstan"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 49,
+      "picks": [
+       "Albania",
+       "Andorra",
+       "Armenia",
+       "Azerbaijan",
+       "Belarus",
+       "Belize",
+       "Bhutan",
+       "Bolivia",
+       "Bosnia and Herzegovina",
+       "Botswana"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Austria",
+       "Belgium",
+       "Chile",
+       "Croatia",
+       "Czechia",
+       "Denmark",
+       "Finland",
+       "Greece",
+       "Israel",
+       "Mongolia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Luxembourg",
+       "Monaco",
+       "Norway",
+       "Sweden",
+       "Switzerland",
+       "Vatican City"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an animal with a two-syllable name",
+    "accepted": 8939,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Turnspit"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8462,
+      "picks": [
+       "Aardwolf",
+       "Abby",
+       "Abstang",
+       "Aby",
+       "Aceh",
+       "Ackie",
+       "Acro",
+       "Adal",
+       "Addax",
+       "Ader"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 383,
+      "picks": [
+       "Adder",
+       "Angler",
+       "Angus",
+       "Anole",
+       "Aphid",
+       "Aussie",
+       "Aye-aye",
+       "Bambi",
+       "Barn cat",
+       "Barn owl"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 84,
+      "picks": [
+       "Aardvark",
+       "Baboon",
+       "Badger",
+       "Beagle",
+       "Beaver",
+       "Beetle",
+       "Bison",
+       "Black bear",
+       "Blue jay",
+       "Blue whale"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Giraffe",
+       "Lion",
+       "Monkey",
+       "Panda",
+       "Penguin",
+       "Rabbit",
+       "Tiger",
+       "Turtle",
+       "Zebra"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+    "accepted": 315,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Mazes and Monsters"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 144,
+      "picks": [
+       "10 Mountains 10 Years",
+       "A Hologram for the King",
+       "A Mighty Heart",
+       "A Stoning in Fulham County",
+       "Abby Singer",
+       "Across the Tracks",
+       "Alice Through the Looking Glass",
+       "Allied",
+       "Armageddon Time",
+       "Battle of the Sexes"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 125,
+      "picks": [
+       "12 Monkeys",
+       "12 Years a Slave",
+       "A Beautiful Day in the Neighborhood",
+       "A League of Their Own",
+       "A River Runs Through It",
+       "Ad Astra",
+       "Alexander",
+       "Alice in Wonderland",
+       "Aloha",
+       "Angels & Demons"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 38,
+      "picks": [
+       "A Man Called Otto",
+       "Big",
+       "Bullet Train",
+       "Cast Away",
+       "Catch Me If You Can",
+       "Crazy, Stupid, Love.",
+       "Cruella",
+       "Django Unchained",
+       "Don't Look Up",
+       "Easy A"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Fight Club",
+       "Forrest Gump",
+       "Inception",
+       "La La Land",
+       "Mr. & Mrs. Smith",
+       "The Wolf of Wall Street",
+       "Titanic"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 156,
   "date": "2026-12-18",
   "prompts": [
