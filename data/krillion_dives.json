@@ -1,5 +1,517 @@
 [
  {
+  "n": 158,
+  "date": "2026-12-20",
+  "prompts": [
+   {
+    "q": "Name a seafood dish",
+    "accepted": 22701,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Christmas carp"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 21845,
+      "picks": [
+       "19-B soup",
+       "49er roll",
+       "69 roll",
+       "97th roll",
+       "AAC roll",
+       "Aagciuk",
+       "Aal blau",
+       "Aal grün",
+       "Aal in Bratmarinade",
+       "Aalbricken"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 783,
+      "picks": [
+       "Ackee and saltfish",
+       "Aguachile",
+       "Ahi tuna salad",
+       "Ahi tuna steak",
+       "Ahi tuna tacos",
+       "Air fryer salmon",
+       "Almejas a la sartén",
+       "Anchovy fillets in oil",
+       "Anchovy pasta",
+       "Anchovy pizza"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 66,
+      "picks": [
+       "Baked fish",
+       "Baked salmon",
+       "Boiled lobster",
+       "Calamari",
+       "California roll",
+       "Canned tuna",
+       "Caviar",
+       "Ceviche",
+       "Clam bake",
+       "Coconut shrimp"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Clam chowder",
+       "Crab cake",
+       "Fish and chips",
+       "Lobster roll",
+       "Shrimp scampi",
+       "Sushi"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an app with green in its icon",
+    "accepted": 47979,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ecosia"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 47658,
+      "picks": [
+       "--Stop Watch",
+       "-look",
+       "¡Adivina la imagen!",
+       "¡appa!",
+       "¡Aquí hay tomate!",
+       "¡Lotería Mexicana! Bingo",
+       "¿Qué liga multiplica hoy?",
+       "¿Y el dinero?",
+       ".af Viewer",
+       ".Tri Peaks Solitaire"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 290,
+      "picks": [
+       "7-Eleven",
+       "8 Ball",
+       "Acorns",
+       "adidas Running",
+       "Afterpay",
+       "AllTrails",
+       "Ancestry",
+       "Android Auto",
+       "Angry Birds 2",
+       "Animal Crossing: Pocket Camp Complete"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Apple Maps",
+       "Cash App",
+       "Chess.com",
+       "Duolingo",
+       "Find My",
+       "Gmail",
+       "Google",
+       "Google Chrome",
+       "Google Classroom",
+       "Google Drive"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "FaceTime",
+       "Messages",
+       "Spotify",
+       "WhatsApp"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sport played with a ball smaller than a soccer ball",
+    "accepted": 921,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Elephant polo"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 853,
+      "picks": [
+       "14.1 pyramid",
+       "16-inch softball",
+       "360Ball",
+       "Abula",
+       "AFL 9s",
+       "AFLX",
+       "Airsoft",
+       "Al-Dahla",
+       "Al-Joura",
+       "Al-Teela wal-Heela"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 51,
+      "picks": [
+       "American handball",
+       "Australian rules football",
+       "Bandy",
+       "Beach volleyball",
+       "Beer pong",
+       "Billiards",
+       "Bocce",
+       "Broomball",
+       "Camogie",
+       "Candlepin bowling"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "American football",
+       "Cricket",
+       "Field hockey",
+       "Handball",
+       "Lacrosse",
+       "Pickleball",
+       "Pool",
+       "Racquetball",
+       "Rugby union",
+       "Softball"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Baseball",
+       "Golf",
+       "Table tennis",
+       "Tennis"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city or town in Canada, Australia or New Zealand",
+    "accepted": 10709,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Saint-Louis-du-Ha! Ha!"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10524,
+      "picks": [
+       "100 Mile House",
+       "103 Mile",
+       "105 Mile House",
+       "108 Mile Ranch",
+       "150 Mile House",
+       "70 Mile House",
+       "Aamjiwnaang",
+       "Abbey",
+       "Abee",
+       "Abercorn"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 168,
+      "picks": [
+       "Abbotsford",
+       "Ajax",
+       "Albany",
+       "Albury",
+       "Alice Springs",
+       "Avonlea",
+       "Ballarat",
+       "Banff",
+       "Barrie",
+       "Bathurst"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Adelaide",
+       "Auckland",
+       "Brisbane",
+       "Calgary",
+       "Canberra",
+       "Edmonton",
+       "Perth",
+       "Quebec City",
+       "Victoria",
+       "Wellington"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Melbourne",
+       "Montréal",
+       "Ottawa",
+       "Sydney",
+       "Toronto",
+       "Vancouver"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something designed to be used once and thrown away",
+    "accepted": 6509,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Space Shuttle external tank"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 6179,
+      "picks": [
+       "110 film cartridge",
+       "126 film cartridge",
+       "24-hour urine container",
+       "24-hour urine specimen container",
+       "2CR1/3N battery",
+       "2CR5 battery",
+       "315 battery",
+       "317 battery",
+       "319 battery",
+       "321 battery"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 276,
+      "picks": [
+       "Adult diaper",
+       "Adult incontinence pad",
+       "Aerosol can",
+       "Air fryer liners",
+       "Airbag",
+       "Airsickness bag",
+       "Alcohol prep pad",
+       "Antiseptic wipe",
+       "Balloon",
+       "Bamboo skewer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 44,
+      "picks": [
+       "Adhesive bandage",
+       "Aluminum foil",
+       "Baby wipe",
+       "Candy wrapper",
+       "Cling film",
+       "Cotton ball",
+       "Cotton swab",
+       "Dental floss",
+       "Diaper",
+       "Disposable camera"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Condom",
+       "Disposable cup",
+       "Disposable water bottle",
+       "Paper napkin",
+       "Paper plate",
+       "Paper towel",
+       "Plastic bag",
+       "Plastic bottle",
+       "Plastic fork"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a real-world spoken language that starts with a vowel",
+    "accepted": 1920,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ubykh"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1868,
+      "picks": [
+       "'Are'are",
+       "'Auhelawa",
+       "A'ani",
+       "A'ingae",
+       "A'ou",
+       "A'Tong",
+       "Aaleira",
+       "Aari",
+       "Aarufi",
+       "Aasáx"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 43,
+      "picks": [
+       "Afrikaans",
+       "Ainu",
+       "Akan",
+       "Akkadian",
+       "Albanian",
+       "Algonquin",
+       "Amharic",
+       "Amish German",
+       "Ancient Greek",
+       "Ancient Hebrew"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 5,
+      "picks": [
+       "Egyptian",
+       "Indonesian",
+       "Irish",
+       "Ukrainian",
+       "Urdu"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Arabic",
+       "English",
+       "Italian"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an app or product by Google, Microsoft or Adobe",
+    "accepted": 11372,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "ActiMates Barney"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10993,
+      "picks": [
+       ".msg",
+       ".NET 10",
+       ".NET 5",
+       ".NET 6",
+       ".NET 7",
+       ".NET 8",
+       ".NET 9",
+       ".NET Aspire",
+       ".NET Compact Framework",
+       ".NET Core"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 313,
+      "picks": [
+       ".NET Framework",
+       "3D Pinball Space Cadet",
+       "Acrobat AI Assistant",
+       "Active Directory",
+       "Adobe Acrobat Sign",
+       "Adobe Analytics",
+       "Adobe Animate",
+       "Adobe Audition",
+       "Adobe Bridge",
+       "Adobe Color"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 54,
+      "picks": [
+       "Adobe Acrobat",
+       "Adobe Acrobat Reader",
+       "Adobe After Effects",
+       "Adobe Flash",
+       "Adobe Illustrator",
+       "Adobe Photoshop Lightroom",
+       "Adobe Premiere Pro",
+       "Android",
+       "Bing",
+       "Chromebook"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Adobe Photoshop",
+       "Gmail",
+       "Google Chrome",
+       "Google Docs",
+       "Google Drive",
+       "Google Maps",
+       "Google Search",
+       "Microsoft Excel",
+       "Microsoft Teams",
+       "Microsoft Word"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 157,
   "date": "2026-12-19",
   "prompts": [
