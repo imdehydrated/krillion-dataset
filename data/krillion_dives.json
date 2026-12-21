@@ -1,5 +1,517 @@
 [
  {
+  "n": 159,
+  "date": "2026-12-21",
+  "prompts": [
+   {
+    "q": "Name something you pick up by its handle",
+    "accepted": 8391,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Puzzle jug"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 7793,
+      "picks": [
+       "3-way bag",
+       "360ball racket",
+       "8-track case",
+       "A Cultedda Pittuda",
+       "A Cursina",
+       "A Fiametta",
+       "A Gravona",
+       "Aali",
+       "Aarti diya",
+       "Aarti plate"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 537,
+      "picks": [
+       "3D printer",
+       "Ab wheel",
+       "Adjustable wrench",
+       "Afro comb",
+       "Air fryer basket",
+       "Air pistol",
+       "Airsoft gun",
+       "Ammo can",
+       "Amplifier",
+       "Angle grinder"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 55,
+      "picks": [
+       "Axe",
+       "Backpack",
+       "Bag",
+       "Baseball bat",
+       "Basket",
+       "Beer mug",
+       "Briefcase",
+       "Broom",
+       "Brush",
+       "Coffee cup"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Bucket",
+       "Hammer",
+       "Mug",
+       "Pan",
+       "Suitcase"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a job that ends in -ist",
+    "accepted": 11336,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Enigmatologist"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10919,
+      "picks": [
+       "1099 specialist",
+       "3D generalist",
+       "3D printing specialist",
+       "3D technologist",
+       "3D visualization artist",
+       "401(k) specialist",
+       "A-6A/B/C OMA weapons system specialist",
+       "A-6E OMA weapons system specialist",
+       "A-7E integrated system specialist",
+       "A&R specialist"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 375,
+      "picks": [
+       "2D artist",
+       "3D artist",
+       "Abortionist",
+       "Accompanist",
+       "Accordionist",
+       "Activist",
+       "Acupuncturist",
+       "Advice columnist",
+       "Aerialist",
+       "Agriculturist"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 35,
+      "picks": [
+       "Archaeologist",
+       "Biologist",
+       "Botanist",
+       "Cardiologist",
+       "Dental hygienist",
+       "Dermatologist",
+       "Economist",
+       "Geologist",
+       "Guitarist",
+       "Gynecologist"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Artist",
+       "Chemist",
+       "Dentist",
+       "Florist",
+       "Scientist",
+       "Therapist"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a device designed to heat something up",
+    "accepted": 4772,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Kangri"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4370,
+      "picks": [
+       "24-hour bath",
+       "3D pen",
+       "A-frame heater",
+       "A-type boiler",
+       "Absorption heat pump",
+       "Absorption heat transformer",
+       "Absorption refrigerator",
+       "Absorption–compression heat pump",
+       "Accelerated aging reactor",
+       "Accelerating rate calorimeter"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 358,
+      "picks": [
+       "12-volt portable stove",
+       "3D printer",
+       "Air fryer oven",
+       "Air styler",
+       "Alcohol burner",
+       "Alcohol stove",
+       "Aquarium heater",
+       "Aroma oil burner",
+       "Autoclave",
+       "Baby food warmer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 38,
+      "picks": [
+       "Air fryer",
+       "Blowtorch",
+       "Boiler",
+       "Bunsen burner",
+       "Burner",
+       "Clothes dryer",
+       "Clothes iron",
+       "Coffee maker",
+       "Convection oven",
+       "Cooktop"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Heater",
+       "Microwave",
+       "Oven",
+       "Stove",
+       "Toaster"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country that ranks in its continent’s top 5 by population",
+    "accepted": 30,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Fiji"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4,
+      "picks": [
+       "Guatemala",
+       "Haiti",
+       "Solomon Islands",
+       "Tanzania"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 9,
+      "picks": [
+       "Bangladesh",
+       "Colombia",
+       "Democratic Republic of the Congo",
+       "Ethiopia",
+       "Italy",
+       "Pakistan",
+       "Papua New Guinea",
+       "Peru",
+       "Venezuela"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 10,
+      "picks": [
+       "Argentina",
+       "Canada",
+       "Egypt",
+       "France",
+       "Germany",
+       "Indonesia",
+       "Mexico",
+       "New Zealand",
+       "Nigeria",
+       "United Kingdom"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Australia",
+       "Brazil",
+       "China",
+       "India",
+       "Russia",
+       "United States"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a playing position in any professional sport (playing styles don't count)",
+    "accepted": 828,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Nightwatchman"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 650,
+      "picks": [
+       "1200 leg",
+       "2i-technique",
+       "400 leg",
+       "4i-technique",
+       "800 leg",
+       "Ad-court player",
+       "Adjuster",
+       "Advancer",
+       "Ala-cierre",
+       "Ala-fixo"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 139,
+      "picks": [
+       "ADC",
+       "All-rounder",
+       "Anchor",
+       "Attacking midfielder",
+       "Attackman",
+       "AWPer",
+       "Back",
+       "Baseman",
+       "Big man",
+       "Blocker"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 32,
+      "picks": [
+       "Attacker",
+       "Batter",
+       "Center fielder",
+       "Centre-back",
+       "Cornerback",
+       "Defender",
+       "First baseman",
+       "Forward",
+       "Fullback",
+       "Guard"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Catcher",
+       "Center",
+       "Goalkeeper",
+       "Pitcher",
+       "Quarterback",
+       "Striker"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something you fill with water before using it",
+    "accepted": 2493,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Furphy water cart"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2139,
+      "picks": [
+       "12V sink",
+       "4D cinema seat sprayer",
+       "4WD water tank",
+       "Ab-zohr cup",
+       "Abkhora",
+       "Ablution cup",
+       "Ablution jug",
+       "Ablution tank",
+       "Above-ground pool steps",
+       "Absinthe fountain"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 321,
+      "picks": [
+       "Above-ground pool",
+       "AeroPress",
+       "Apple bobbing tub",
+       "Autoclave",
+       "Baby bath",
+       "Baby bottle",
+       "Baby bottle warmer",
+       "Backpack sprayer",
+       "Backpacking pot",
+       "Backyard ice rink"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Bong",
+       "Bowl",
+       "Coffee maker",
+       "Coffee pot",
+       "Electric kettle",
+       "Fish tank",
+       "Glass",
+       "Hot tub",
+       "Humidifier",
+       "Ice cube tray"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Bathtub",
+       "Bucket",
+       "Cup",
+       "Kettle",
+       "Swimming pool",
+       "Water bottle",
+       "Watering can"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+    "accepted": 10001,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hercules in New York"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8370,
+      "picks": [
+       "'Pimpernel' Smith",
+       "'Tis the Season to Be Merry",
+       "#Anne Frank Parallel Stories",
+       "00 Schneider – Im Wendekreis der Eidechse",
+       "00 Schneider – Jagd auf Nihil Baxter",
+       "100 Nights of Hero",
+       "100% Coco",
+       "1000 Men and Me: The Bonnie Blue Story",
+       "1000 to 1: The Cory Weissman Story",
+       "2016: Obama's America"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1488,
+      "picks": [
+       "(500) Days of Summer",
+       "101 Dalmatians II: Patch's London Adventure",
+       "9",
+       "A Boy Named Charlie Brown",
+       "A Cinderella Story",
+       "A Fish Called Wanda",
+       "A Goofy Movie",
+       "A Madea Christmas",
+       "A Madea Family Funeral",
+       "A Man Called Otto"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 133,
+      "picks": [
+       "Ace Ventura: Pet Detective",
+       "Aladdin",
+       "Alice in Wonderland",
+       "Alvin and the Chipmunks",
+       "Anastasia",
+       "Annie",
+       "Ant-Man",
+       "Aquaman",
+       "Austin Powers: International Man of Mystery",
+       "Babe"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Barbie",
+       "Cinderella",
+       "Forrest Gump",
+       "Harry Potter and the Sorcerer's Stone",
+       "Iron Man",
+       "John Wick",
+       "Shrek",
+       "Spider-Man",
+       "Superman"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 158,
   "date": "2026-12-20",
   "prompts": [
