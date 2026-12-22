@@ -1,5 +1,525 @@
 [
  {
+  "n": 160,
+  "date": "2026-12-22",
+  "prompts": [
+   {
+    "q": "Name a dessert with a one-word name",
+    "accepted": 19643,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tavukgöğsü"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19377,
+      "picks": [
+       "A'Kitanh",
+       "Aachtchen",
+       "Aadasi",
+       "Aadipaal",
+       "Aadupak",
+       "Aahokau",
+       "Aakkoset",
+       "Aamras",
+       "Aamros",
+       "Aamsatto"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 218,
+      "picks": [
+       "Affogato",
+       "Alfajor",
+       "Ambrosia",
+       "Anpan",
+       "Applesauce",
+       "Aranygaluska",
+       "Babka",
+       "Banoffee",
+       "Barfi",
+       "Bark"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 41,
+      "picks": [
+       "Baklava",
+       "Beignet",
+       "Candy",
+       "Cannoli",
+       "Chocolate",
+       "Churro",
+       "Cobbler",
+       "Crepe",
+       "Custard",
+       "Donut"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Brownie",
+       "Cake",
+       "Cheesecake",
+       "Cookie",
+       "Cupcake",
+       "Pie"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fictional couple (like Romeo and Juliet)",
+    "accepted": 76508,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Elsie the Cow and Elmer the Bull"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 73329,
+      "picks": [
+       ".GIFfany and Rumble McSkirmish",
+       "176-176 and Emily Quackfaster",
+       "216 and Pembe Şeker",
+       "90's Adventure Bear and Susan",
+       "91 Karlsson and Elvira",
+       "A and Kali",
+       "A and M (Last Year at Marienbad)",
+       "A and X",
+       "A Jin and A Yu (March of Happiness)",
+       "A Lan and Xiao Shi"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 3090,
+      "picks": [
+       "2B and 9S",
+       "Aaron and Haley",
+       "Abby and Owen",
+       "Abe and Rose",
+       "Abe Lincoln and Cleopatra Smith",
+       "Abe Lincoln and Joan of Arc",
+       "Abigail and John",
+       "Abuela Alma and Abuelo Pedro",
+       "Abusive Boyfriend and Abusive Girlfriend",
+       "Achilles and Briseis"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 78,
+      "picks": [
+       "Aang and Katara",
+       "Anakin and Padmé",
+       "Anna and Kristoff",
+       "Ariel and Prince Eric",
+       "Batman and Catwoman",
+       "Bella and Edward Cullen",
+       "Bob and Linda",
+       "Bugs Bunny and Lola Bunny",
+       "Cam and Mitch",
+       "Carl and Ellie"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "Aladdin and Jasmine",
+       "Barbie and Ken",
+       "Belle and the Beast",
+       "Cinderella and Prince Charming",
+       "Jack and Rose",
+       "Jim and Pam",
+       "Mickey and Minnie",
+       "Romeo and Juliet",
+       "Ross and Rachel",
+       "Shrek and Fiona"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a publicly traded company",
+    "accepted": 56192,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Pinelawn Cemetery"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 55521,
+      "picks": [
+       "\"K\" Line",
+       "01 Quantum",
+       "0187279 B.C",
+       "029 Group",
+       "0913693 B.C",
+       "1 Finanx AI Technologies",
+       "1 Production Film",
+       "1-800-Flowers.com",
+       "1&1",
+       "1000 Yatirimlar Holding"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 571,
+      "picks": [
+       "A&W Food Services of Canada",
+       "AB InBev",
+       "Abbott",
+       "AbbVie",
+       "Abercrombie & Fitch",
+       "Academy Sports + Outdoors",
+       "Accenture",
+       "Acer",
+       "Adani Enterprises",
+       "ADP"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 85,
+      "picks": [
+       "3M",
+       "Adidas",
+       "Adobe",
+       "Airbnb",
+       "AMC Entertainment",
+       "AMD",
+       "American Airlines",
+       "American Express",
+       "Anthropic",
+       "AT&T"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 14,
+      "picks": [
+       "Alphabet",
+       "Amazon",
+       "Apple",
+       "Coca-Cola",
+       "Disney",
+       "Ford",
+       "McDonald's",
+       "Meta",
+       "Microsoft",
+       "Netflix"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a living bird smaller than a chicken",
+    "accepted": 13826,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Club-winged Manakin"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 13550,
+      "picks": [
+       "Aachen Cropper Pigeon",
+       "Aachen Lacquer Shield Owl Pigeon",
+       "Aargau Peak-crested Pigeon",
+       "Abbott's Babbler",
+       "Abbott's Lesser Sulphur-crested Cockatoo",
+       "Abbott's Starling",
+       "Abd al-Kuri Sparrow",
+       "Aberdare Cisticola",
+       "Aberrant Bush Warbler",
+       "Abert's Towhee"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 248,
+      "picks": [
+       "African Grey Parrot",
+       "Amazon Parrot",
+       "American Crow",
+       "American Goldfinch",
+       "American Kestrel",
+       "American Robin",
+       "American Woodcock",
+       "American Yellow Warbler",
+       "Anna's Hummingbird",
+       "Arctic Tern"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 24,
+      "picks": [
+       "Canary",
+       "Cardinal",
+       "Chickadee",
+       "Cockatoo",
+       "Crow",
+       "Dove",
+       "Duck",
+       "Falcon",
+       "Finch",
+       "Hawk"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Blue Jay",
+       "Parrot",
+       "Pigeon"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+    "accepted": 2650,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Out of This World"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2210,
+      "picks": [
+       ".hack//SIGN",
+       "1 Litre of Tears",
+       "10' Kirygma",
+       "100 Things to Do Before High School",
+       "13th: Some Lessons Aren't Taught in Classrooms",
+       "18 to Life",
+       "1864",
+       "1883",
+       "1985",
+       "23.5"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 391,
+      "picks": [
+       "10 Things I Hate About You",
+       "16 & Pregnant",
+       "18 Again",
+       "6Teen",
+       "7th Heaven",
+       "A Different World",
+       "A Good Girl's Guide to Murder",
+       "A Series of Unfortunate Events",
+       "A.N.T. Farm",
+       "Adventure Time"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 43,
+      "picks": [
+       "13 Reasons Why",
+       "90210",
+       "Adolescence",
+       "Avatar: The Last Airbender",
+       "Boy Meets World",
+       "Buffy the Vampire Slayer",
+       "Cobra Kai",
+       "Daria",
+       "Dawson's Creek",
+       "Degrassi: The Next Generation"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Euphoria",
+       "Hannah Montana",
+       "Riverdale",
+       "Stranger Things",
+       "Wednesday"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that has layers",
+    "accepted": 44226,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Neutron star"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 43854,
+      "picks": [
+       "...and then, we held hands.",
+       ".NET",
+       "'Shroom Burger",
+       "0G",
+       "1 euro coin",
+       "1-2-3-4 cake",
+       "1.58-bit large language model",
+       "1/2 Moon",
+       "10 won coin",
+       "10-ply tire"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 348,
+      "picks": [
+       "3D print",
+       "Açaí bowl",
+       "Acrylic painting",
+       "Adobe Illustrator",
+       "Agate",
+       "AI",
+       "Apple pie",
+       "Armor",
+       "Artichoke",
+       "Atom"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Atmosphere",
+       "Burger",
+       "Cabbage",
+       "Clothes",
+       "Croissant",
+       "Hair",
+       "Layer cake",
+       "Lettuce",
+       "Ocean",
+       "Parfait"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Cake",
+       "Earth",
+       "Lasagna",
+       "Onion",
+       "Skin"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name one of the world’s 100 most populous cities (by the UN)",
+    "accepted": 100,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Kozhikode"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 48,
+      "picks": [
+       "Abidjan",
+       "Accra",
+       "Ahmedabad",
+       "Alexandria",
+       "Amman",
+       "Bandung",
+       "Casablanca",
+       "Chaozhou",
+       "Chittagong",
+       "Colombo"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 31,
+      "picks": [
+       "Addis Ababa",
+       "Baghdad",
+       "Bangalore",
+       "Bogotá",
+       "Buenos Aires",
+       "Cairo",
+       "Cape Town",
+       "Chengdu",
+       "Chennai",
+       "Chongqing"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Bangkok",
+       "Delhi",
+       "Dubai",
+       "Hong Kong",
+       "Jakarta",
+       "Madrid",
+       "Manila",
+       "Mexico City",
+       "Moscow",
+       "Mumbai"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Beijing",
+       "London",
+       "Los Angeles",
+       "New York City",
+       "Shanghai",
+       "Tokyo"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 159,
   "date": "2026-12-21",
   "prompts": [
