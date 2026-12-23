@@ -1,5 +1,522 @@
 [
  {
+  "n": 161,
+  "date": "2026-12-23",
+  "prompts": [
+   {
+    "q": "Name a Christmas song or carol",
+    "accepted": 121903,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "A Pukeko in a Ponga Tree"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 121407,
+      "picks": [
+       "_dec carte de noël",
+       "-sjon",
+       "-Xmas Kiss- (lala feat. Hatsune Miku)",
+       "¡A celebrar Navidad con Bichikids!",
+       "¡Abre la Puerta, Que Llegó la Parranda!",
+       "¡Ah, siolo Flasiquiyo!",
+       "¡Alégrate, Virgencita!",
+       "¡Alegría! ¡Alegría! (Fred J. Pankow)",
+       "¡Alto, alto! ¿Quién anda por los dominios?",
+       "¡Alto! ¿Qué viajes traen Vuestras Altezas?"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 435,
+      "picks": [
+       "¿Dónde Está Santa Claus?",
+       "'Tis the Damn Season",
+       "’Zat You, Santa Claus?",
+       "(Everybody's Waitin' for) The Man with the Bag",
+       "(It Must've Been Ol') Santa Claus",
+       "2000 Miles",
+       "24 to 25",
+       "25 Days of Christmas",
+       "25th (Tori Kelly)",
+       "8 Days of Christmas"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 50,
+      "picks": [
+       "A Holly Jolly Christmas",
+       "All I Want for Christmas Is My Two Front Teeth",
+       "Angels We Have Heard on High",
+       "Away in a Manger",
+       "Baby, It's Cold Outside",
+       "Blue Christmas",
+       "Carol of the Bells",
+       "Do You Hear What I Hear?",
+       "Frosty the Snowman",
+       "Go Tell It on the Mountain"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "All I Want for Christmas Is You",
+       "Deck the Halls",
+       "Feliz Navidad",
+       "Jingle Bells",
+       "Last Christmas",
+       "Rudolph the Red-Nosed Reindeer",
+       "Santa Claus Is Coming to Town",
+       "Silent Night",
+       "We Wish You a Merry Christmas",
+       "White Christmas"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something you trim",
+    "accepted": 20390,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Giraffe's hooves"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19987,
+      "picks": [
+       "'90s bob",
+       "‘Ilie‘e",
+       "‘Ilima",
+       "'Repandens' yew",
+       "360 waves",
+       "3D pen art",
+       "3D print supports",
+       "3D scan",
+       "3D solid",
+       "808 sample"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 372,
+      "picks": [
+       "Acrylic nails",
+       "Airplane",
+       "American sycamore",
+       "Apple tree",
+       "Arm hair",
+       "Armor",
+       "Armpit hair",
+       "Artichoke",
+       "Ash tree",
+       "Asparagus"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 27,
+      "picks": [
+       "Bangs",
+       "Budget",
+       "Bush",
+       "Candle wick",
+       "Christmas tree",
+       "Dog's fur",
+       "Dog's nails",
+       "Eyebrows",
+       "Fat",
+       "Fingernails"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Beard",
+       "Hair",
+       "Nails"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country that has a coastline and isn’t an island nation",
+    "accepted": 105,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Gambia"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 20,
+      "picks": [
+       "Benin",
+       "Cameroon",
+       "Equatorial Guinea",
+       "Gabon",
+       "Georgia",
+       "Guinea",
+       "Guinea-Bissau",
+       "Guyana",
+       "Jordan",
+       "Kuwait"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 52,
+      "picks": [
+       "Albania",
+       "Algeria",
+       "Angola",
+       "Bangladesh",
+       "Belgium",
+       "Belize",
+       "Bosnia and Herzegovina",
+       "Bulgaria",
+       "Cambodia",
+       "Colombia"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Argentina",
+       "Australia",
+       "Brazil",
+       "Chile",
+       "China",
+       "Costa Rica",
+       "Croatia",
+       "Denmark",
+       "Egypt",
+       "Finland"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Canada",
+       "France",
+       "Italy",
+       "Mexico",
+       "Spain",
+       "United States"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+    "accepted": 33137,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Idaho Spud"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 32481,
+      "picks": [
+       "'57 Chocolate",
+       "'ndulge bar",
+       "'Sconset Brown Butter Sage",
+       "'z bregov Protein Snack",
+       "#Choco4Change",
+       "+Watt bar",
+       "1 oz bar",
+       "1 to 5",
+       "1-2-3 soap",
+       "1-Two-3"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 601,
+      "picks": [
+       "100 Grand",
+       "100% cacao bar",
+       "12-bar blues",
+       "24-hour bar",
+       "3 Musketeers",
+       "5 Star",
+       "80s bar",
+       "Address bar",
+       "Aero",
+       "After-hours bar"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 48,
+      "picks": [
+       "Barbell",
+       "Cereal bar",
+       "Clif Bar",
+       "Cocktail bar",
+       "Coffee bar",
+       "Crossbar",
+       "Crowbar",
+       "Dark chocolate bar",
+       "Energy bar",
+       "Gay bar"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Candy bar",
+       "Chocolate bar",
+       "Dive bar",
+       "Granola bar",
+       "Protein bar",
+       "Salad bar"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+    "accepted": 5306,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Rosemary & Thyme"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4401,
+      "picks": [
+       "¡Qué chulada!",
+       ".hack//SIGN",
+       "'Til Death",
+       "#Bluetick (Verified)",
+       "1 Kadın 1 Erkek",
+       "1 Litre of Tears",
+       "1-800-Missing",
+       "10.5",
+       "10.5: Apocalypse",
+       "100 Days My Prince"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 835,
+      "picks": [
+       "10 Things I Hate About You",
+       "1000-lb Sisters",
+       "13 Reasons Why",
+       "16 and Pregnant",
+       "1883",
+       "1899",
+       "227",
+       "30 Rock",
+       "8 Simple Rules",
+       "86"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 62,
+      "picks": [
+       "2 Broke Girls",
+       "Abbott Elementary",
+       "Ally McBeal",
+       "Bewitched",
+       "Bluey",
+       "Bridgerton",
+       "Charlie's Angels",
+       "Charmed",
+       "Daria",
+       "Desperate Housewives"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Buffy the Vampire Slayer",
+       "Gilmore Girls",
+       "Grey's Anatomy",
+       "Hannah Montana",
+       "Sex and the City",
+       "The Golden Girls",
+       "Wednesday"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a word for someone in a particular age group (like toddler)",
+    "accepted": 3019,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hobbledehoy"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2806,
+      "picks": [
+       "1967 generation",
+       "2K generation",
+       "386 Generation",
+       "68er generation",
+       "700 euro generation",
+       "7X generation",
+       "880,000 won generation",
+       "8X generation",
+       "9X generation",
+       "A-level student"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 183,
+      "picks": [
+       "2000s baby",
+       "2010s kid",
+       "50s baby",
+       "60s baby",
+       "70s baby",
+       "Aged",
+       "Ancient",
+       "Ankle-biter",
+       "Babe",
+       "Bairn"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Adolescent",
+       "Baby boomer",
+       "Boy",
+       "Elder",
+       "Elderly",
+       "Gen Alpha",
+       "Gen X",
+       "Gen Z",
+       "Girl",
+       "Grown-up"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Adult",
+       "Baby",
+       "Child",
+       "Kid",
+       "Teenager",
+       "Toddler"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+    "accepted": 3959,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Be born pregnant"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3384,
+      "picks": [
+       "Abort a litter of the wrong sex",
+       "Absorb a rival they are joined to",
+       "Absorb almost all light",
+       "Absorb antibodies from their mother's first milk",
+       "Absorb food through feeding tubes grown into their host",
+       "Absorb food through the wall of their first stomach",
+       "Absorb food through their gills",
+       "Absorb food through their skin before birth",
+       "Absorb metal from seawater into their blood",
+       "Absorb nutrients from their own embryos"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 549,
+      "picks": [
+       "Absorb food through their skin",
+       "Absorb oxygen through their forehead",
+       "Absorb their unborn babies",
+       "Aestivate",
+       "Always land on their feet",
+       "Attract mates with pheromones",
+       "Balance with their tail",
+       "Be born knowing how to steer by the stars",
+       "Be immune to their own poison",
+       "Be male and female at once"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 21,
+      "picks": [
+       "Be poisonous",
+       "Camouflage themselves",
+       "Change color",
+       "Climb walls",
+       "Give an electric shock",
+       "Glow in the dark",
+       "Lay eggs",
+       "Metamorphose",
+       "Produce venom",
+       "Regenerate body parts"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Breathe underwater",
+       "Echolocate",
+       "Fly",
+       "Hibernate"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 160,
   "date": "2026-12-22",
   "prompts": [
