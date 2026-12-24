@@ -1,4 +1,276 @@
 dive_number,date,prompt_number,prompt,accepted_answers,tier,points,answer
+162,2026-12-24,1,Name a chewy candy,10746,One in a Krillion,100,Modjeska
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,007 Bubble Gum
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1880 Turrón
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1UP Chamoy Gummies
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1UP Mini Sour Worms
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1UP Sour Belts
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1UP Sour Burst Chews
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1UP Sour Gummy Challenge
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,1UP Sour Rush
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,2fer
+162,2026-12-24,1,Name a chewy candy,10746,Deep cut,85,3 Big Bears
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,100 Grand
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,3 Musketeers
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Abba-Zaba
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Ahlgrens bilar
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Airheads Gum
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Airheads Gummies
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Airheads Ropes
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Airheads Xtremes
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Albanese
+162,2026-12-24,1,Name a chewy candy,10746,Rare,60,Albanese Gummi Worms
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Airheads
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Black licorice
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Bubble gum
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Charleston Chew
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Dots
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Gumballs
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Gumdrops
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Gummies
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Gushers
+162,2026-12-24,1,Name a chewy candy,10746,Schooler,30,Haribo
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Caramel
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Gummy bears
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Gummy worms
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Laffy Taffy
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Licorice
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Skittles
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Sour Patch Kids
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Starburst
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Taffy
+162,2026-12-24,1,Name a chewy candy,10746,Plankton,10,Tootsie Roll
+162,2026-12-24,2,Name a sport that ends in -ing,4572,One in a Krillion,100,Worm charming
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,1-meter springboard diving
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,1000-yard benchrest shooting
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,12-hour cycling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour cross-country skiing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour cycling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour ice skating
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour inline skating
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour mountain bike racing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour paddling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Deep cut,85,24-hour rowing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Abseiling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Adventure racing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Aerobatic flying
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Air racing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Air rifle shooting
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Airsofting
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Alligator hunting
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Alligator wrestling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,Alpine snowboarding
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Rare,60,ATV racing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Alpine skiing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Arm wrestling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Auto racing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Bobsledding
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Bodybuilding
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Breakdancing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Canoeing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Cheerleading
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Climbing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Schooler,30,Cross-country running
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Bowling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Boxing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Cycling
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Running
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Skating
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Skiing
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Swimming
+162,2026-12-24,2,Name a sport that ends in -ing,4572,Plankton,10,Wrestling
+162,2026-12-24,3,Name a room or area in a hospital,3023,One in a Krillion,100,Operating amphitheater
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,3D imaging lab
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,72-hour observation ward
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Aboriginal health unit
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Aboriginal liaison office
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,ABR room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Academic office
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Accelerator control room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Access road
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Accessible patient room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Deep cut,85,Accommodation office
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Abortion clinic
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Access ramp
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Accessible parking
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Accounting department
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Activity room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Acute care area
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Acute medical unit
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Addiction medicine department
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Addiction rehabilitation unit
+162,2026-12-24,3,Name a room or area in a hospital,3023,Rare,60,Administration office
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Admissions
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Bathroom
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Blood bank
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Break room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Cafeteria
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Cardiology department
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Chapel
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Coffee shop
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,CT scan room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Schooler,30,Doctor's office
+162,2026-12-24,3,Name a room or area in a hospital,3023,Plankton,10,Delivery room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Plankton,10,Emergency room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Plankton,10,Intensive care unit
+162,2026-12-24,3,Name a room or area in a hospital,3023,Plankton,10,Maternity ward
+162,2026-12-24,3,Name a room or area in a hospital,3023,Plankton,10,Operating room
+162,2026-12-24,3,Name a room or area in a hospital,3023,Plankton,10,Waiting room
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,One in a Krillion,100,Leland Turbo
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Crazy Boy' Henderson
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Dad' Newell
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Doc' Penny
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Encounter' Shankar
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Frenchy' Lescaux
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Grizzly' Joe Johnson
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Hawk' Miller
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Hood' Stacey
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Mac' McGill
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Deep cut,85,'Mac' McKay
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,"""Not dead yet"" old man"
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,009
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,1
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,1900
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,A Famous Historian
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,Aaron Davis
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,Aayla Secura
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,Abbé Faria
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,Abel (The Bible in the Beginning...)
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Rare,60,Abel Magwitch
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Abraham Lincoln
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Achilles
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Adolf Hitler
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Apollo Creed
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Aslan
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Beth March
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Bill (Kill Bill: Vol. 2)
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Bing Bong
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Boromir
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Schooler,30,Bruce the shark
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Albus Dumbledore
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Bambi's mother
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Black Widow
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Darth Vader
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Iron Man
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Jack Dawson
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Jesus Christ
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Mufasa
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Thanos
+162,2026-12-24,4,"Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",107083,Plankton,10,Uncle Ben
+162,2026-12-24,5,Name something you apply with a brush,6042,One in a Krillion,100,Pollen
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,'Alaea
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,'Ele
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,'Uki'uki dye
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,1704 varnish
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,1K primer
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,2K primer
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,3D print coating
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,3D print glue
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,3D-print paint
+162,2026-12-24,5,Name something you apply with a brush,6042,Deep cut,85,3K primer
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Acrylic nail powder
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Acrylic nails
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Acrylic sealer
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Acrylic varnish
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Activated charcoal
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Alkyd paint
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,All-purpose glue
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Anti-bite nail polish
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Anti-rust paint
+162,2026-12-24,5,Name something you apply with a brush,6042,Rare,60,Antiseptic
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Acrylic paint
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Barbecue sauce
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Blush
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Butter
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Concealer
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Egg wash
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Eyeliner
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Eyeshadow
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Face paint
+162,2026-12-24,5,Name something you apply with a brush,6042,Schooler,30,Face powder
+162,2026-12-24,5,Name something you apply with a brush,6042,Plankton,10,Makeup
+162,2026-12-24,5,Name something you apply with a brush,6042,Plankton,10,Nail polish
+162,2026-12-24,5,Name something you apply with a brush,6042,Plankton,10,Paint
+162,2026-12-24,5,Name something you apply with a brush,6042,Plankton,10,Toothpaste
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,One in a Krillion,100,Ono
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Aadhiraiyaanpattinam
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Aappudaiyaar Temple
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Aaron's Tomb
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Aavoor Pasupateeswaram
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Abadan
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Abah
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Aban
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Abana
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Abarim
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Deep cut,85,Abat
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Abaddon
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Abraham's bosom
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Abraham's Tent
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Adam-ondi-Ahman
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Adriatic Sea
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Africa
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Ai
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Akeldama
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Al-Aqsa Mosque
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Rare,60,Al-Kawthar
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Babylon
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Canaan
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Damascus
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Dead Sea
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Earth
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Galilee
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Ganges
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Garden of Gethsemane
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Gaza
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Schooler,30,Golgotha
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Bethlehem
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Egypt
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Garden of Eden
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Heaven
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Hell
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Israel
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Jerusalem
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Mecca
+162,2026-12-24,6,"Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",15582,Plankton,10,Nazareth
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,One in a Krillion,100,Knocker-upper
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,11+ tutor
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,3D printer repair technician
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,A cappella singer
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,A sacrario
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,AAC specialist
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,Ab argento
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,Ab hortis
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,Ab hospitiis
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,Ab ornamentis
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Deep cut,85,Abacus repairer
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,ABA therapist
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Accountant
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Acupuncturist
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Adoption social worker
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Adult protective services worker
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Air conditioning installer
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Airbnb cleaner
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Airport shuttle driver
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Alarm salesperson
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Rare,60,Alligator trapper
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Air conditioning technician
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Apartment maintenance worker
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Appliance repair technician
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Butler
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Cable guy
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Caregiver
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Carpenter
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Carpet cleaner
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Chimney sweep
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Schooler,30,Computer repair technician
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Babysitter
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Delivery driver
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Electrician
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Handyman
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,House cleaner
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Housekeeper
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Mail carrier
+162,2026-12-24,7,Name a job where you visit people’s homes to provide a service,7111,Plankton,10,Plumber
 161,2026-12-23,1,Name a Christmas song or carol,121903,One in a Krillion,100,A Pukeko in a Ponga Tree
 161,2026-12-23,1,Name a Christmas song or carol,121903,Deep cut,85,_dec carte de noël
 161,2026-12-23,1,Name a Christmas song or carol,121903,Deep cut,85,-sjon

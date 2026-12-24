@@ -1,5 +1,535 @@
 [
  {
+  "n": 162,
+  "date": "2026-12-24",
+  "prompts": [
+   {
+    "q": "Name a chewy candy",
+    "accepted": 10746,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Modjeska"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10242,
+      "picks": [
+       "007 Bubble Gum",
+       "1880 Turrón",
+       "1UP Chamoy Gummies",
+       "1UP Mini Sour Worms",
+       "1UP Sour Belts",
+       "1UP Sour Burst Chews",
+       "1UP Sour Gummy Challenge",
+       "1UP Sour Rush",
+       "2fer",
+       "3 Big Bears"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 466,
+      "picks": [
+       "100 Grand",
+       "3 Musketeers",
+       "Abba-Zaba",
+       "Ahlgrens bilar",
+       "Airheads Gum",
+       "Airheads Gummies",
+       "Airheads Ropes",
+       "Airheads Xtremes",
+       "Albanese",
+       "Albanese Gummi Worms"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Airheads",
+       "Black licorice",
+       "Bubble gum",
+       "Charleston Chew",
+       "Dots",
+       "Gumballs",
+       "Gumdrops",
+       "Gummies",
+       "Gushers",
+       "Haribo"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Caramel",
+       "Gummy bears",
+       "Gummy worms",
+       "Laffy Taffy",
+       "Licorice",
+       "Skittles",
+       "Sour Patch Kids",
+       "Starburst",
+       "Taffy",
+       "Tootsie Roll"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sport that ends in -ing",
+    "accepted": 4572,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Worm charming"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4062,
+      "picks": [
+       "1-meter springboard diving",
+       "1000-yard benchrest shooting",
+       "12-hour cycling",
+       "24-hour cross-country skiing",
+       "24-hour cycling",
+       "24-hour ice skating",
+       "24-hour inline skating",
+       "24-hour mountain bike racing",
+       "24-hour paddling",
+       "24-hour rowing"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 446,
+      "picks": [
+       "Abseiling",
+       "Adventure racing",
+       "Aerobatic flying",
+       "Air racing",
+       "Air rifle shooting",
+       "Airsofting",
+       "Alligator hunting",
+       "Alligator wrestling",
+       "Alpine snowboarding",
+       "ATV racing"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 55,
+      "picks": [
+       "Alpine skiing",
+       "Arm wrestling",
+       "Auto racing",
+       "Bobsledding",
+       "Bodybuilding",
+       "Breakdancing",
+       "Canoeing",
+       "Cheerleading",
+       "Climbing",
+       "Cross-country running"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Bowling",
+       "Boxing",
+       "Cycling",
+       "Running",
+       "Skating",
+       "Skiing",
+       "Swimming",
+       "Wrestling"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a room or area in a hospital",
+    "accepted": 3023,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Operating amphitheater"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2492,
+      "picks": [
+       "3D imaging lab",
+       "72-hour observation ward",
+       "Aboriginal health unit",
+       "Aboriginal liaison office",
+       "ABR room",
+       "Academic office",
+       "Accelerator control room",
+       "Access road",
+       "Accessible patient room",
+       "Accommodation office"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 481,
+      "picks": [
+       "Abortion clinic",
+       "Access ramp",
+       "Accessible parking",
+       "Accounting department",
+       "Activity room",
+       "Acute care area",
+       "Acute medical unit",
+       "Addiction medicine department",
+       "Addiction rehabilitation unit",
+       "Administration office"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 43,
+      "picks": [
+       "Admissions",
+       "Bathroom",
+       "Blood bank",
+       "Break room",
+       "Cafeteria",
+       "Cardiology department",
+       "Chapel",
+       "Coffee shop",
+       "CT scan room",
+       "Doctor's office"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Delivery room",
+       "Emergency room",
+       "Intensive care unit",
+       "Maternity ward",
+       "Operating room",
+       "Waiting room"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+    "accepted": 107083,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Leland Turbo"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 104671,
+      "picks": [
+       "'Crazy Boy' Henderson",
+       "'Dad' Newell",
+       "'Doc' Penny",
+       "'Encounter' Shankar",
+       "'Frenchy' Lescaux",
+       "'Grizzly' Joe Johnson",
+       "'Hawk' Miller",
+       "'Hood' Stacey",
+       "'Mac' McGill",
+       "'Mac' McKay"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 2316,
+      "picks": [
+       "\"Not dead yet\" old man",
+       "009",
+       "1",
+       "1900",
+       "A Famous Historian",
+       "Aaron Davis",
+       "Aayla Secura",
+       "Abbé Faria",
+       "Abel (The Bible in the Beginning...)",
+       "Abel Magwitch"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 85,
+      "picks": [
+       "Abraham Lincoln",
+       "Achilles",
+       "Adolf Hitler",
+       "Apollo Creed",
+       "Aslan",
+       "Beth March",
+       "Bill (Kill Bill: Vol. 2)",
+       "Bing Bong",
+       "Boromir",
+       "Bruce the shark"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "Albus Dumbledore",
+       "Bambi's mother",
+       "Black Widow",
+       "Darth Vader",
+       "Iron Man",
+       "Jack Dawson",
+       "Jesus Christ",
+       "Mufasa",
+       "Thanos",
+       "Uncle Ben"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something you apply with a brush",
+    "accepted": 6042,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Pollen"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5575,
+      "picks": [
+       "'Alaea",
+       "'Ele",
+       "'Uki'uki dye",
+       "1704 varnish",
+       "1K primer",
+       "2K primer",
+       "3D print coating",
+       "3D print glue",
+       "3D-print paint",
+       "3K primer"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 433,
+      "picks": [
+       "Acrylic nail powder",
+       "Acrylic nails",
+       "Acrylic sealer",
+       "Acrylic varnish",
+       "Activated charcoal",
+       "Alkyd paint",
+       "All-purpose glue",
+       "Anti-bite nail polish",
+       "Anti-rust paint",
+       "Antiseptic"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 29,
+      "picks": [
+       "Acrylic paint",
+       "Barbecue sauce",
+       "Blush",
+       "Butter",
+       "Concealer",
+       "Egg wash",
+       "Eyeliner",
+       "Eyeshadow",
+       "Face paint",
+       "Face powder"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Makeup",
+       "Nail polish",
+       "Paint",
+       "Toothpaste"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+    "accepted": 15582,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ono"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 15179,
+      "picks": [
+       "Aadhiraiyaanpattinam",
+       "Aappudaiyaar Temple",
+       "Aaron's Tomb",
+       "Aavoor Pasupateeswaram",
+       "Abadan",
+       "Abah",
+       "Aban",
+       "Abana",
+       "Abarim",
+       "Abat"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 363,
+      "picks": [
+       "Abaddon",
+       "Abraham's bosom",
+       "Abraham's Tent",
+       "Adam-ondi-Ahman",
+       "Adriatic Sea",
+       "Africa",
+       "Ai",
+       "Akeldama",
+       "Al-Aqsa Mosque",
+       "Al-Kawthar"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 30,
+      "picks": [
+       "Babylon",
+       "Canaan",
+       "Damascus",
+       "Dead Sea",
+       "Earth",
+       "Galilee",
+       "Ganges",
+       "Garden of Gethsemane",
+       "Gaza",
+       "Golgotha"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Bethlehem",
+       "Egypt",
+       "Garden of Eden",
+       "Heaven",
+       "Hell",
+       "Israel",
+       "Jerusalem",
+       "Mecca",
+       "Nazareth"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a job where you visit people’s homes to provide a service",
+    "accepted": 7111,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Knocker-upper"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 6436,
+      "picks": [
+       "11+ tutor",
+       "3D printer repair technician",
+       "A cappella singer",
+       "A sacrario",
+       "AAC specialist",
+       "Ab argento",
+       "Ab hortis",
+       "Ab hospitiis",
+       "Ab ornamentis",
+       "Abacus repairer"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 615,
+      "picks": [
+       "ABA therapist",
+       "Accountant",
+       "Acupuncturist",
+       "Adoption social worker",
+       "Adult protective services worker",
+       "Air conditioning installer",
+       "Airbnb cleaner",
+       "Airport shuttle driver",
+       "Alarm salesperson",
+       "Alligator trapper"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 51,
+      "picks": [
+       "Air conditioning technician",
+       "Apartment maintenance worker",
+       "Appliance repair technician",
+       "Butler",
+       "Cable guy",
+       "Caregiver",
+       "Carpenter",
+       "Carpet cleaner",
+       "Chimney sweep",
+       "Computer repair technician"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Babysitter",
+       "Delivery driver",
+       "Electrician",
+       "Handyman",
+       "House cleaner",
+       "Housekeeper",
+       "Mail carrier",
+       "Plumber"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 161,
   "date": "2026-12-23",
   "prompts": [
