@@ -1,5 +1,524 @@
 [
  {
+  "n": 163,
+  "date": "2026-12-25",
+  "prompts": [
+   {
+    "q": "Name a Christmas film",
+    "accepted": 7516,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Three Wishes for Cinderella"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 7181,
+      "picks": [
+       "¡Se armó el belén!",
+       "...a na Zemi pokoj ľudu",
+       "...And So This Is Christmas",
+       "'R Xmas",
+       "'Tis the Reason",
+       "'Tis the Season (2019)",
+       "'Tis the Season (2020)",
+       "'Tis the Season for Love",
+       "'Tis the Season for Setups",
+       "'Tis the Season to Be Irish"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 310,
+      "picks": [
+       "'Twas the Night",
+       "'Twas the Night Before Christmas",
+       "12 Dates of Christmas",
+       "8-Bit Christmas",
+       "A Bad Moms Christmas",
+       "A Biltmore Christmas",
+       "A Boy Called Christmas",
+       "A California Christmas",
+       "A Castle for Christmas",
+       "A Charlie Brown Christmas"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "A Christmas Carol",
+       "Bad Santa",
+       "Christmas with the Kranks",
+       "Die Hard 2",
+       "Home Alone 2: Lost in New York",
+       "Home Alone 3",
+       "Home Alone 4: Taking Back the House",
+       "It's a Wonderful Life",
+       "Jingle All the Way",
+       "Klaus"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "A Christmas Story",
+       "Die Hard",
+       "Elf",
+       "Home Alone",
+       "The Grinch",
+       "The Nightmare Before Christmas"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an app with red in its icon",
+    "accepted": 129336,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Churchill Solitaire"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 128795,
+      "picks": [
+       "!FEST club",
+       "!hej",
+       "¡A colorear!",
+       "¡Adivina el personaje! ~ Logo quiz gratis",
+       "¡Adivina la película! ~ Logo quiz gratis",
+       "¡Aquí hay tomate!",
+       "¡HOLA! Américas",
+       "¡HOLA! España",
+       "¡Ñam!",
+       "¡Qué dise loco!"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 503,
+      "picks": [
+       "2048",
+       "7 Brew",
+       "7-Eleven",
+       "8 Ball Pool",
+       "AAA Mobile",
+       "Ace Hardware",
+       "AdBlock",
+       "Adblock Plus",
+       "Adobe Creative Cloud",
+       "Adobe Express"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 33,
+      "picks": [
+       "Adobe Acrobat Reader",
+       "Apple Music",
+       "Apple News",
+       "Burger King",
+       "Calendar",
+       "Candy Crush Saga",
+       "Chick-fil-A",
+       "CNN",
+       "CVS",
+       "Domino's"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Gmail",
+       "Netflix",
+       "Pinterest",
+       "YouTube"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sea, gulf or bay",
+    "accepted": 95024,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Useless Bay"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 94816,
+      "picks": [
+       "‘Afjat Quşaybā’",
+       "‘Aiea",
+       "‘Aiea Bay",
+       "’Olomburi Bay",
+       "‘Ōnikinalu",
+       "‘Ōnikinalu Bay",
+       "'Ōutumaoro",
+       "‘Umiwai Bay",
+       "1-ya Zavod",
+       "101 Kurya"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 180,
+      "picks": [
+       "Acapulco Bay",
+       "Adventure Bay",
+       "Alaska Bay",
+       "Alexandria Bay",
+       "Anchor Bay",
+       "Andaman Sea",
+       "Apalachicola Bay",
+       "Aral Sea",
+       "Back Bay",
+       "Baffin Bay"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 22,
+      "picks": [
+       "Adriatic Sea",
+       "Aegean Sea",
+       "Arabian Sea",
+       "Baltic Sea",
+       "Bay of Bengal",
+       "Bay of Pigs",
+       "Bering Sea",
+       "Black Sea",
+       "Caribbean Sea",
+       "Caspian Sea"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Dead Sea",
+       "Gulf of Mexico",
+       "Mediterranean Sea",
+       "Red Sea",
+       "San Francisco Bay"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+    "accepted": 12847,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Smoking bishop"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 11798,
+      "picks": [
+       "'Mbriachidde",
+       "'Mbuttitelle",
+       "'Mpanatigghi",
+       "'Nduja",
+       "'Nfasciateddu",
+       "'Nfigghiulata",
+       "'Ntrem di vicch",
+       "'O ruospo",
+       "'O spass",
+       "'Opae"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 976,
+      "picks": [
+       "Adobo",
+       "Advent calendar chocolate",
+       "Advocaat",
+       "Æbleskiver",
+       "After Eight",
+       "Alcohol",
+       "Ale",
+       "Almond macaroons",
+       "Almond Roca",
+       "Almonds"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 64,
+      "picks": [
+       "Apple cider",
+       "Apple pie",
+       "Beef",
+       "Beer",
+       "Brussels sprouts",
+       "Cake",
+       "Carrots",
+       "Chestnuts",
+       "Chinese food",
+       "Chocolate"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Candy cane",
+       "Christmas cookies",
+       "Eggnog",
+       "Fruitcake",
+       "Gingerbread",
+       "Ham",
+       "Hot chocolate",
+       "Turkey"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of place you pay to temporarily stay overnight",
+    "accepted": 2279,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Penny hang"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2075,
+      "picks": [
+       "3D-printed house",
+       "4-H camp",
+       "4x4 with a rooftop tent",
+       "55+ RV park",
+       "Academy hotel",
+       "Acantonamento",
+       "Accessible holiday centre",
+       "Accommodation house",
+       "Accommodation ship",
+       "Adirondack great camp"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 181,
+      "picks": [
+       "A-frame cabin",
+       "Academic camp",
+       "Adults-only hotel",
+       "Adventure camp",
+       "Airplane hotel",
+       "Airport hotel",
+       "Airport sleep pod",
+       "All-inclusive resort",
+       "Art camp",
+       "Art retreat"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Airplane",
+       "Bus",
+       "Cruise ship",
+       "Glamping site",
+       "Guest house",
+       "Hospital",
+       "Inn",
+       "Lodge",
+       "RV park",
+       "Ski resort"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Bed and breakfast",
+       "Cabin",
+       "Campground",
+       "Hostel",
+       "Hotel",
+       "Motel",
+       "Resort",
+       "Vacation rental"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something people get removed by a doctor or dentist (no external objects)",
+    "accepted": 11983,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Cervical rib"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 11562,
+      "picks": [
+       "2,8-dihydroxyadenine stone",
+       "A1 pulley",
+       "A2 pulley",
+       "A4 pulley",
+       "A5 pulley",
+       "Abdominal abscess",
+       "Abdominal aorta",
+       "Abdominal aortic plexus",
+       "Abdominal cocoon",
+       "Abdominal cyst"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 370,
+      "picks": [
+       "Abdominal aortic aneurysm",
+       "Abdominal tumor",
+       "ACL",
+       "Acne cyst",
+       "Acne scar",
+       "Actinic keratosis",
+       "Adam's apple",
+       "Adenoids",
+       "Adult tooth",
+       "Age spot"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 43,
+      "picks": [
+       "Abscess",
+       "Arm",
+       "Baby tooth",
+       "Body hair",
+       "Bone",
+       "Breast",
+       "Cavity",
+       "Colon",
+       "Cyst",
+       "Ear"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Appendix",
+       "Gallbladder",
+       "Mole",
+       "Tonsils",
+       "Tooth",
+       "Tumor",
+       "Wisdom tooth"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country whose name contains at least 2 letters from the word “snow”.",
+    "accepted": 87,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Dominica"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 18,
+      "picks": [
+       "Comoros",
+       "Equatorial Guinea",
+       "Eswatini",
+       "Guinea-Bissau",
+       "Kyrgyzstan",
+       "Lesotho",
+       "Marshall Islands",
+       "Micronesia",
+       "Montenegro",
+       "Naoero"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 49,
+      "picks": [
+       "Afghanistan",
+       "Andorra",
+       "Angola",
+       "Bangladesh",
+       "Barbados",
+       "Bosnia and Herzegovina",
+       "Botswana",
+       "Burkina Faso",
+       "Cameroon",
+       "Costa Rica"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Indonesia",
+       "Netherlands",
+       "New Zealand",
+       "Pakistan",
+       "Poland",
+       "Scotland",
+       "Singapore",
+       "Somalia",
+       "South Africa",
+       "Taiwan"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "North Korea",
+       "Norway",
+       "South Korea",
+       "Spain",
+       "Sweden",
+       "Switzerland"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 162,
   "date": "2026-12-24",
   "prompts": [
