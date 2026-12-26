@@ -1,5 +1,532 @@
 [
  {
+  "n": 164,
+  "date": "2026-12-26",
+  "prompts": [
+   {
+    "q": "Name a makeup or haircare brand",
+    "accepted": 80154,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Tho-Radia"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 79476,
+      "picks": [
+       ".fav",
+       "'ala Lehua",
+       "'Ard As Nails",
+       "'N RAGE",
+       "@cosme nippon",
+       "@cosme STORE",
+       "/liv/ Nature",
+       "& CLASS",
+       "& Fácil",
+       "& Other Stories"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 625,
+      "picks": [
+       "&honey",
+       "100% Pure",
+       "3CE",
+       "About-Face",
+       "Acure",
+       "Adidas",
+       "Adore",
+       "Aesop",
+       "Africa's Best",
+       "African Pride"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 46,
+      "picks": [
+       "Anastasia Beverly Hills",
+       "Aussie",
+       "Aveeno",
+       "Avon",
+       "Axe",
+       "Benefit Cosmetics",
+       "Bobbi Brown",
+       "CeraVe",
+       "Chanel",
+       "Charlotte Tilbury"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Dove",
+       "e.l.f.",
+       "Head & Shoulders",
+       "L'Oréal",
+       "Maybelline",
+       "Sephora"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that has an electric version and a non-electric version",
+    "accepted": 13446,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Clavichord"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 12484,
+      "picks": [
+       "\"Relative\" Space",
+       "1 vs. 100",
+       "10 Days in the USA",
+       "101: The Match",
+       "1099 form",
+       "12 Chip Trick",
+       "13 Clues",
+       "13 Leaves",
+       "15 Days",
+       "15 Jours en France"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 908,
+      "picks": [
+       "3D glasses",
+       "Abacus",
+       "Accordion",
+       "Action figure",
+       "Address",
+       "Air compressor",
+       "Air conditioner",
+       "Air duster",
+       "Air freshener",
+       "Air fryer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 46,
+      "picks": [
+       "Bass",
+       "Beard trimmer",
+       "Blanket",
+       "Boat",
+       "Book",
+       "Bus",
+       "Can opener",
+       "Chainsaw",
+       "Chair",
+       "Cigarette"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Bicycle",
+       "Car",
+       "Guitar",
+       "Razor",
+       "Scooter",
+       "Stove",
+       "Toothbrush"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+    "accepted": 22955,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Peppa Pig"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 21745,
+      "picks": [
+       "-M- (Matthieu Chedid)",
+       "-Prey",
+       "!Nxght (“Dia De Fiesta”)",
+       ".diedlonely",
+       ".Feast",
+       "[Alexandros]",
+       "@atutowy",
+       "&ME",
+       "&TEAM",
+       "#TocoParaVos"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1110,
+      "picks": [
+       "10cc",
+       "21 Savage",
+       "2CELLOS",
+       "2NE1",
+       "2PM",
+       "5 Seconds of Summer",
+       "A Flock of Seagulls",
+       "a-ha",
+       "A.R. Rahman",
+       "A2O LITE"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 87,
+      "picks": [
+       "ABBA",
+       "AC/DC",
+       "Alanis Morissette",
+       "Amy Winehouse",
+       "Andrea Bocelli",
+       "Arctic Monkeys",
+       "Avicii",
+       "Avril Lavigne",
+       "Bee Gees",
+       "Black Sabbath"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 12,
+      "picks": [
+       "Adele",
+       "Bad Bunny",
+       "BTS",
+       "Coldplay",
+       "Drake",
+       "Ed Sheeran",
+       "Harry Styles",
+       "Justin Bieber",
+       "Rihanna",
+       "Shakira"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a wild animal that lives in cities",
+    "accepted": 62011,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "London Underground mosquito"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 61486,
+      "picks": [
+       "12-spot ladybird",
+       "12-spot strider",
+       "12-spotted diving beetle",
+       "16-spot Ladybird",
+       "18-spot Ladybird",
+       "20-spotted Ladybird Beetle",
+       "22-spot ladybird beetle",
+       "32-spotted katydid",
+       "5-spotted Lady Beetle",
+       "9-Spotted Leaf Beetle"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 479,
+      "picks": [
+       "Aardvark",
+       "African elephant",
+       "African penguin",
+       "African wild dog",
+       "African wildcat",
+       "Albatross",
+       "Alligator",
+       "American bison",
+       "American cockroach",
+       "American crow"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 41,
+      "picks": [
+       "Ant",
+       "Bat",
+       "Bear",
+       "Bee",
+       "Bird",
+       "Bobcat",
+       "Brown rat",
+       "Canada goose",
+       "Chipmunk",
+       "Cockroach"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Pigeon",
+       "Raccoon",
+       "Rat",
+       "Squirrel"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+    "accepted": 39641,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "My Friend Cayla"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 38538,
+      "picks": [
+       ".22 rifle",
+       ".30-caliber rifle",
+       ".357 Magnum revolver",
+       ".357 SIG pistol",
+       ".38 Super",
+       ".40 S&W pistol",
+       ".45 pistol",
+       ".500 S&W Magnum",
+       "'Nuff Sed'",
+       "\"Left-Wing\" Communism: An Infantile Disorder"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1032,
+      "picks": [
+       ".50 caliber rifle",
+       "1984",
+       "3D-printed guns",
+       "4chan",
+       "9mm pistols",
+       "A Clockwork Orange",
+       "Abaya at school",
+       "Abortion clinic protests",
+       "Abortion pill",
+       "Absinthe with thujone"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 61,
+      "picks": [
+       "Adultery",
+       "Assault rifles",
+       "Assisted suicide",
+       "Beef",
+       "Being transgender",
+       "Birth control",
+       "Blasphemy",
+       "Brothels",
+       "Burqa",
+       "Chewing gum"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Abortion",
+       "Alcohol",
+       "Cannabis",
+       "Drugs",
+       "Gambling",
+       "Guns",
+       "Homosexuality",
+       "Prostitution",
+       "Same-sex marriage"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a video game franchise with at least three games",
+    "accepted": 16303,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Boku no Natsuyasumi"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 15339,
+      "picks": [
+       "!4RC4N01D!",
+       "!gnition",
+       "¡Mucha Lucha!",
+       ".hack//G.U.",
+       "'m Up",
+       "\"Paper\" Dolls",
+       "[Visible]",
+       "+ONE by Ikemen Series",
+       "0-ji no Kane to Cinderella",
+       "00777"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 866,
+      "picks": [
+       ".hack",
+       "19XX",
+       "A Plague Tale",
+       "Ace Attorney",
+       "Ace Combat",
+       "Advance Wars",
+       "AdventureQuest",
+       "AEW",
+       "After Burner",
+       "Age of Empires"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 83,
+      "picks": [
+       "Angry Birds",
+       "Animal Crossing",
+       "Assassin's Creed",
+       "Baldur's Gate",
+       "Batman",
+       "Battlefield",
+       "Call of Duty: Black Ops",
+       "Civilization",
+       "Cooking Mama",
+       "Counter-Strike"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 14,
+      "picks": [
+       "Call of Duty",
+       "FIFA",
+       "Grand Theft Auto",
+       "Halo",
+       "Madden NFL",
+       "Mario",
+       "Mario Bros.",
+       "Mario Kart",
+       "NBA 2K",
+       "Pokémon"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+    "accepted": 60382,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Watermeal"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 59825,
+      "picks": [
+       "'Za Gnazzidda almond",
+       "100% Bran",
+       "100% Natural Granola Low Fat with Raisins",
+       "100% Natural Granola Oats & Honey",
+       "100% Natural Granola Oats, Honey & Raisins",
+       "1008 rice",
+       "101-13 almond",
+       "101-9 almond",
+       "1010 rice",
+       "1013 sunflower seed"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 497,
+      "picks": [
+       "Acai berry",
+       "Acorn",
+       "Adzuki bean",
+       "Allspice berry",
+       "Almond M&M's",
+       "Alpha-Bits",
+       "Alphabet pasta",
+       "Altoids",
+       "Amaranth",
+       "Anise seed"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 53,
+      "picks": [
+       "Almond",
+       "Bean",
+       "Berry",
+       "Black bean",
+       "Boba",
+       "Breath mint",
+       "Caper",
+       "Cashew",
+       "Caviar",
+       "Cereal"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Blueberry",
+       "Corn kernel",
+       "Pea",
+       "Peanut",
+       "Raisin",
+       "Rice"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 163,
   "date": "2026-12-25",
   "prompts": [
