@@ -1,5 +1,525 @@
 [
  {
+  "n": 165,
+  "date": "2026-12-27",
+  "prompts": [
+   {
+    "q": "Name something that is flat and round",
+    "accepted": 49952,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Voyager Golden Record"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 49369,
+      "picks": [
+       "-1/-1 counter",
+       "¡Scouting... Vale la Pena! medal",
+       "'Mbriulata",
+       "'Nzuddi",
+       "'Nzullini",
+       "'Oumuamua",
+       "'s-Hertogenbosch Medal 1814",
+       "+2/+2 counter",
+       "$100 coin",
+       "1 agora coin"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 538,
+      "picks": [
+       "1p coin",
+       "2 euro coin",
+       "Accretion disk",
+       "Acetaminophen tablet",
+       "Air hockey puck",
+       "AirTag",
+       "Aloo paratha",
+       "Ancient coin",
+       "Antacid tablet",
+       "Anti-tank mine"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 37,
+      "picks": [
+       "Bottle cap",
+       "Button",
+       "Checker piece",
+       "Clock",
+       "Coaster",
+       "Cookie",
+       "Cracker",
+       "Crepe",
+       "Dime",
+       "Dinner plate"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "CD",
+       "Coin",
+       "Frisbee",
+       "Pancake",
+       "Penny",
+       "Pizza",
+       "Plate"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sign or symptom of pregnancy",
+    "accepted": 996,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Red palms"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 800,
+      "picks": [
+       "Absorbing more calcium",
+       "Absorbing more nutrients",
+       "Acidic saliva",
+       "Acting out dreams",
+       "Activated protein C resistance",
+       "ADAM12 in the blood",
+       "Ahlfeld's sign",
+       "Alpha-fetoprotein in the blood",
+       "Amino acids in urine",
+       "Amniotic fluid on ultrasound"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 161,
+      "picks": [
+       "Abdominal separation",
+       "Acne",
+       "Amniotic sac on ultrasound",
+       "Ankle pain",
+       "Anxiety",
+       "Appetite changes",
+       "Baby dropping",
+       "Baby hiccups",
+       "Baby on an ultrasound",
+       "Baby turning head-down"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 27,
+      "picks": [
+       "Baby kicking",
+       "Back pain",
+       "Bigger breasts",
+       "Bloating",
+       "Contractions",
+       "Cramps",
+       "Crying",
+       "Dizziness",
+       "Fatigue",
+       "Food aversions"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Baby bump",
+       "Cravings",
+       "Missed period",
+       "Mood swings",
+       "Morning sickness",
+       "Vomiting",
+       "Weight gain"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a word for a piece of something (like “slice”, single words only)",
+    "accepted": 6600,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Cabbage"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 6335,
+      "picks": [
+       "Abaciscus",
+       "Abaculus",
+       "Abdomere",
+       "Abertait",
+       "Ablach",
+       "Ablution",
+       "Abrasion",
+       "Abrasive",
+       "Absit",
+       "Abuttal"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 238,
+      "picks": [
+       "Act",
+       "Allocation",
+       "Allotment",
+       "Arc",
+       "Area",
+       "Aspect",
+       "Atom",
+       "Bar",
+       "Billionth",
+       "Blob"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 22,
+      "picks": [
+       "Bite",
+       "Chip",
+       "Chunk",
+       "Crumb",
+       "Fraction",
+       "Fragment",
+       "Half",
+       "Hunk",
+       "Morsel",
+       "Portion"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Bit",
+       "Cut",
+       "Part",
+       "Slice"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+    "accepted": 1371,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hide someone from your memories"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1105,
+      "picks": [
+       "About this account",
+       "Accept a battle",
+       "Accept a co-host invite for an event",
+       "Accept a collab",
+       "Accept a live invite",
+       "Accept a moderator invite",
+       "Accept a recommendation",
+       "Accept a relationship request",
+       "Accept a request to join a live",
+       "Accept a stay request"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 232,
+      "picks": [
+       "Accept a message request",
+       "Accept a request",
+       "Accept an invite",
+       "Add a community note",
+       "Add a note",
+       "Add as your partner",
+       "Add flair",
+       "Add the product to your cart",
+       "Add the song to a music app",
+       "Add to a collection"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Add friend",
+       "Copy link",
+       "Delete",
+       "Dislike",
+       "Download",
+       "Downvote",
+       "Forward",
+       "Hide",
+       "Mention",
+       "Mute"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Block",
+       "Comment",
+       "Follow",
+       "Like",
+       "Message",
+       "Repost",
+       "Share",
+       "Unfollow"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a non-human character from a Disney animation or Pixar movie",
+    "accepted": 6056,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ben Ali Gator"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5495,
+      "picks": [
+       "'50s Piston Cup Announcer",
+       "077",
+       "1-Imp",
+       "1011001",
+       "10x",
+       "113-Elder-331",
+       "2-Late",
+       "202",
+       "229",
+       "247"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 491,
+      "picks": [
+       "22",
+       "627",
+       "Abby Mallard",
+       "Abominable Snowman",
+       "Akela",
+       "Aladar",
+       "Alberto Scorfano",
+       "Alpha",
+       "Am",
+       "Anchor"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 58,
+      "picks": [
+       "Abu",
+       "Anger",
+       "Anxiety",
+       "Ariel",
+       "Baloo",
+       "Baymax",
+       "Beast",
+       "Bo Peep",
+       "Bolt",
+       "Chip"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Bambi",
+       "Buzz Lightyear",
+       "Dory",
+       "Lightning McQueen",
+       "Mickey Mouse",
+       "Mike Wazowski",
+       "Nemo",
+       "Olaf",
+       "Simba",
+       "Stitch"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an expense that comes with owning or driving a car",
+    "accepted": 14455,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Splashing pedestrians ticket"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 13728,
+      "picks": [
+       "100 km/h trailer sticker",
+       "100,000-mile service",
+       "10mm socket",
+       "12-volt coffee maker",
+       "12-volt conversion",
+       "12-volt extension cord",
+       "12V accessory installation",
+       "12V fridge",
+       "16-volt battery",
+       "1st and 2nd gear select spring"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 676,
+      "picks": [
+       "12-month inspection",
+       "A/C compressor",
+       "AC service",
+       "Accessories",
+       "Accessories package",
+       "Accessory installation",
+       "Accident assessor",
+       "Accident forgiveness",
+       "Accident lawyer",
+       "Accident towing"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 43,
+      "picks": [
+       "Accident repair",
+       "Air freshener",
+       "Battery",
+       "Brake pads",
+       "Brakes",
+       "Car lease",
+       "Car purchase",
+       "Car registration",
+       "Car service",
+       "Car wash"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Car insurance",
+       "Car payment",
+       "Gas",
+       "Maintenance",
+       "Oil change",
+       "Parking",
+       "Repairs"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country with no repeated letters in its name",
+    "accepted": 57,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Uzbekistan"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 7,
+      "picks": [
+       "Estonia",
+       "Honduras",
+       "Maldives",
+       "Singapore",
+       "Slovenia",
+       "Suriname",
+       "Switzerland"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 30,
+      "picks": [
+       "Belarus",
+       "Belgium",
+       "Bhutan",
+       "Bosnia",
+       "Brunei",
+       "Cyprus",
+       "Denmark",
+       "Ecuador",
+       "Gabon",
+       "Germany"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Brazil",
+       "Chile",
+       "Cuba",
+       "Egypt",
+       "France",
+       "Iran",
+       "Iraq",
+       "Kenya",
+       "Laos",
+       "Mexico"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Chad",
+       "China",
+       "Italy",
+       "Peru",
+       "Spain"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 164,
   "date": "2026-12-26",
   "prompts": [
