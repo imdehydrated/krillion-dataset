@@ -1,5 +1,515 @@
 [
  {
+  "n": 166,
+  "date": "2026-12-28",
+  "prompts": [
+   {
+    "q": "Name a country where bears live in the wild",
+    "accepted": 73,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Bhutan"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 18,
+      "picks": [
+       "Andorra",
+       "Armenia",
+       "Azerbaijan",
+       "Bangladesh",
+       "Brunei",
+       "Iran",
+       "Iraq",
+       "Kosovo",
+       "Kyrgyzstan",
+       "Lebanon"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 43,
+      "picks": [
+       "Afghanistan",
+       "Albania",
+       "Argentina",
+       "Austria",
+       "Belarus",
+       "Bolivia",
+       "Bosnia and Herzegovina",
+       "Bulgaria",
+       "Cambodia",
+       "Colombia"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 8,
+      "picks": [
+       "China",
+       "Denmark",
+       "Finland",
+       "India",
+       "Japan",
+       "Mexico",
+       "Norway",
+       "Sweden"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Canada",
+       "Russia",
+       "United States"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something with physical numbered buttons",
+    "accepted": 3691,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Apollo Guidance Computer"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3339,
+      "picks": [
+       "2-in-1 laptop",
+       "2-XL robot",
+       "3D mouse",
+       "8-track player",
+       "911 telephony keypad",
+       "911-only phone",
+       "A-scan biometer",
+       "AAC device",
+       "ABC keyboard",
+       "Abort guidance system"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 319,
+      "picks": [
+       "Adding machine",
+       "Air conditioner remote",
+       "Air fryer",
+       "Air purifier",
+       "Airplane",
+       "Alarm clock",
+       "Alarm keypad",
+       "Amplifier",
+       "Answering machine",
+       "Arcade machine"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Alarm system",
+       "ATM",
+       "Car radio",
+       "Cash register",
+       "Cell phone",
+       "Computer",
+       "Credit card reader",
+       "Door lock",
+       "Fax machine",
+       "Flip phone"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Calculator",
+       "Elevator",
+       "Keyboard",
+       "Microwave",
+       "Phone",
+       "Remote control",
+       "TV remote"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+    "accepted": 32435,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Rams"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 30808,
+      "picks": [
+       "¡A todo tren! Destino Asturias",
+       "¡Asu Mare!",
+       "¡Que viva México!",
+       "...And God Created Woman",
+       "...And Hope to Die",
+       "...Aur Pyaar Ho Gaya",
+       "...ing",
+       "...Yahaan",
+       "'71",
+       "'83"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1574,
+      "picks": [
+       "¡Three Amigos!",
+       "10,000 BC",
+       "101 Dalmatians (1996)",
+       "101 Dalmatians 2: Patch's London Adventure",
+       "102 Dalmatians",
+       "12th Fail",
+       "13 Hours",
+       "14 Peaks: Nothing Is Impossible",
+       "1492: Conquest of Paradise",
+       "1917"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 50,
+      "picks": [
+       "Amélie",
+       "Anastasia",
+       "Australia",
+       "Black Panther",
+       "Call Me by Your Name",
+       "Casablanca",
+       "Coco",
+       "Cool Runnings",
+       "Crazy Rich Asians",
+       "Crocodile Dundee"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Harry Potter and the Sorcerer's Stone",
+       "Parasite"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a job that only exists because of computers or the internet",
+    "accepted": 7970,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Web surfer"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 7312,
+      "picks": [
+       "2D digital animator",
+       "2D FX artist",
+       "2D game animator",
+       "2D rigger",
+       "360 photo booth operator",
+       "360 video stitcher",
+       "3C designer",
+       "3D art director",
+       "3D billboard artist",
+       "3D car designer"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 628,
+      "picks": [
+       "3D animator",
+       "3D artist",
+       "3D modeler",
+       "3D printing technician",
+       "3D visualization artist",
+       "A/B tester",
+       "Additive manufacturing engineer",
+       "Affiliate marketer",
+       "AI agency owner",
+       "AI alignment researcher"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 20,
+      "picks": [
+       "AI engineer",
+       "App developer",
+       "Computer engineer",
+       "Computer scientist",
+       "Computer technician",
+       "Crypto trader",
+       "Cybersecurity analyst",
+       "Data analyst",
+       "Data scientist",
+       "Digital marketer"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Content creator",
+       "Influencer",
+       "IT support",
+       "Programmer",
+       "Software developer",
+       "Software engineer",
+       "Streamer",
+       "Web developer",
+       "YouTuber"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a desert or mountain range",
+    "accepted": 63414,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Musicians Seamounts"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 63083,
+      "picks": [
+       "'Abdullah Ghar",
+       "‘Ablis Baḏa",
+       "‘Ablisa",
+       "‘Ado Rasou",
+       "‘Ado‘ale",
+       "'Ain Ben Slimane",
+       "'Alam Kuh",
+       "'Ali Mughul",
+       "'Ali Reg",
+       "‘Alloumẖârale"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 314,
+      "picks": [
+       "Absaroka Range",
+       "Accursed Mountains",
+       "Adirondacks",
+       "Agafay Desert",
+       "Air Mountains",
+       "Alaska Range",
+       "Alborz",
+       "Aleutian Range",
+       "Algerian Desert",
+       "Algodones Dunes"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 11,
+      "picks": [
+       "Antarctic Desert",
+       "Appalachians",
+       "Arctic Desert",
+       "Death Valley",
+       "Dolomites",
+       "Gobi",
+       "Great Smoky Mountains",
+       "Mojave",
+       "Sierra Nevada",
+       "Swiss Alps"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Alps",
+       "Andes",
+       "Himalayas",
+       "Rocky Mountains",
+       "Sahara"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+    "accepted": 2693,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Agatha Lee Monn"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2464,
+      "picks": [
+       "-Prey",
+       "$werve",
+       "008RACCA",
+       "1900Rugrat",
+       "1MILL",
+       "1PLIKÉ140",
+       "1ST",
+       "22simba",
+       "267",
+       "2KBABY"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 217,
+      "picks": [
+       "1nonly",
+       "24kGoldn",
+       "2hollis",
+       "4batz",
+       "6arelyhuman",
+       "Aaron May",
+       "ADÉLA",
+       "Ado",
+       "Alex Warren",
+       "Alyssa Grace"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Addison Rae",
+       "Benson Boone",
+       "Ice Spice",
+       "PinkPantheress",
+       "sombr",
+       "Tate McRae",
+       "The Kid LAROI",
+       "Tyla",
+       "Yeat"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Billie Eilish",
+       "Olivia Rodrigo"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something designed to be mounted on a wall or ceiling",
+    "accepted": 11437,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Singing fish"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 10549,
+      "picks": [
+       "110 block",
+       "12 volt socket",
+       "3D butterfly stickers",
+       "3D stadium wall art",
+       "3D wall night light",
+       "405 nm disinfection light",
+       "5G home internet gateway",
+       "66 block",
+       "8-track rack",
+       "99 names of Allah wall art"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 835,
+      "picks": [
+       "Access panel",
+       "Accessibility sign",
+       "Acoustic panel",
+       "Advent calendar",
+       "Aerial silks",
+       "Aerial yoga hammock",
+       "African mask",
+       "Air diffuser",
+       "Air duct",
+       "Air freshener"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 41,
+      "picks": [
+       "Air conditioner",
+       "Blinds",
+       "Bookshelf",
+       "Bulletin board",
+       "Cabinet",
+       "Calendar",
+       "Carbon monoxide detector",
+       "Coat hook",
+       "Coat rack",
+       "Curtain rod"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Ceiling fan",
+       "Ceiling light",
+       "Chandelier",
+       "Clock",
+       "Fan",
+       "Light",
+       "Mirror",
+       "Painting",
+       "Poster",
+       "Smoke detector"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 165,
   "date": "2026-12-27",
   "prompts": [

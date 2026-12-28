@@ -1,4 +1,256 @@
 dive_number,date,prompt_number,prompt,accepted_answers,tier,points,answer
+166,2026-12-28,1,Name a country where bears live in the wild,73,One in a Krillion,100,Bhutan
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Andorra
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Armenia
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Azerbaijan
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Bangladesh
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Brunei
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Iran
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Iraq
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Kosovo
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Kyrgyzstan
+166,2026-12-28,1,Name a country where bears live in the wild,73,Deep cut,85,Lebanon
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Afghanistan
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Albania
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Argentina
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Austria
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Belarus
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Bolivia
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Bosnia and Herzegovina
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Bulgaria
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Cambodia
+166,2026-12-28,1,Name a country where bears live in the wild,73,Rare,60,Colombia
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,China
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,Denmark
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,Finland
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,India
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,Japan
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,Mexico
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,Norway
+166,2026-12-28,1,Name a country where bears live in the wild,73,Schooler,30,Sweden
+166,2026-12-28,1,Name a country where bears live in the wild,73,Plankton,10,Canada
+166,2026-12-28,1,Name a country where bears live in the wild,73,Plankton,10,Russia
+166,2026-12-28,1,Name a country where bears live in the wild,73,Plankton,10,United States
+166,2026-12-28,2,Name something with physical numbered buttons,3691,One in a Krillion,100,Apollo Guidance Computer
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,2-in-1 laptop
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,2-XL robot
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,3D mouse
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,8-track player
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,911 telephony keypad
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,911-only phone
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,A-scan biometer
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,AAC device
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,ABC keyboard
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Deep cut,85,Abort guidance system
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Adding machine
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Air conditioner remote
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Air fryer
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Air purifier
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Airplane
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Alarm clock
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Alarm keypad
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Amplifier
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Answering machine
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Rare,60,Arcade machine
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Alarm system
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,ATM
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Car radio
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Cash register
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Cell phone
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Computer
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Credit card reader
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Door lock
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Fax machine
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Schooler,30,Flip phone
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,Calculator
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,Elevator
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,Keyboard
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,Microwave
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,Phone
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,Remote control
+166,2026-12-28,2,Name something with physical numbered buttons,3691,Plankton,10,TV remote
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,One in a Krillion,100,Rams
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,¡A todo tren! Destino Asturias
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,¡Asu Mare!
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,¡Que viva México!
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,...And God Created Woman
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,...And Hope to Die
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,...Aur Pyaar Ho Gaya
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,...ing
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,...Yahaan
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,'71
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Deep cut,85,'83
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,¡Three Amigos!
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,"10,000 BC"
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,101 Dalmatians (1996)
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,101 Dalmatians 2: Patch's London Adventure
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,102 Dalmatians
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,12th Fail
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,13 Hours
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,14 Peaks: Nothing Is Impossible
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,1492: Conquest of Paradise
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Rare,60,1917
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Amélie
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Anastasia
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Australia
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Black Panther
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Call Me by Your Name
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Casablanca
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Coco
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Cool Runnings
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Crazy Rich Asians
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Schooler,30,Crocodile Dundee
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Plankton,10,Harry Potter and the Sorcerer's Stone
+166,2026-12-28,3,"Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",32435,Plankton,10,Parasite
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,One in a Krillion,100,Web surfer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,2D digital animator
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,2D FX artist
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,2D game animator
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,2D rigger
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,360 photo booth operator
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,360 video stitcher
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,3C designer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,3D art director
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,3D billboard artist
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Deep cut,85,3D car designer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,3D animator
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,3D artist
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,3D modeler
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,3D printing technician
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,3D visualization artist
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,A/B tester
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,Additive manufacturing engineer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,Affiliate marketer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,AI agency owner
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Rare,60,AI alignment researcher
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,AI engineer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,App developer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Computer engineer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Computer scientist
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Computer technician
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Crypto trader
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Cybersecurity analyst
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Data analyst
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Data scientist
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Schooler,30,Digital marketer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Content creator
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Influencer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,IT support
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Programmer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Software developer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Software engineer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Streamer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,Web developer
+166,2026-12-28,4,Name a job that only exists because of computers or the internet,7970,Plankton,10,YouTuber
+166,2026-12-28,5,Name a desert or mountain range,63414,One in a Krillion,100,Musicians Seamounts
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,'Abdullah Ghar
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,‘Ablis Baḏa
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,‘Ablisa
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,‘Ado Rasou
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,‘Ado‘ale
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,'Ain Ben Slimane
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,'Alam Kuh
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,'Ali Mughul
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,'Ali Reg
+166,2026-12-28,5,Name a desert or mountain range,63414,Deep cut,85,‘Alloumẖârale
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Absaroka Range
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Accursed Mountains
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Adirondacks
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Agafay Desert
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Air Mountains
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Alaska Range
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Alborz
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Aleutian Range
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Algerian Desert
+166,2026-12-28,5,Name a desert or mountain range,63414,Rare,60,Algodones Dunes
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Antarctic Desert
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Appalachians
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Arctic Desert
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Death Valley
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Dolomites
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Gobi
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Great Smoky Mountains
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Mojave
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Sierra Nevada
+166,2026-12-28,5,Name a desert or mountain range,63414,Schooler,30,Swiss Alps
+166,2026-12-28,5,Name a desert or mountain range,63414,Plankton,10,Alps
+166,2026-12-28,5,Name a desert or mountain range,63414,Plankton,10,Andes
+166,2026-12-28,5,Name a desert or mountain range,63414,Plankton,10,Himalayas
+166,2026-12-28,5,Name a desert or mountain range,63414,Plankton,10,Rocky Mountains
+166,2026-12-28,5,Name a desert or mountain range,63414,Plankton,10,Sahara
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,One in a Krillion,100,Agatha Lee Monn
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,-Prey
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,$werve
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,008RACCA
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,1900Rugrat
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,1MILL
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,1PLIKÉ140
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,1ST
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,22simba
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,267
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Deep cut,85,2KBABY
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,1nonly
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,24kGoldn
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,2hollis
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,4batz
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,6arelyhuman
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,Aaron May
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,ADÉLA
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,Ado
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,Alex Warren
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Rare,60,Alyssa Grace
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,Addison Rae
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,Benson Boone
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,Ice Spice
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,PinkPantheress
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,sombr
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,Tate McRae
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,The Kid LAROI
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,Tyla
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Schooler,30,Yeat
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Plankton,10,Billie Eilish
+166,2026-12-28,6,Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify,2693,Plankton,10,Olivia Rodrigo
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,One in a Krillion,100,Singing fish
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,110 block
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,12 volt socket
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,3D butterfly stickers
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,3D stadium wall art
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,3D wall night light
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,405 nm disinfection light
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,5G home internet gateway
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,66 block
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,8-track rack
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Deep cut,85,99 names of Allah wall art
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Access panel
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Accessibility sign
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Acoustic panel
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Advent calendar
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Aerial silks
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Aerial yoga hammock
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,African mask
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Air diffuser
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Air duct
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Rare,60,Air freshener
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Air conditioner
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Blinds
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Bookshelf
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Bulletin board
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Cabinet
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Calendar
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Carbon monoxide detector
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Coat hook
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Coat rack
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Schooler,30,Curtain rod
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Ceiling fan
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Ceiling light
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Chandelier
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Clock
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Fan
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Light
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Mirror
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Painting
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Poster
+166,2026-12-28,7,Name something designed to be mounted on a wall or ceiling,11437,Plankton,10,Smoke detector
 165,2026-12-27,1,Name something that is flat and round,49952,One in a Krillion,100,Voyager Golden Record
 165,2026-12-27,1,Name something that is flat and round,49952,Deep cut,85,-1/-1 counter
 165,2026-12-27,1,Name something that is flat and round,49952,Deep cut,85,¡Scouting... Vale la Pena! medal
