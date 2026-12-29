@@ -1,5 +1,513 @@
 [
  {
+  "n": 167,
+  "date": "2026-12-29",
+  "prompts": [
+   {
+    "q": "Name something that gives off light without electricity",
+    "accepted": 48411,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Adhesive tape"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 48069,
+      "picks": [
+       "'Ao 'o 'Uvea",
+       "‘Arquwat ad-dalw al-‘ulya",
+       "‘Isābat al-rāmī",
+       "'Ndocce",
+       "1 Aquarii",
+       "1 Bootis",
+       "1 Camelopardalis",
+       "1 Cancri",
+       "1 Canis Minorids",
+       "1 Canis Minoris"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 322,
+      "picks": [
+       "Aarti",
+       "Advent candle",
+       "Alcohol burner",
+       "Alcohol flame",
+       "Alpha Centauri",
+       "Altar candle",
+       "Andromeda Galaxy",
+       "Arson fire",
+       "Aurora",
+       "Barbecue pit"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Anglerfish",
+       "Bioluminescence",
+       "Bonfire",
+       "Campfire",
+       "Fireplace",
+       "Fireworks",
+       "Gas stove",
+       "Glow stick",
+       "Lamp",
+       "Lantern"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Candle",
+       "Fire",
+       "Firefly",
+       "Star",
+       "The Sun"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an international brand based in Europe",
+    "accepted": 217348,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Caran d'Ache"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 216045,
+      "picks": [
+       "-OUS",
+       ":em engineering methods",
+       "!FEST",
+       "!K7 Music",
+       "¡Hola!",
+       "…,staat",
+       ".MGX by Materialise",
+       ".theprodukkt",
+       "'L Lac",
+       "'n Toeback"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1219,
+      "picks": [
+       "& Other Stories",
+       "A. Lange & Söhne",
+       "A.P.C.",
+       "Aardman",
+       "AB InBev",
+       "Abarth",
+       "ABB",
+       "Ableton",
+       "ABN AMRO",
+       "Absolut"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 73,
+      "picks": [
+       "Air France",
+       "Airbus",
+       "Aldi",
+       "Alfa Romeo",
+       "Aston Martin",
+       "Audi",
+       "Balenciaga",
+       "Barilla",
+       "BBC",
+       "Bentley"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "Adidas",
+       "BMW",
+       "Ferrari",
+       "Gucci",
+       "IKEA",
+       "Lego",
+       "Louis Vuitton",
+       "Mercedes-Benz",
+       "Porsche",
+       "Volkswagen"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a mental health condition",
+    "accepted": 2380,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Stendhal syndrome"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2082,
+      "picks": [
+       "Abandoned child syndrome",
+       "Abandonment neurosis",
+       "Abasiophilia",
+       "Abibliophobia",
+       "Ablutophobia",
+       "Aboulomania",
+       "Abulia",
+       "Acarophobia",
+       "Acerophobia",
+       "Achievemephobia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 267,
+      "picks": [
+       "Acrophobia",
+       "Acute stress disorder",
+       "Adjustment disorder",
+       "Adjustment disorder with depressed mood",
+       "Agoraphobia",
+       "AI addiction",
+       "AI psychosis",
+       "Alcohol withdrawal",
+       "Alice in Wonderland syndrome",
+       "Amaxophobia"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 23,
+      "picks": [
+       "Addiction",
+       "Alcoholism",
+       "Alzheimer's disease",
+       "Anorexia",
+       "Antisocial personality disorder",
+       "Autism",
+       "Borderline personality disorder",
+       "Bulimia",
+       "Claustrophobia",
+       "Dementia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "ADHD",
+       "Anxiety",
+       "Bipolar disorder",
+       "Depression",
+       "Obsessive-compulsive disorder",
+       "PTSD",
+       "Schizophrenia"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a pro sports team with yellow in its logo",
+    "accepted": 16324,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Bodø/Glimt"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 16161,
+      "picks": [
+       "+55 e-Sports",
+       "00Nation",
+       "010 Esports",
+       "07 Ludwigsburg Fußball",
+       "1 de Mayo FC",
+       "1. BC Beuel",
+       "1. BFK Frýdlant nad Ostravicí",
+       "1. CfR Pforzheim",
+       "1. FC Düren",
+       "1. FC Eschborn"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 140,
+      "picks": [
+       "AEK Athens",
+       "Akron RubberDucks",
+       "Al-Ittihad",
+       "Al-Nassr",
+       "Albuquerque Isotopes",
+       "Argentina national football team",
+       "Arizona Cardinals",
+       "AS Monaco",
+       "AS Roma",
+       "Aston Villa"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Barcelona",
+       "Borussia Dortmund",
+       "Boston Bruins",
+       "Denver Nuggets",
+       "Indiana Pacers",
+       "Los Angeles Chargers",
+       "Los Angeles Rams",
+       "Manchester United",
+       "Milwaukee Brewers",
+       "Minnesota Vikings"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Golden State Warriors",
+       "Green Bay Packers",
+       "Los Angeles Lakers",
+       "Pittsburgh Steelers"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a restaurant chain that serves burgers",
+    "accepted": 14990,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Burger Chef"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 14753,
+      "picks": [
+       "'50s Burgers",
+       "'t Slot",
+       "'t Waaltje",
+       "'t Zusje",
+       "@Snack",
+       "&Made Smash Burgers",
+       "&Waffles",
+       "#52 Sports Bar and Kitchen",
+       "+48 Burger",
+       "0090 Burger"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 203,
+      "picks": [
+       "10/10 Burger",
+       "7th Street Burger",
+       "Al Baik",
+       "Angel's Burger",
+       "Arctic Circle",
+       "Au Cheval",
+       "Back Yard Burgers",
+       "Bad Daddy's Burger Bar",
+       "Bar Louie",
+       "Bareburger"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 28,
+      "picks": [
+       "A&W",
+       "Applebee's",
+       "Arby's",
+       "Buffalo Wild Wings",
+       "Carl's Jr.",
+       "Checkers",
+       "Chili's",
+       "Cook Out",
+       "Culver's",
+       "Dairy Queen"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Burger King",
+       "Five Guys",
+       "In-N-Out Burger",
+       "McDonald's",
+       "Wendy's"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a chemical element with 7 or more letters",
+    "accepted": 92,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Dysprosium"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 42,
+      "picks": [
+       "Actinium",
+       "Astatine",
+       "Bohrium",
+       "Copernicium",
+       "Darmstadtium",
+       "Dubnium",
+       "Europium",
+       "Fermium",
+       "Flerovium",
+       "Gadolinium"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 34,
+      "picks": [
+       "Americium",
+       "Antimony",
+       "Arsenic",
+       "Berkelium",
+       "Beryllium",
+       "Bismuth",
+       "Bromine",
+       "Cadmium",
+       "Caesium",
+       "Californium"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Aluminum",
+       "Calcium",
+       "Chlorine",
+       "Krypton",
+       "Lithium",
+       "Magnesium",
+       "Mercury",
+       "Phosphorus",
+       "Platinum",
+       "Plutonium"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Hydrogen",
+       "Nitrogen",
+       "Potassium"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+    "accepted": 51,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Myanmar"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 5,
+      "picks": [
+       "Azerbaijan",
+       "Burundi",
+       "Suriname",
+       "Tanzania",
+       "Zambia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 19,
+      "picks": [
+       "Afghanistan",
+       "Angola",
+       "Bhutan",
+       "Central African Republic",
+       "Czechia",
+       "Denmark",
+       "Finland",
+       "Georgia",
+       "Guyana",
+       "Kyrgyzstan"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 22,
+      "picks": [
+       "Austria",
+       "Belarus",
+       "Belgium",
+       "Bolivia",
+       "China",
+       "Colombia",
+       "Estonia",
+       "Kazakhstan",
+       "Latvia",
+       "Luxembourg"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Argentina",
+       "France",
+       "India",
+       "Ukraine"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 166,
   "date": "2026-12-28",
   "prompts": [
