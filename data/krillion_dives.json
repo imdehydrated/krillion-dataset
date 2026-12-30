@@ -1,5 +1,527 @@
 [
  {
+  "n": 168,
+  "date": "2026-12-30",
+  "prompts": [
+   {
+    "q": "Name a movie genre",
+    "accepted": 5109,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Ramen Western"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 4418,
+      "picks": [
+       "2.5D animation",
+       "3D documentary",
+       "3D donghua",
+       "9/11 documentary",
+       "Ablenkungsfilm",
+       "Aboriginal horror",
+       "Abortion documentary",
+       "Abortion film",
+       "Abstract documentary",
+       "Absurdist documentary"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 655,
+      "picks": [
+       "Abstract film",
+       "Absurdist film",
+       "Action anime",
+       "Action crime",
+       "Action drama",
+       "Action horror",
+       "Action romcom",
+       "Action thriller",
+       "Action war film",
+       "Action Western"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Action comedy",
+       "Action-adventure",
+       "Adventure",
+       "Animation",
+       "Anime",
+       "Biography",
+       "Children's film",
+       "Christmas film",
+       "Comedy drama",
+       "Crime"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Action",
+       "Comedy",
+       "Drama",
+       "Fantasy",
+       "Horror",
+       "Romance",
+       "Romantic comedy",
+       "Science fiction",
+       "Thriller"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a fruit or vegetable that’s red or purple on the outside",
+    "accepted": 111420,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Fish pepper"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 111139,
+      "picks": [
+       "0-33 tomato",
+       "007 Pot",
+       "007 tomato",
+       "00C018 mandarin",
+       "023 tomato",
+       "02C063 mandarin",
+       "034 avocado",
+       "07 N 04 pomegranate",
+       "07 N 14 pomegranate",
+       "09-19-18 strawberry"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 256,
+      "picks": [
+       "Acai",
+       "Acerola",
+       "Ackee",
+       "Aleppo pepper",
+       "Ambrosia apple",
+       "Anaheim pepper",
+       "Anjou pear",
+       "Apricot",
+       "Avocado",
+       "Baby Pepper"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 14,
+      "picks": [
+       "Beet",
+       "Blackberry",
+       "Blueberry",
+       "Cabbage",
+       "Cherry tomato",
+       "Chili pepper",
+       "Cranberry",
+       "Dragon fruit",
+       "Fig",
+       "Peach"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 10,
+      "picks": [
+       "Apple",
+       "Bell pepper",
+       "Cherry",
+       "Eggplant",
+       "Grape",
+       "Onion",
+       "Plum",
+       "Raspberry",
+       "Strawberry",
+       "Tomato"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city or town that starts with S (10,000+ residents)",
+    "accepted": 12904,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Spa"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 12494,
+      "picks": [
+       "'s-Gravenhage",
+       "'s-Gravenhage Centrum",
+       "'s-Gravenland",
+       "'s-Gravenzande",
+       "'s-Heerenberg",
+       "'s-Hertogenbosch",
+       "El Shorouk",
+       "S. Annavaram",
+       "S. Kodikulam",
+       "S. Nallur"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 371,
+      "picks": [
+       "Saarbrücken",
+       "Sadr City",
+       "Saginaw",
+       "Saigon",
+       "Saint Ann",
+       "Saint Bernard",
+       "Saint Clair",
+       "Saint James",
+       "Saint John",
+       "Saint-Barthélemy"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 32,
+      "picks": [
+       "Sacramento",
+       "Salem",
+       "Salt Lake City",
+       "San Antonio",
+       "San Bernardino",
+       "San Jose",
+       "San Juan",
+       "San Salvador",
+       "Santa Barbara",
+       "Santa Clara"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "San Diego",
+       "San Francisco",
+       "Seattle",
+       "Shanghai",
+       "St. Louis",
+       "Sydney"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a job where you check people’s IDs",
+    "accepted": 3839,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Speakeasy doorman"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3490,
+      "picks": [
+       "2257 custodian of records",
+       "3D technologist",
+       "4Ps municipal link",
+       "911 dispatcher",
+       "Aadhaar enrolment operator",
+       "Aadhaar introducer",
+       "Aadhaar quality check operator",
+       "Aadhaar verifier",
+       "Abdominal sonographer",
+       "Able seaman"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 313,
+      "picks": [
+       "Access control officer",
+       "Accountant",
+       "Admissions attendant",
+       "Adult film producer",
+       "Adult store clerk",
+       "Age verification officer",
+       "Airbnb host",
+       "Airline security profiler",
+       "Airport lounge attendant",
+       "Airport police officer"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 29,
+      "picks": [
+       "Airline check-in agent",
+       "Airport worker",
+       "Bank teller",
+       "Banker",
+       "Border control officer",
+       "Border patrol agent",
+       "Budtender",
+       "Clerk",
+       "Convenience store clerk",
+       "Customs officer"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Bartender",
+       "Bouncer",
+       "Cashier",
+       "Police officer",
+       "Security guard",
+       "TSA agent"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston",
+    "accepted": 253,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Camp Cucamonga"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 88,
+      "picks": [
+       "'Til There Was You",
+       "A Beautiful Planet",
+       "A Million Ways to Die in the West",
+       "Abby Singer",
+       "All Good Things",
+       "Arrietty",
+       "Billy Elliot the Musical Live",
+       "Boltneck",
+       "Buying the Cow",
+       "Chaos Theory"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 115,
+      "picks": [
+       "6 Underground",
+       "A Few Good Men",
+       "Adventureland",
+       "All the Right Moves",
+       "Along Came Polly",
+       "American Hustle",
+       "American Made",
+       "Austin Powers in Goldmember",
+       "Blade: Trinity",
+       "Blue Valentine"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 41,
+      "picks": [
+       "Avengers: Doomsday",
+       "Avengers: Endgame",
+       "Avengers: Infinity War",
+       "Blade Runner 2049",
+       "Captain America: Civil War",
+       "Crazy, Stupid, Love",
+       "Deadpool & Wolverine",
+       "Deadpool 2",
+       "Don't Look Up",
+       "Drive"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Barbie",
+       "Deadpool",
+       "La La Land",
+       "Mission: Impossible",
+       "Spider-Man: Homecoming",
+       "The Hunger Games",
+       "The Notebook",
+       "Top Gun"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something designed for people to lie down on",
+    "accepted": 1904,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Portaledge"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 1667,
+      "picks": [
+       "Aap",
+       "Ab Lounge",
+       "Ab roller cradle",
+       "Acceleration hammock",
+       "Achselbrett",
+       "Activator table",
+       "Acupressure pillow",
+       "Acupuncture table",
+       "Adjustable air bed",
+       "Adjusting bench"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 213,
+      "picks": [
+       "Ab mat",
+       "Acupressure mat",
+       "Adjustable bed",
+       "Air lounger",
+       "Autopsy table",
+       "Baby bouncer",
+       "Baby lounger",
+       "Baby swing",
+       "Back stretcher",
+       "Backboard"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 20,
+      "picks": [
+       "Air mattress",
+       "Beach towel",
+       "Bean bag",
+       "Bunk bed",
+       "Crib",
+       "Futon",
+       "Hammock",
+       "Hospital bed",
+       "Lounge chair",
+       "Mat"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Bed",
+       "Couch",
+       "Mattress"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a landlocked country, state, province, or territory (any first-level subdivision counts)",
+    "accepted": 3382,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Highland Papua"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3171,
+      "picks": [
+       "Aargau",
+       "Abai",
+       "Abancay",
+       "Abel Iturralde",
+       "Abia",
+       "Abim",
+       "Abra",
+       "Absheron",
+       "Abu Salim",
+       "Abuná"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 168,
+      "picks": [
+       "Addis Ababa",
+       "Almaty",
+       "Amazonas",
+       "Anbar",
+       "Andorra",
+       "Ankara",
+       "Aragon",
+       "Armenia",
+       "Arunachal Pradesh",
+       "Assam"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 37,
+      "picks": [
+       "Afghanistan",
+       "Alberta",
+       "Arizona",
+       "Arkansas",
+       "Austria",
+       "Bolivia",
+       "Chad",
+       "Czechia",
+       "District of Columbia",
+       "Hungary"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Colorado",
+       "Kansas",
+       "Mongolia",
+       "Nevada",
+       "Switzerland"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 167,
   "date": "2026-12-29",
   "prompts": [
