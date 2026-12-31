@@ -1,5 +1,515 @@
 [
  {
+  "n": 169,
+  "date": "2026-12-31",
+  "prompts": [
+   {
+    "q": "Name something invented in the last 100 years",
+    "accepted": 111923,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Robot jockey"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 110029,
+      "picks": [
+       "-2147483648 bytes .-.",
+       "-25 bytes",
+       "-hw programming language",
+       "-string programming language",
+       "!!brainfeed",
+       "!4warning",
+       "!aBF'",
+       "!frjnrehrbwgyrigbyieurgbyfaerkhbvrwgtr.",
+       "!Frontal Lobe Lobotomy programming language",
+       "!INTERNET programming language"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1791,
+      "picks": [
+       "2-in-1 laptop",
+       "2G",
+       "3.5 mm jack",
+       "360-degree camera",
+       "3D computer graphics",
+       "3D glasses",
+       "3D modeling",
+       "3D modeling software",
+       "3D pen",
+       "3D printed gun"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 91,
+      "picks": [
+       "3D printer",
+       "Air fryer",
+       "Antibiotics",
+       "Application software",
+       "ATM",
+       "Atomic bomb",
+       "Birth control pill",
+       "Bitcoin",
+       "Blender",
+       "Bluetooth"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Artificial intelligence",
+       "Computer",
+       "Internet",
+       "Laptop",
+       "Microwave oven",
+       "Mobile phone",
+       "Smartphone",
+       "Social media",
+       "Television",
+       "Video game"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name an animal with a one-word name ending in -er or -or",
+    "accepted": 3878,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Hoodwinker"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 3724,
+      "picks": [
+       "Ablator",
+       "Abramovispirifer",
+       "Absurdaster",
+       "Abtenauer",
+       "Acanthor",
+       "Acanthospirifer",
+       "Accentor",
+       "Acceptor",
+       "Accipiter",
+       "Acheroraptor"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 130,
+      "picks": [
+       "Adder",
+       "Angler",
+       "Berner",
+       "Birdeater",
+       "Bloodsucker",
+       "Bombardier",
+       "Borer",
+       "Boxer",
+       "Caper",
+       "Cavalier"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 19,
+      "picks": [
+       "Anteater",
+       "Badger",
+       "Condor",
+       "Deer",
+       "Gopher",
+       "Grasshopper",
+       "Hamster",
+       "Labrador",
+       "Lobster",
+       "Otter"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Alligator",
+       "Beaver",
+       "Spider",
+       "Tiger"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a sauce or condiment brand",
+    "accepted": 78358,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "UFC"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 77902,
+      "picks": [
+       "!Prof",
+       "¡Ay Que Pica!",
+       "¡Que Vida!",
+       "¡Ya Está!",
+       "¡Yo Quiero!",
+       "¿Y si? de Bouquet",
+       "'Chups",
+       "'O Sole 'e Napule",
+       "'s Lands Beste",
+       "'t Vlierbos"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 438,
+      "picks": [
+       "365 Everyday Value",
+       "505 Southwestern",
+       "7-Eleven",
+       "ABC",
+       "Ajinomoto",
+       "Aloha",
+       "Aloha Shoyu",
+       "Amazon",
+       "Annie's",
+       "Arby's"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "A1",
+       "Chick-fil-A",
+       "Cholula",
+       "Frank's RedHot",
+       "French's",
+       "Hidden Valley",
+       "Hunt's",
+       "Kikkoman",
+       "Kraft",
+       "McDonald's"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Heinz",
+       "Hellmann's",
+       "Huy Fong",
+       "Tabasco"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+    "accepted": 3598,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Oshin"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 2582,
+      "picks": [
+       "@midnight with Chris Hardwick",
+       "12 oz. Mouse",
+       "4 Elements: The Air (Saneha Wayo)",
+       "A Better Man (Ølhunden Berit)",
+       "A Bit of Fry and Laurie",
+       "A Body in the Snow: The Trial of Karen Read",
+       "A Brutal Pact: The Murder of Daniella Perez",
+       "A Certain Magical Index",
+       "A Certain Scientific Railgun",
+       "A Condition Called Love (Hananoi-kun to Koi no Yamai)"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 922,
+      "picks": [
+       "A Little Princess Sara",
+       "A Pup Named Scooby-Doo",
+       "According to Jim",
+       "Ace Ventura: Pet Detective",
+       "Adam Ruins Everything",
+       "Adventure Time with Finn & Jake",
+       "Adventure Time: Fionna & Cake",
+       "Adventures of Sonic the Hedgehog",
+       "Æon Flux",
+       "Afro Samurai"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 88,
+      "picks": [
+       "Arrow",
+       "Arthur",
+       "Barney & Friends",
+       "Barry",
+       "Batman",
+       "Beavis and Butt-Head",
+       "Ben 10",
+       "Better Call Saul",
+       "Bluey",
+       "Bob's Burgers"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Dexter",
+       "Seinfeld",
+       "SpongeBob SquarePants",
+       "The Simpsons",
+       "Young Sheldon"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+    "accepted": 20138,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Stumpery"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19739,
+      "picks": [
+       "'Ohi'a-cheirodendron forest",
+       "'Ohi'a-mamaki riparian scrub",
+       "'Ohi'a-sandmat shrubland",
+       "'Opiuma-velvetleaf soldierbush dry lowland ruderal woodland",
+       "Aapa mire",
+       "Abaca plantation",
+       "Abandoned meadow",
+       "Abandoned pasture",
+       "Abandoned rice paddy",
+       "Abayoy"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 368,
+      "picks": [
+       "Acacia forest",
+       "Acacia savanna",
+       "Alfalfa field",
+       "Allotment",
+       "Almond orchard",
+       "Alpine grassland",
+       "Alpine meadow",
+       "Alpine tundra",
+       "Apple orchard",
+       "Arbor"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 25,
+      "picks": [
+       "Backyard",
+       "Baseball field",
+       "Botanical garden",
+       "Crop field",
+       "Flower garden",
+       "Football field",
+       "Front yard",
+       "Golf course",
+       "Grassland",
+       "Lawn"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Field",
+       "Forest",
+       "Garden",
+       "Jungle",
+       "Rainforest"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something transparent (no liquids or gases)",
+    "accepted": 16988,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Prince Rupert's drop"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 16437,
+      "picks": [
+       "2D barcoded tube",
+       "2D glasses",
+       "3D crystal puzzle",
+       "3D printer door",
+       "3D sight glass",
+       "60-degree triangle ruler",
+       "8-track protector",
+       "A-frame greenhouse",
+       "Aal in Aspik",
+       "Aalto glass"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 510,
+      "picks": [
+       "3D glasses",
+       "Acrylic bin",
+       "Acrylic chair",
+       "Acrylic table",
+       "Acrylic window",
+       "Air pillow",
+       "Airplane window",
+       "Aloe vera jelly",
+       "Aluminium oxynitride",
+       "Amber"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 37,
+      "picks": [
+       "Acrylic",
+       "Bottle",
+       "Bowl",
+       "Camera lens",
+       "Car window",
+       "Cellophane",
+       "Contact lens",
+       "Crystal",
+       "Cup",
+       "Diamond"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Glass",
+       "Plastic",
+       "Window"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a country still in 2026 when Germany enters 2027",
+    "accepted": 58,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Cape Verde"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 12,
+      "picks": [
+       "Antigua and Barbuda",
+       "Burkina Faso",
+       "Dominica",
+       "Gambia",
+       "Grenada",
+       "Guinea",
+       "Guinea-Bissau",
+       "Liberia",
+       "Mauritania",
+       "Saint Vincent and the Grenadines"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 31,
+      "picks": [
+       "Bahamas",
+       "Barbados",
+       "Belize",
+       "Bolivia",
+       "Colombia",
+       "Costa Rica",
+       "Dominican Republic",
+       "Ecuador",
+       "El Salvador",
+       "Ghana"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 9,
+      "picks": [
+       "Argentina",
+       "Chile",
+       "Cuba",
+       "Denmark",
+       "France",
+       "Iceland",
+       "Ireland",
+       "Peru",
+       "Portugal"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Brazil",
+       "Canada",
+       "Mexico",
+       "United Kingdom",
+       "United States"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 168,
   "date": "2026-12-30",
   "prompts": [
