@@ -1,5 +1,520 @@
 [
  {
+  "n": 170,
+  "date": "2027-01-01",
+  "prompts": [
+   {
+    "q": "Name something that’s naturally white",
+    "accepted": 133653,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Honduran white bat"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 133175,
+      "picks": [
+       "'24 Below' magnolia",
+       "'Abby Boulter' rhododendron",
+       "'Abelianum Compactum' rhododendron",
+       "'Abelianum' rhododendron",
+       "'Abendleuchten' rhododendron",
+       "'Accomplishment' rhododendron",
+       "'Active Duty' rhododendron",
+       "'Acuminata' southern magnolia",
+       "'Acutilobum' rhododendron",
+       "'Adeeno' rhododendron"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 426,
+      "picks": [
+       "Aioli",
+       "Alabaster",
+       "Albacore",
+       "Albatross",
+       "Albino alligator",
+       "Albino animal",
+       "Alfredo sauce",
+       "Almond",
+       "Almond milk",
+       "Alpaca"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 44,
+      "picks": [
+       "Bone",
+       "Button mushroom",
+       "Cauliflower",
+       "Chalk",
+       "Cheese",
+       "Cocaine",
+       "Coconut",
+       "Cream",
+       "Daisy",
+       "Dandelion puff"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 7,
+      "picks": [
+       "Cloud",
+       "Cotton",
+       "Milk",
+       "Polar bear",
+       "Salt",
+       "Snow",
+       "Teeth"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something you wear on your hands, fingers, or wrists",
+    "accepted": 12301,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Papal ring"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 11830,
+      "picks": [
+       "101st Airborne ring",
+       "1970s nails",
+       "24-hour watch",
+       "3-in-1 glove",
+       "300 ring",
+       "3D chrome nails",
+       "3D flower nails",
+       "3D French manicure",
+       "3D gummy nails",
+       "3D kandi cuff"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 435,
+      "picks": [
+       "3D gel nails",
+       "ACE bandage",
+       "Adhesive bandage",
+       "All-inclusive wristband",
+       "Analog watch",
+       "Anti-static wrist strap",
+       "Apple-shaped ring",
+       "Archer's bracer",
+       "Archery glove",
+       "Arm sleeve"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 30,
+      "picks": [
+       "Acrylic nails",
+       "Band",
+       "Bangle",
+       "Baseball glove",
+       "Boxing gloves",
+       "Brass knuckles",
+       "Cufflinks",
+       "Diamond ring",
+       "Engagement ring",
+       "Fake nails"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Bracelet",
+       "Glove",
+       "Mittens",
+       "Ring",
+       "Watch"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a food that’s served rolled up",
+    "accepted": 19525,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Nieuwjaarsrolletje"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 19182,
+      "picks": [
+       "'Nfasciatieddi",
+       "'Nfigghiulata",
+       "002 roll",
+       "007 roll",
+       "008 roll",
+       "009 roll",
+       "01 roll",
+       "010 Maki",
+       "011 roll",
+       "0yshii roll"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 315,
+      "picks": [
+       "Alaska roll",
+       "Almond croissant",
+       "Apple roll",
+       "Apple strudel",
+       "Arctic roll",
+       "Asparagus roll",
+       "Avocado cucumber roll",
+       "Avocado roll",
+       "Babka",
+       "Bacon roll-ups"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 21,
+      "picks": [
+       "Breakfast burrito",
+       "Cabbage roll",
+       "California roll",
+       "Cannoli",
+       "Chimichanga",
+       "Crepe",
+       "Crescent roll",
+       "Croissant",
+       "Enchilada",
+       "Fruit by the Foot"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Burrito",
+       "Cinnamon roll",
+       "Egg roll",
+       "Spring roll",
+       "Sushi",
+       "Sushi roll"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name one of the 50 largest countries in the world by area",
+    "accepted": 50,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "South Sudan"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 8,
+      "picks": [
+       "Botswana",
+       "Central African Republic",
+       "Mauritania",
+       "Mozambique",
+       "Myanmar",
+       "Tanzania",
+       "Yemen",
+       "Zambia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 23,
+      "picks": [
+       "Afghanistan",
+       "Algeria",
+       "Angola",
+       "Bolivia",
+       "Chad",
+       "Chile",
+       "Colombia",
+       "Denmark",
+       "Ethiopia",
+       "Iran"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Argentina",
+       "Australia",
+       "Brazil",
+       "Democratic Republic of the Congo",
+       "Egypt",
+       "France",
+       "Indonesia",
+       "Kazakhstan",
+       "Mexico",
+       "Mongolia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Canada",
+       "China",
+       "India",
+       "Russia",
+       "United States"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+    "accepted": 1026,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Dandie Dinmont Terrier"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 939,
+      "picks": [
+       "Affen Border Terrier",
+       "Affen Spaniel",
+       "Affen Terrier",
+       "Affen Tzu",
+       "Affenchon",
+       "Affengriffon",
+       "Affenhuahua",
+       "Affenpoo",
+       "Affenpug",
+       "Affenwich"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 69,
+      "picks": [
+       "Affenpinscher",
+       "Alaskan Klee Kai",
+       "American Eskimo Dog",
+       "Australian Silky Terrier",
+       "Australian Terrier",
+       "Basenji",
+       "Bichon Frise",
+       "Border Terrier",
+       "Brussels Griffon",
+       "Cairn Terrier"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Beagle",
+       "Boston Terrier",
+       "Cocker Spaniel",
+       "French Bulldog",
+       "Jack Russell Terrier",
+       "Maltese",
+       "Miniature Dachshund",
+       "Miniature Poodle",
+       "Miniature Schnauzer",
+       "Pembroke Welsh Corgi"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Chihuahua",
+       "Dachshund",
+       "Pug",
+       "Shih Tzu"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+    "accepted": 57964,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "Nyepi"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 57628,
+      "picks": [
+       "-46°C Winter Festival",
+       "!f Istanbul Independent Film Festival",
+       "¡Latin Food Fest!",
+       "¡Mira! Las Cruces",
+       "'A Calata du Circu",
+       "'A Festa 'e Sant'Antuono",
+       "'A Pigghiata",
+       "'A Retina",
+       "‘Aha Mele Hawaiian Festival",
+       "'E Sere 'e Sant'Antuono"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 319,
+      "picks": [
+       "100th Day of School",
+       "4/20",
+       "Administrative Professionals' Day",
+       "Air Force Day",
+       "Akshaya Tritiya",
+       "All Saints' Day",
+       "Ambedkar Jayanti",
+       "Amsterdam Tulip Festival",
+       "Anti-Valentine's Day",
+       "Anzac Day"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 11,
+      "picks": [
+       "April Fools' Day",
+       "Arbor Day",
+       "Black History Month",
+       "Earth Day",
+       "Easter Monday",
+       "Eid",
+       "Eid al-Fitr",
+       "Groundhog Day",
+       "Martin Luther King Jr. Day",
+       "Presidents' Day"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Easter",
+       "Lunar New Year",
+       "New Year's Day",
+       "St. Patrick's Day",
+       "Valentine's Day"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+    "accepted": 851,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": [
+       "yawp"
+      ]
+     },
+     {
+      "name": "Deep cut",
+      "count": 631,
+      "picks": [
+       "'appen",
+       "aaaah",
+       "aaher",
+       "aapa",
+       "aera",
+       "aery",
+       "ahar",
+       "aheap",
+       "ahey",
+       "ahhhh"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 143,
+      "picks": [
+       "aaah",
+       "aah",
+       "ahh",
+       "ahhh",
+       "anew",
+       "anyway",
+       "anywhere",
+       "apnea",
+       "appear",
+       "appy"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 63,
+      "picks": [
+       "aha",
+       "any",
+       "ape",
+       "app",
+       "are",
+       "area",
+       "aware",
+       "away",
+       "awe",
+       "earn"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 13,
+      "picks": [
+       "ear",
+       "happy",
+       "hay",
+       "hear",
+       "hey",
+       "near",
+       "new",
+       "pan",
+       "pay",
+       "pear"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 169,
   "date": "2026-12-31",
   "prompts": [
